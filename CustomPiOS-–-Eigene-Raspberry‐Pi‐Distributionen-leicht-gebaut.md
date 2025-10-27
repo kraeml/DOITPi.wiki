@@ -4,7 +4,7 @@ Wer regelmäßig mit dem Raspberry Pi experimentiert – sei es als Mediaserver,
 
 ## Was ist CustomPiOS?
 
-CustomPiOS ist ein mächtiges Open-Source-Tool, das den Bauprozess eigener Linux-Derivate für ARM-Plattformen wie den Raspberry Pi deutlich vereinfacht. Im Kern nimmt es ein bestehendes Image – etwa das aktuelle Raspberry Pi OS – auseinander, fügt nach Belieben Software, Konfigurationen und Scripte ein und packt alles wieder ordentlich zusammen. So entstehen maßgeschneiderte Betriebssystemabbilder, die alle Wünsche erfüllen – und die sich auf beliebig viele Karten flashen lassen, ohne jedes Mal dieselbe Arbeit zu wiederholen.[2]
+CustomPiOS ist ein mächtiges Open-Source-Tool, das den Bauprozess eigener Linux-Derivate für ARM-Plattformen wie den Raspberry Pi deutlich vereinfacht. Im Kern nimmt es ein bestehendes Image – etwa das aktuelle Raspberry Pi OS – auseinander, fügt nach Belieben Software, Konfigurationen und Scripte ein und packt alles wieder ordentlich zusammen. So entstehen maßgeschneiderte Betriebssystemabbilder, die alle Wünsche erfüllen – und die sich auf beliebig viele Karten flashen lassen, ohne jedes Mal dieselbe Arbeit zu wiederholen.
 
 ## Installation und Arbeitsweise
 
