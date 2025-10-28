@@ -10,7 +10,7 @@ Ein Beispiel: Du schreibst ein paar Zeilen YAML, um einen Temperatursensor mit W
 
 ***
 
-### Warum ESPHome interessant ist
+## Warum ESPHome interessant ist
 
 - Für **Bildungseinrichtungen**: Ideal, um IoT‑Themen praxisnah zu vermitteln. Lernende sehen direkt, wie Sensorik, Netzwerke und Automatisierung zusammenspielen.  
 - Für **Entwickler:innen**: Schafft eine zuverlässige, reproduzierbare Entwicklungsumgebung – perfekt für Prototypen oder datengetriebene Automatisierungsaufgaben.  
@@ -18,9 +18,10 @@ Ein Beispiel: Du schreibst ein paar Zeilen YAML, um einen Temperatursensor mit W
 
 ***
 
-### Wie ESPHome in DOITPi passt
+## Wie ESPHome in DOITPi passt
 
 Mit **DOITPi** hast du bereits eine vorkonfigurierte Umgebung, um IoT‑Projekte effizient umzusetzen. ESPHome ergänzt diese Plattform perfekt:  
+
 - Du kannst ESP32- oder ESP8266‑Geräte direkt über DOITPi bauen und verwalten.  
 - Versionskontrolle, Automatisierung und Deployment laufen wie bei professionellen DevOps‑Workflows.  
 - Unterricht, Prototyping und Forschung profitieren von derselben, stabilen Infrastruktur.  
