@@ -29,7 +29,7 @@ Damit bleibt Software **stets aktuell**, und neue Features landen schnell beim B
 
 ***
 
-# Warum das für DOITPi spannend ist
+## Warum das für DOITPi spannend ist
 
 DOITPi bietet dir die passende Umgebung, um CI/CD auf dem Raspberry Pi zu erleben.  
 Ein lokaler Git-Server, automatische Build-Skripte und Docker-Support sind möglich.

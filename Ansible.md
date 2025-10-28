@@ -2,7 +2,7 @@
 
 Ansible ist ein schlankes, aber ungemein mächtiges Automatisierungswerkzeug, das ursprünglich aus der Linux- und DevOps-Welt stammt. Die Grundidee: Anstatt dutzende Raspberry Pis oder Server manuell einzurichten, beschreibt man einmal **zustandsorientiert**, wie ein System aussehen soll – und Ansible erledigt den Rest.  
 
-Du schreibst dazu einfache Textdateien in YAML, sogenannte *Playbooks*. Darin steht zum Beispiel: 
+Du schreibst dazu einfache Textdateien in YAML, sogenannte *Playbooks*. Darin steht zum Beispiel:
 
 - Welche Pakete sollen installiert sein  
 - Welche Dienste sollen laufen  
