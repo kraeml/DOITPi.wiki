@@ -1,4 +1,4 @@
-# Open Source
+# 🌍 Open Source
 
 Der Begriff **Open Source** (deutsch: *„offene Quelle“*) bezeichnet eine **Form der Softwareentwicklung**, bei der der **Quelltext öffentlich zugänglich** ist. Das Konzept basiert auf **Transparenz, Zusammenarbeit** und **gemeinschaftlicher Weiterentwicklung**. Jeder kann den Quellcode einsehen, verändern und weitergeben – **vorausgesetzt, die Lizenzbedingungen werden eingehalten**.
 
