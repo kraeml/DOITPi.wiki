@@ -13,7 +13,7 @@ Eine Software gilt als Open Source, wenn sie folgende Eigenschaften erfüllt:
 
 | **Merkmal**               | **Beschreibung**                                                                                     |
 |---------------------------|-----------------------------------------------------------------------------------------------------|
-| **Zugänglicher Quellcode** | Der Quelltext ist **öffentlich einsehbar** (z. B. auf [GitHub](https://github.com) oder [GitLab](https://gitlab.com)). |
+| **Zugänglicher Quellcode** | Der Quelltext ist **öffentlich einsehbar** (z. B. auf [Codeberg](https://codeberg.org), [GitHub](https://github.com) oder [GitLab](https://gitlab.com)). |
 | **Freie Nutzung**         | Die Software darf **kostenlos genutzt, kopiert und verbreitet** werden.                              |
 | **Veränderbarkeit**       | Nutzer:innen dürfen den Code **anpassen, verbessern oder erweitern**.                                |
 | **Lizenzpflicht**         | Jede Open-Source-Software unterliegt einer **Lizenz** (z. B. MIT, GPL, Apache), die Rechte und Pflichten regelt. |
@@ -56,7 +56,7 @@ Open-Source-Projekte leben von der **Zusammenarbeit** in Communities. Typische R
 
 💬 **Mitmachen ist einfach!**
 
-Plattformen wie [GitHub](https://github.com), [GitLab](https://gitlab.com) oder [SourceForge](https://sourceforge.net) bieten Infrastruktur für die Zusammenarbeit.
+Plattformen wie [Codeberg](https://codeberg.org), [GitHub](https://github.com) oder [GitLab](https://gitlab.com) bieten Infrastruktur für die Zusammenarbeit.
 
 **Beiträge können sein:**
 
