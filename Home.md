@@ -5,7 +5,9 @@
 ---
 
 ## 🎯 **Zielgruppe: Für wen ist DOITPi?**
+
 DOITPi richtet sich an:
+
 - **Bildungseinrichtungen**: Schulen, Hochschulen, Makerspaces – ideal für Kurse zu Linux, Robotik, IoT oder DevOps.
 - **Entwickler:innen**: Die eine **sofort einsatzbereite Umgebung** für Prototypen, Automatisierung oder IoT-Projekte suchen.
 - **Lernende**: Die **praktische Erfahrungen** mit Raspberry Pi, Linux und modernen Tools sammeln möchten.
@@ -13,6 +15,7 @@ DOITPi richtet sich an:
 ---
 
 ## 💡 **Was bietet DOITPi?**
+
 | Feature                | Beschreibung                                                                 |
 |------------------------|------------------------------------------------------------------------------|
 | **Fertiges Image**     | Ein vorinstalliertes **Raspberry Pi OS Lite** mit allen Tools – einfach flashen und starten! |
@@ -25,6 +28,7 @@ DOITPi richtet sich an:
 ---
 
 ## 🚀 **Warum DOITPi?**
+
 - **Keine komplizierte Einrichtung**: Alle Tools sind **vorinstalliert und konfiguriert**.
 - **Open Source**: Du kannst **mitentwickeln**, Fehler melden oder neue Ideen einbringen.
 - **Praktisch für die Lehre**: DOITPi eignet sich für **Workshops, Projekte oder Prüfungen** – mit klaren Lernzielen.
@@ -32,6 +36,7 @@ DOITPi richtet sich an:
 ---
 
 ## 📌 **Erste Schritte**
+
 1. **Image herunterladen**
    Lade das aktuelle DOITPi-Image von den [Releases](https://github.com/kraeml/DOITPi/releases/latest) herunter.
 2. **Image flashen**
@@ -47,7 +52,9 @@ DOITPi richtet sich an:
 ---
 
 ## 🤝 **Mitmachen & Community**
+
 DOITPi lebt von deiner Beteiligung! Du kannst:
+
 - **Fehler melden** oder **Fragen stellen**: [GitHub Issues](https://github.com/kraeml/DOITPi/issues)
 - **Dokumentation verbessern**: Pull Requests sind willkommen!
 - **Eigene Module vorschlagen**: Hast du eine Idee für ein neues Tool? Teile sie mit uns!
@@ -55,6 +62,7 @@ DOITPi lebt von deiner Beteiligung! Du kannst:
 ---
 
 ## ❓ **Häufige Fragen**
+
 | Frage                                  | Antwort                                                                 |
 |----------------------------------------|-------------------------------------------------------------------------|
 | **Brauche ich Vorkenntnisse?**         | Nein! DOITPi ist für Anfänger:innen konzipiert. Grundkenntnisse in Linux helfen, sind aber nicht zwingend. |
@@ -63,6 +71,7 @@ DOITPi lebt von deiner Beteiligung! Du kannst:
 
 ---
 **📌 Nächste Schritte:**
+
 - [ToDo Schnellstart-Anleitung](link) – Schritt-für-Schritt zum ersten Projekt.
 - [ToDo Systemanforderungen](link) – Welche Hardware brauchst du?
 - [ToDo Use Cases](link) – Inspiration für eigene Projekte.
