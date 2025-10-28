@@ -21,7 +21,7 @@ DOITPi richtet sich an:
 | **Fertiges Image**     | Ein vorinstalliertes **[Raspberry Pi OS Lite](RaspbianOsLite)** mit allen Tools – einfach flashen und starten! |
 | **DevOps-Tools**       | [Ansible](Ansible), [Docker](Docker), [Git](Git), [CI/CD](CiCd) – alles vorbereitet für Automatisierung und Infrastruktur. |
 | **IoT-Tools**          | [Node-RED](NodeRed), [MQTT](MQTT), [ESPHome](ESPHome), Sensoren-Anbindung – perfekt für smarte Projekte.      |
-| **Robotik**            | ROS2 für Bewegungssteuerung und KI.                          |
+| **Robotik**            | [ROS2](ROS2) für Bewegungssteuerung und KI.                          |
 | **Low-Code-Optionen**  | Blockly, Scratch, Node-RED – ideal für Einsteiger:innen.                     |
 | **Zugangsoptionen**    | Nutze DOITPi **im Browser** (Weboberfläche) oder **per SSH** (headless).     |
 
