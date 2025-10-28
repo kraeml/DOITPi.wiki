@@ -1,6 +1,6 @@
 # Willkommen bei DOITPi
 
-**DOITPi** – **D**ev**O**ps **I**o**T** **Pi** – ist ein **Open-Source-Projekt**, das dir eine **fertige, automatisierte Plattform** für DevOps- und IoT-Projekte auf dem **Raspberry Pi** bietet. Egal, ob du **Lehrkraft**, **Studierende:r** oder **Entwickler:in** bist: DOITPi hilft dir, **schnell loszulegen** – ohne stundenlange Einrichtung!
+**DOITPi** – **D**ev**O**ps **I**o**T** **Pi** – ist ein **[Open-Source-Projekt](OpenSource)**, das dir eine **fertige, automatisierte Plattform** für DevOps- und IoT-Projekte auf dem **Raspberry Pi** bietet. Egal, ob du **Lehrkraft**, **Studierende:r** oder **Entwickler:in** bist: DOITPi hilft dir, **schnell loszulegen** – ohne stundenlange Einrichtung!
 
 ---
 
