@@ -18,7 +18,7 @@ DOITPi richtet sich an:
 
 | Feature                | Beschreibung                                                                 |
 |------------------------|------------------------------------------------------------------------------|
-| **Fertiges Image**     | Ein vorinstalliertes **Raspberry Pi OS Lite** mit allen Tools – einfach flashen und starten! |
+| **Fertiges Image**     | Ein vorinstalliertes **[Raspberry Pi OS Lite](RaspbianOsLite)** mit allen Tools – einfach flashen und starten! |
 | **DevOps-Tools**       | Ansible, Docker, Git, CI/CD – alles vorbereitet für Automatisierung und Infrastruktur. |
 | **IoT-Tools**          | Node-RED, MQTT, ESPHome, Sensoren-Anbindung – perfekt für smarte Projekte.      |
 | **Robotik**            | ROS2 für Bewegungssteuerung und KI.                          |
