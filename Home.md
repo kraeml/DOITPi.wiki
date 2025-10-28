@@ -30,7 +30,7 @@ DOITPi richtet sich an:
 ## 🚀 **Warum DOITPi?**
 
 - **Keine komplizierte Einrichtung**: Alle Tools sind **vorinstalliert und konfiguriert**.
-- **Open Source**: Du kannst **mitentwickeln**, Fehler melden oder neue Ideen einbringen.
+- **[Open Source](OpenSource)**: Du kannst **mitentwickeln**, Fehler melden oder neue Ideen einbringen.
 - **Praktisch für die Lehre**: DOITPi eignet sich für **Workshops, Projekte oder Prüfungen** – mit klaren Lernzielen.
 
 ---
