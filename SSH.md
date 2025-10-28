@@ -1,43 +1,139 @@
-# SSH
+# SSH – Sichere Fernzugriffe für den Raspberry Pi
 
-SSH (Secure Shell) ist das Werkzeug der Wahl für einen unkomplizierten, sicheren Fernzugriff auf deinen Raspberry Pi – egal, ob im Unterricht, für Prototypen oder für deine ersten Schritte mit Linux und IoT.[1][3][4][7]
+**SSH** (*Secure Shell*) ist das **Standardwerkzeug** für **sicheren Fernzugriff** auf deinen Raspberry Pi – ob im **Unterricht, Makerspace oder Home-Office**.
 
-### Was ist SSH?
-SSH ist ein Protokoll, das eine verschlüsselte Verbindung zwischen zwei Rechnern im Netzwerk herstellt. Damit kannst du deinen Raspberry Pi bequem von deinem Computer, Laptop oder sogar Smartphone steuern, als würdest du direkt davor sitzen – egal ob im Klassenzimmer, Makerspace oder Home-Office.[3][4][7][1]
+💡 **Warum SSH?**
 
-### Warum SSH?
-Viele Projekte – von Robotik bis hin zu DevOps-Automatisierung – laufen “headless”, also ohne angeschlossenen Monitor, Maus und Tastatur. Mit SSH entfällt das Hantieren mit Hardware: Du loggst dich einfach übers Netzwerk ins Terminal des Raspberry Pi ein. Gerade in Kursen, Lerngruppen oder beim gemeinsamen Entwickeln ist das unschlagbar praktisch.[5][1][3]
+- **Verschlüsselte Verbindung** zwischen deinem Computer und dem Raspberry Pi.
+- **Fernzugriff ohne Monitor** – ideal für *headless*-Betrieb.
+- **Effizientes Arbeiten** in Kursen, Lerngruppen oder bei der Entwicklung.
 
-### Schritt für Schritt: SSH am Raspberry Pi aktivieren
-1. Raspberry Pi ins lokale Netzwerk bringen (Ethernet oder WLAN).[6][7]
-2. SSH aktivieren:
-    - Im Terminal: `sudo raspi-config` aufrufen, zu “Interfacing Options” gehen und “SSH” aktivieren.[4][7][3][6]
-    - Alternativ per Kommandozeile: `sudo systemctl enable ssh && sudo systemctl start ssh`.[3]
-3. Standardmäßig lautet der Benutzername “pi” und das Passwort “raspberry”. Ändere unbedingt das Passwort mit `passwd` – gerade im Unterricht oder bei offenem Netzwerk ein Muss![1][4][5]
+---
 
-### Verbindung herstellen
-- Unter Linux oder macOS öffne ein Terminal. Der Befehl:
+## 🔒 **Was ist SSH?**
+
+SSH ist ein **Protokoll**, das eine **verschlüsselte Verbindung** zwischen zwei Rechnern herstellt. Damit kannst du deinen Raspberry Pi **bequem von jedem Gerät** steuern – als würdest du direkt davor sitzen.
+
+| **Vorteile von SSH**       | **Beschreibung**                                                                                     |
+|----------------------------|-------------------------------------------------------------------------------------------------|
+| **Sicherheit**            | Alle Daten werden **verschlüsselt** übertragen.                                               |
+| **Flexibilität**           | Zugriff von **Linux, macOS, Windows oder Smartphones**.                                         |
+| **Headless-Betrieb**       | Kein Monitor, Maus oder Tastatur nötig.                                                          |
+
+---
+
+## 🚀 **SSH am Raspberry Pi aktivieren**
+
+### **1. Raspberry Pi ins Netzwerk bringen**
+
+- **Ethernet oder WLAN** verbinden.
+
+### **2. SSH aktivieren**
+
+- **Über Terminal**:
+
   ```bash
-  ssh pi@<IP-Adresse_DES_RASPBERRY>
+  sudo raspi-config
   ```
-  Dann das Passwort eingeben – und los geht’s![7][6]
-- Unter Windows empfiehlt sich ein SSH-Client wie PuTTY.[4][5][6]
 
-### Praxistipps
-- Für noch mehr Sicherheit melde dich mit SSH-Schlüsseln statt mit Passwort an. Einmal eingerichtet, genügt dein Schlüssel – und dein Raspberry Pi ist immun gegen Brute-Force-Angriffe.[3]
-- Zwei-Faktor-Authentifizierung (2FA), wie Kofler sie empfiehlt, ist eine elegante Zusatzsicherung: Nach der Passwort-Eingabe akzeptiert der Raspberry Pi erst ein Einmal-Passwort (OTP) von einer Handy-App wie Authy oder Google Authenticator.[2]
-- Mit Tools wie Fail2ban kannst du automatisiert Angriffe nach mehreren Fehlversuchen blockieren.[2]
+  → *Interfacing Options* → *SSH* → **Aktivieren**.
 
-### Kurz und knapp: Mit SSH & DOITPi ins Projekt starten!
-SSH ist der Schlüssel dazu, DOITPi und moderne Raspberry-Pi-Projekte effizient, sicher und ohne Umwege aus der Ferne zu steuern – egal ob du im Unterricht sitzt, lernst oder in der Entwicklungsphase bist.[7][1][4][3]
+- **Alternativ per Kommandozeile**:
 
-[1](https://www.heise.de/tipps-tricks/Raspberry-Pi-SSH-einrichten-so-geht-s-4190645.html)
-[2](https://kofler.info/tag/ssh/)
-[3](https://trekstor-onlineshop.de/raspberry-pi-fernzugriff/)
-[4](https://blog.berrybase.de/mit-remote-access-einem-raspberry-pi-steuern/)
-[5](https://www.ionos.de/digitalguide/server/konfiguration/raspberry-pi-ssh-server-starten-so-funktionierts/)
-[6](https://www.elektronik-kompendium.de/sites/raspberry-pi/2206121.htm)
-[7](https://www.raspberrypi.com/documentation/remote-access/)
-[8](https://www.onlogic.com/de/blog/how-to-ueber-ssh-auf-den-raspberry-pi-zugreifen/)
-[9](https://www.elektronik-kompendium.de/sites/raspberry-pi/2006101.htm)
-[10](https://jankarres.de/2014/02/raspberry-pi-ssh-verbindung-aufbauen-und-ssh-verwenden/)
+  ```bash
+  sudo systemctl enable ssh && sudo systemctl start ssh
+  ```
+
+### **3. Standard-Passwort ändern**
+
+💡 **Wichtig**:
+
+- Standard-Benutzername: `pi`
+- Standard-Passwort: `raspberry`
+- **Passwort ändern** (besonders im Unterricht oder offenen Netzwerken!):
+
+  ```bash
+  passwd
+  ```
+
+---
+
+## 🔗 **Verbindung herstellen**
+
+### **Linux/macOS**
+
+Öffne ein Terminal und verbinde dich mit:
+
+```bash
+ssh pi@<IP-Adresse-des-Raspberry-Pi>
+```
+
+💡 **Tipp**: Ersetze `<IP-Adresse-des-Raspberry-Pi>` mit der **tatsächlichen IP** deines Geräts.
+
+### **Windows**
+
+- Nutze **PuTTY** oder das **Windows Terminal** (ab Windows 10).
+
+---
+
+## 🔐 **Sicherheitstipps für SSH**
+
+| **Tipp**                                  | **Beschreibung**                                                                                     |
+|-------------------------------------------|-------------------------------------------------------------------------------------------------|
+| **SSH-Schlüssel nutzen**                  | Statt Passwort: **Public-Key-Authentifizierung** für mehr Sicherheit.                          |
+| **Zwei-Faktor-Authentifizierung (2FA)**   | Zusätzliche Sicherheit mit **OTP-Apps** (z. B. Google Authenticator).                        |
+| **Fail2ban**                              | Automatisches **Blockieren von Angreifern** nach mehreren Fehlversuchen.                     |
+| **Regelmäßige Updates**                   | Halte dein System **aktuell**, um Sicherheitslücken zu schließen.                            |
+
+💬 **Beispiel: SSH-Schlüssel einrichten**
+
+```bash
+# Schlüssel generieren (auf deinem Computer)
+ssh-keygen -t ed25519
+
+# Schlüssel auf den Raspberry Pi kopieren
+ssh-copy-id pi@<IP-Adresse-des-Raspberry-Pi>
+```
+
+---
+
+## 🎓 **SSH und DOITPi**
+
+Mit **DOITPi** und SSH kannst du **effizient und sicher** arbeiten:
+
+- **Fernzugriff auf DOITPi-Projekte** (z. B. IoT, DevOps, Robotik).
+- **Kollaboratives Lernen** in Kursen oder Makerspaces.
+- **Automatisierung** von Workflows (z. B. mit Git, Docker oder Ansible).
+
+💡 **Beispiel**:
+
+- **Git-Repositories klonen** und direkt auf dem Raspberry Pi bearbeiten.
+- **Docker-Container verwalten** oder **Ansible-Playbooks ausführen**.
+
+---
+
+## ❓ **Häufige Fragen zu SSH**
+
+| **Frage**                                  | **Antwort**                                                                                     |
+|--------------------------------------------|-------------------------------------------------------------------------------------------------|
+| **Was ist der Standard-Port für SSH?**     | **Port 22** (kann bei Bedarf geändert werden).                                                 |
+| **Kann ich SSH auf dem Raspberry Pi deaktivieren?** | Ja, mit `sudo systemctl disable ssh`.                                          |
+| **Wie finde ich die IP-Adresse meines Raspberry Pi?** | Nutze `hostname -I` oder schau in deinem Router nach.                          |
+| **Kann ich SSH über das Internet nutzen?** | Ja, aber **nur mit VPN oder Port-Forwarding** (Sicherheitsrisiko!).                            |
+
+---
+
+## 📌 **Nächste Schritte mit DOITPi**
+
+- **[SSH-Schlüssel einrichten](link-zu-ssh-schluessel)**: Sichere Authentifizierung ohne Passwort.
+- **[Fail2ban konfigurieren](link-zu-fail2ban)**: Schutz vor Brute-Force-Angriffen.
+- **[SSH und Git](link-zu-ssh-git)**: Fernzugriff auf Git-Repositories.
+- **[SSH und Docker](link-zu-ssh-docker)**: Container über SSH verwalten.
+
+---
+
+**💡 Warum SSH mit DOITPi?**
+
+- **Praktisch**: Fernzugriff auf den Raspberry Pi **ohne physische Hardware**.
+- **Sicher**: Verschlüsselte Verbindung für **sensible Projekte**.
+- **Flexibel**: Ideal für **Unterricht, Prototypen und DevOps-Workflows**!
