@@ -1,20 +1,103 @@
-# IoTStack
+# IoTStack – Docker-basierte IoT-Plattform für Raspberry Pi
 
-IoTStack ist ein Open-Source-Projekt auf GitHub, das als eine Art Baukasten für docker-compose dient, um auf einem Raspberry Pi schnell und einfach IoT-Stacks zu erstellen und zu verwalten. Es richtet sich vor allem an Nutzer, die eine automatisierte und sofort einsatzbereite Plattform für IoT-Anwendungen wollen. IoTStack nutzt Docker-Container, um verschiedene Dienste wie Node-RED, Grafana, InfluxDB, PostgreSQL, MQTT-Broker (Mosquitto), Portainer und Adminer bereitzustellen. Diese Container sind leichtgewichtig und vorinstalliert, was den Einstieg und die Verwaltung von IoT-Projekten sehr vereinfacht.
+**IoTStack** ist ein **Open-Source-Projekt**, das als **Baukasten für Docker-Compose** dient – speziell für **IoT-Anwendungen** auf dem **Raspberry Pi**.
 
-IoTStack ist quasi ein "Ready-to-use"-Werkzeugkasten für deinen Raspberry Pi, in dem alle wichtigen Bausteine für IoT-Projekte schon fertig zusammengebaut sind. Du musst keine komplexen Installationen oder Konfigurationen vornehmen, sondern startest einfach das Projekt und kannst sofort mit der Entwicklung und dem Experimentieren loslegen. Das Projekt nutzt Docker, eine Technologie, die kleine, virtuelle Container bereitstellt, in denen Programme laufen – ähnlich wie Mini-Virtualmaschinen, aber viel ressourcenschonender. So hast du z.B. eine grafische Benutzeroberfläche wie Grafana zum Visualisieren, Datenbanken zum Speichern von Messwerten, MQTT als Kommunikationsprotokoll und Node-RED zur logischen Steuerung, alles in einem Paket.
+💡 **Was ist IoTStack?**
 
-Das ist ideal für Schulen, Hochschulen, Makerspaces und Entwickler, die praktische Erfahrungen mit IoT, Linux und modernen DevOps-Tools auf einem kostengünstigen Raspberry Pi sammeln möchten, ohne lange Tüftelei. Das Projekt ist Open Source und kann durch eigene Erweiterungen weiter angepasst werden.
+- **Docker-basiert**: Nutzt **Docker-Container** für einfache Verwaltung.
+- **Vorgefertigte Dienste**: Enthält **Node-RED, Grafana, InfluxDB, Mosquitto (MQTT), Portainer, Adminer** und mehr.
+- **Sofort einsatzbereit**: Keine komplexen Installationen – **einfach starten und loslegen**.
 
-Kurzum: IoTStack macht aus deinem Raspberry Pi eine fertige IoT-Plattform, mit der du sofort realitätsnahe IoT-Anwendungen bauen kannst – perfekt, wenn du schnell loslegen willst und nicht erst Stunden mit Setup verbringen möchtest.[1][5][7]
+---
 
-[1](https://willem-dekker.github.io/IOTstack/)
-[2](https://vizah.ch/entwicklung-von-iot-anwendungen-beste-technologien-und-tools-fuer-iot-entwickler/)
-[3](https://raw.githubusercontent.com/SensorsIot/IOTstack/master/install.sh)
-[4](https://fastercapital.com/de/thema/einf%C3%BChrung-in-iot-und-raspberry-pi.html/6)
-[5](https://github.com/gcgarner/IOTstack/wiki/Home/e459cf731e864630bf415936e79ea4dc17a225fc)
-[6](https://www.youtube.com/watch?v=uOic3r67EKs)
-[7](https://github.com/gcgarner/IOTstack)
-[8](https://github.com/DecisioNaut/diy-iot2ds)
-[9](https://www.iotstack.co)
-[10](https://www.youtube.com/watch?v=fkfc3tAe4AM)
+## 🧩 **Wie funktioniert IoTStack?**
+
+IoTStack ist ein **„Ready-to-use“-Werkzeugkasten** für den Raspberry Pi:
+
+| **Komponente**       | **Beschreibung**                                                                                     |
+|----------------------|-------------------------------------------------------------------------------------------------|
+| **Docker**           | **Container-Technologie** für einfache, ressourcenschonende Bereitstellung.                 |
+| **Node-RED**         | **Grafische Steuerung** für IoT-Logik.                                                          |
+| **Grafana**          | **Visualisierung** von Sensordaten.                                                              |
+| **InfluxDB**         | **Zeitreihendatenbank** für Messwerte.                                                          |
+| **Mosquitto (MQTT)**  | **Kommunikationsprotokoll** für IoT-Geräte.                                                     |
+| **Portainer**        | **Docker-Verwaltung** per Weboberfläche.                                                         |
+
+💡 **Vorteile**:
+
+- **Einfach**: Keine manuelle Installation – **fertige Container**.
+- **Flexibel**: **Erweiterbar** mit eigenen Docker-Images.
+- **Praktisch**: Ideal für **Schulen, Makerspaces und Entwickler:innen**.
+
+---
+
+## 🎓 **Warum IoTStack für DOITPi?**
+
+IoTStack ist **perfekt für DOITPi**:
+
+| **Zielgruppe**            | **Nutzen**                                                                                     |
+|---------------------------|-------------------------------------------------------------------------------------------------|
+| **Schulen & Hochschulen** | **Praktische IoT-Erfahrung** – ohne lange Einrichtung.                                       |
+| **Makerspaces**           | **Schnelle IoT-Prototypen** mit Docker.                                                        |
+| **Entwickler:innen**      | **Experimentieren** mit IoT-Stacks und DevOps-Tools.                                          |
+
+💡 **Anwendungsfälle**:
+
+- **IoT-Projekte**: Sensoren, Aktoren und Datenbanken **sofort nutzen**.
+- **Datenvisualisierung**: **Grafana-Dashboards** für Echtzeitdaten.
+- **Automatisierung**: **Node-RED** für logische Steuerungen.
+
+---
+
+## 🚀 **IoTStack in der Praxis mit DOITPi**
+
+### **1. IoTStack installieren**
+
+```bash
+# IoTStack-Repository klonen
+git clone https://github.com/gcgarner/IOTstack.git
+cd IOTstack
+```
+
+### **2. Docker-Container starten**
+
+```bash
+# Docker-Compose starten
+docker-compose up -d
+```
+
+### **3. Dienste nutzen**
+
+💡 **Beispiel**:
+
+- **Grafana**: `http://<IP-Adresse-des-Raspberry-Pi>:3000`
+- **Node-RED**: `http://<IP-Adresse-des-Raspberry-Pi>:1880`
+- **Portainer**: `http://<IP-Adresse-des-Raspberry-Pi>:9000`
+
+---
+
+## ❓ **Häufige Fragen zu IoTStack**
+
+| **Frage**                                  | **Antwort**                                                                                     |
+|--------------------------------------------|-------------------------------------------------------------------------------------------------|
+| **Kann ich IoTStack auf dem Raspberry Pi nutzen?** | Ja! IoTStack ist **optimiert** für den Raspberry Pi.                                          |
+| **Welche Dienste sind enthalten?**        | **Node-RED, Grafana, InfluxDB, Mosquitto, Portainer, Adminer** und mehr.                        |
+| **Kann ich eigene Container hinzufügen?** | Ja! IoTStack ist **erweiterbar** mit eigenen Docker-Images.                                    |
+| **Kann ich IoTStack für Bildung nutzen?**  | Ja! Ideal für **Schulen, Hochschulen und Workshops**.                                         |
+
+---
+
+## 📌 **Nächste Schritte mit DOITPi**
+
+- **[IoTStack installieren](link-zu-iotstack-installation)**: IoTStack auf dem Raspberry Pi einrichten.
+- **[Docker und IoTStack](link-zu-docker-iotstack)**: Docker-Container für IoT nutzen.
+- **[Node-RED mit IoTStack](link-zu-nodered-iotstack)**: Grafische IoT-Steuerung einrichten.
+- **[Grafana mit IoTStack](link-zu-grafana-iotstack)**: Sensordaten visualisieren.
+
+---
+
+**💡 Warum IoTStack mit DOITPi?**
+
+- **Einfachheit**: **Sofort einsatzbereit** – keine komplexe Einrichtung.
+- **Flexibilität**: **Vorgefertigte Dienste** für IoT und DevOps.
+- **Praktisch**: **Ideal für Bildung, Makerspaces und Entwickler:innen**!
