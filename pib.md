@@ -1,10 +1,10 @@
 # pib-Roboter – Einfacher Einstieg in Robotik und Automatisierung
 
-Der **pib-Roboter** (*Pi-based Robot*) ist ein **kompaktes, lernfreundliches Robotik-System** auf Basis des **Raspberry Pi**.
+Der **pib-Roboter** (*printable intelligent bot*) ist ein **kompaktes, lernfreundliches Robotik-System** auf Basis des **Raspberry Pi**.
 
 💡 **Was ist der pib-Roboter?**
 
-- **Einfacher Einstieg**: **Robotik, Programmierung und Automatisierung** ohne teure Hardware.
+- **Einfacher Einstieg**: **Robotik, Programmierung und Automatisierung** ohne (relativ) teure Hardware.
 - **Modularer Aufbau**: **Raspberry Pi, Steuerplatine, Robotik-Plattform** mit Motoren, Sensoren und mehr.
 - **Offenes Design**: **Dokumentiert und anpassbar** – perfekt für Bildung, Forschung und Maker-Projekte.
 
