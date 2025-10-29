@@ -1,12 +1,12 @@
-# Ansible
+# Ansible – Automatisierung für DOITPi
 
-**Ansible** ist ein **schlankes, aber mächtiges Automatisierungswerkzeug**, das ursprünglich aus der **Linux- und DevOps-Welt** stammt. Die Grundidee: Statt dutzende Raspberry Pis oder Server **manuell einzurichten**, beschreibst du **einmal in einer Textdatei**, wie dein System aussehen soll – und Ansible **erledigt den Rest**.
+**Ansible** ist ein **schlankes, aber mächtiges Automatisierungswerkzeug** aus der **Linux- und DevOps-Welt**. Die Grundidee: Statt dutzende Raspberry Pis oder Server **manuell einzurichten**, beschreibst du **einmal in einer YAML-Datei**, wie dein System aussehen soll – und Ansible **erledigt den Rest**.
 
 💡 **Wie funktioniert Ansible?**
 
-- Du schreibst **einfache YAML-Dateien** (sogenannte *Playbooks*), die den **Soll-Zustand** deines Systems definieren.
-- Ansible verbindet sich per **SSH** mit den Zielsystemen und stellt sicher, dass der gewünschte Zustand erreicht wird.
-- **Keine Agenten nötig**: Ansible arbeitet **agentenlos** – es muss keine zusätzliche Software auf den Zielsystemen installiert werden.
+- **YAML-Playbooks**: Definiere den **Soll-Zustand** deines Systems in einfachen Textdateien.
+- **Agentenlos**: Arbeitet **nur per SSH** – keine zusätzliche Software auf Zielsystemen nötig.
+- **Idempotenz**: Playbooks können **mehrfach ausgeführt werden**, ohne das System zu beschädigen.
 
 ---
 
@@ -15,12 +15,12 @@
 Mit Ansible kannst du **automatisieren**:
 
 | **Aufgabe**                     | **Beispiel**                                                                                     |
-|---------------------------------|---------------------------------------------------------------------------------------------------|
-| **Pakete installieren**         | `apt:`-Module für Debian/Ubuntu oder `dnf:` für Fedora.                                           |
-| **Dienste verwalten**          | Starten, Stoppen oder Aktivieren von Diensten wie `nginx` oder `docker`.                          |
-| **Konfigurationsdateien verwalten** | Dateien anlegen, ändern oder löschen (z. B. `/etc/nginx/nginx.conf`).                          |
-| **Benutzer und Gruppen verwalten** | Benutzer anlegen, Rechte verwalten oder SSH-Schlüssel hinterlegen.                              |
-| **Netzwerkeinstellungen**      | IP-Adressen, Firewall-Regeln oder Hostnamen konfigurieren.                                       |
+|---------------------------------|-------------------------------------------------------------------------------------------------|
+| **Pakete installieren**         | `apt:` für Debian/Ubuntu, `dnf:` für Fedora.                                                    |
+| **Dienste verwalten**          | Dienste wie `nginx` oder `docker` starten/stoppen.                                             |
+| **Konfigurationsdateien**       | Dateien anlegen oder ändern (z. B. `/etc/nginx/nginx.conf`).                                    |
+| **Benutzer & Gruppen**         | Benutzer anlegen, Rechte verwalten, SSH-Schlüssel hinterlegen.                                 |
+| **Netzwerkeinstellungen**      | IP-Adressen, Firewall-Regeln oder Hostnamen konfigurieren.                                     |
 
 ---
 
@@ -28,66 +28,69 @@ Mit Ansible kannst du **automatisieren**:
 
 Ansible passt ideal zu DOITPi, weil es **Automatisierung einfach und zugänglich** macht:
 
-- **Klassenraum-Szenario**:
-  Stell dir vor, du hast **20 Raspberry Pis** in deinem Kursraum. Statt jeden Pi einzeln per Hand einzurichten, erstellst du **ein Ansible-Playbook** – und in wenigen Minuten laufen **alle Geräte identisch**:
-  - Docker installiert
-  - Dienste gestartet
-  - Benutzer angelegt
-  - Netzwerk sauber konfiguriert
-
-- **Wiederholbarkeit**:
-  Einmal definiert, kannst du das Playbook **beliebig oft ausführen** – perfekt für Workshops, Kurse oder Projekte.
-
-- **Konsistenz**:
-  Alle Systeme sind **identisch konfiguriert** – keine manuellen Fehler oder Abweichungen.
-
-- **Einfacher Einstieg**:
-  YAML ist **einfach zu lesen und zu schreiben** – ideal für Lernende und Lehrkräfte.
+| **Vorteil**               | **Beschreibung**                                                                                     |
+|---------------------------|-------------------------------------------------------------------------------------------------|
+| **Klassenraum-Szenario**  | 20 Raspberry Pis in Minuten **identisch einrichten** (Docker, Dienste, Benutzer, Netzwerk).   |
+| **Wiederholbarkeit**      | Playbooks **beliebig oft ausführen** – perfekt für Workshops oder Kurse.                       |
+| **Konsistenz**            | **Keine manuellen Fehler** – alle Systeme gleich konfiguriert.                               |
+| **Einfacher Einstieg**    | YAML ist **einfach zu lesen** – ideal für Lernende und Lehrkräfte.                            |
 
 ---
 
 ## 📝 **Ein einfaches Ansible-Playbook-Beispiel**
 
-Hier ist ein **Beispiel-Playbook**, das auf allen Raspberry Pis **Docker installiert** und einen Benutzer anlegt:
+**Beispiel:** Docker installieren und Benutzer anlegen:
 
 ```yaml
 ---
 - name: Raspberry Pi Grundkonfiguration
   hosts: all
   become: yes
-
+  vars:
+    username: "doitpi"
+    packages: ["docker.io", "nginx"]
   tasks:
-    - name: Docker installieren
+    - name: Pakete installieren
       apt:
-        name: docker.io
+        name: "{{ packages }}"
         state: present
         update_cache: yes
-
-    - name: Benutzer "doitpi" anlegen
+    - name: Benutzer "{{ username }}" anlegen
       user:
-        name: doitpi
+        name: "{{ username }}"
         shell: /bin/bash
         groups: docker
         append: yes
+  handlers:
+    - name: Restart Nginx
+      service:
+        name: nginx
+        state: restarted
 ```
 
 ### **Wie führe ich das Playbook aus?**
 
 1. Speichere das Playbook als `raspberry_setup.yml`.
-2. Führe es mit folgendem Befehl aus:
+2. Führe es mit:
 
    ```bash
-   ansible-playbook -i <IP-Adressen-der-Pis> raspberry_setup.yml
+   ansible-playbook -i inventory.ini raspberry_setup.yml
    ```
 
-💡 **Tipp für DOITPi-Nutzer:innen**:
+   💡 **Tipp für DOITPi-Nutzer:innen**:
 
-- Nutze **Inventardateien**, um mehrere Raspberry Pis gleichzeitig zu verwalten.
-- Teste Playbooks zuerst mit `--check`, um Änderungen zu simulieren:
+   - Nutze **`--check`**, um Änderungen zu simulieren:
 
-  ```bash
-  ansible-playbook --check -i <IP-Adressen> raspberry_setup.yml
-  ```
+     ```bash
+     ansible-playbook --check -i inventory.ini raspberry_setup.yml
+     ```
+
+   - **SSH-Schlüssel** statt Passwörter verwenden:
+
+     ```bash
+     ssh-keygen -t ed25519
+     ssh-copy-id pi@<IP-Adresse-des-Pi>
+     ```
 
 ---
 
@@ -95,39 +98,29 @@ Hier ist ein **Beispiel-Playbook**, das auf allen Raspberry Pis **Docker install
 
 ### **1. Ansible installieren**
 
-- Auf deinem **Steuerrechner** (z. B. Laptop oder Server):
-
-  ```bash
-  sudo apt update
-  sudo apt install ansible
-  ```
+```bash
+sudo apt update && sudo apt install ansible
+```
 
 ### **2. SSH-Zugriff einrichten**
 
-- Stelle sicher, dass du dich **per SSH** mit deinen Raspberry Pis verbinden kannst:
-
-  ```bash
-  ssh pi@<IP-Adresse-des-Pi>
-  ```
+- **Sicherer Zugriff per SSH-Schlüssel** (siehe Tipp oben).
 
 ### **3. Inventar erstellen**
 
-- Erstelle eine Datei `inventory.ini` mit den IP-Adressen deiner Pis:
+- Erstelle `inventory.ini` mit den IP-Adressen deiner Pis:
 
   ```ini
   [raspberrypis]
   192.168.1.10
   192.168.1.11
-  192.168.1.12
   ```
 
 ### **4. Playbook ausführen**
 
-- Führe dein Playbook mit dem Inventar aus:
-
-  ```bash
-  ansible-playbook -i inventory.ini raspberry_setup.yml
-  ```
+```bash
+ansible-playbook -i inventory.ini raspberry_setup.yml
+```
 
 ---
 
@@ -135,23 +128,35 @@ Hier ist ein **Beispiel-Playbook**, das auf allen Raspberry Pis **Docker install
 
 | **Frage**                                  | **Antwort**                                                                                     |
 |--------------------------------------------|-------------------------------------------------------------------------------------------------|
-| **Brauche ich Root-Rechte?**               | Ja, für die meisten Aufgaben (z. B. Paketinstallation) benötigst du `sudo`-Rechte.              |
-| **Kann ich Ansible auf Windows nutzen?**    | Ja, aber es wird **WSL (Windows Subsystem for Linux)** oder ein Linux-Server empfohlen.         |
-| **Wie verwalte ich mehrere Geräte?**       | Nutze **Inventardateien** oder **Gruppen** in Ansible.                                          |
-| **Was ist der Unterschied zu Puppet/Chef?** | Ansible ist **agentenlos** und nutzt YAML, während Puppet/Chef Agenten benötigen.              |
+| **Brauche ich Root-Rechte?**               | Ja, für Paketinstallation (`become: yes`).                                                     |
+| **Kann ich Ansible auf Windows nutzen?**    | Ja, aber **WSL** oder ein Linux-Server wird empfohlen.                                         |
+| **Wie verwalte ich mehrere Geräte?**       | Mit **Inventardateien** oder **Gruppen** (z. B. `[webserver]`, `[database]`).                   |
+| **Was ist der Unterschied zu Puppet/Chef?** | Ansible ist **agentenlos** und nutzt YAML; Puppet/Chef benötigen Agenten.                     |
+| **Wo finde ich fertige Playbooks?**         | Auf **[Ansible Galaxy](https://galaxy.ansible.com/)** – z. B. für Docker, Nginx, oder Monitoring. |
 
 ---
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
 - **[Ansible-Dokumentation](https://docs.ansible.com/)**: Offizielle Anleitung für Fortgeschrittene.
-- **[DOITPi und Ansible](link-zu-doitpi-ansible)**: Wie du Ansible in DOITPi-Projekten einsetzt.
+- **[DOITPi und Ansible](link-zu-doitpi-ansible)**: Ansible in DOITPi-Projekten einsetzen.
 - **[Playbook-Beispiele](link-zu-playbook-beispielen)**: Praktische Beispiele für IoT und DevOps.
+- **[Ansible Galaxy](https://galaxy.ansible.com/)**: Fertige Rollen für häufige Aufgaben.
 
 ---
 
 **💡 Warum Ansible für DOITPi?**
 
-- **Einfachheit**: Keine Agenten, keine komplexe Infrastruktur – nur YAML und SSH.
-- **Skalierbarkeit**: Egal ob 1 oder 100 Raspberry Pis – Ansible hält alles konsistent.
+- **Einfachheit**: Keine Agenten, nur YAML + SSH.
+- **Skalierbarkeit**: Egal ob 1 oder 100 Raspberry Pis – **konsistente Konfiguration**.
 - **Lernfreundlich**: Perfekt, um **DevOps-Grundlagen** und **Automatisierung** zu vermitteln!
+
+---
+
+### **🔹 Neue Ergänzungen im Überblick**
+
+1. **Idempotenz** erklärt (wichtig für Verständnis).
+2. **Variablen (`vars`) und Handler** im Playbook-Beispiel.
+3. **SSH-Schlüssel-Tipp** für mehr Sicherheit.
+4. **Ansible Galaxy** als Ressource für fertige Rollen.
+5. **`--check`-Modus** für sicheres Testen.
