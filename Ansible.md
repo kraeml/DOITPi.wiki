@@ -1,6 +1,6 @@
 # Ansible – Automatisierung für DOITPi
 
-**Ansible** ist ein **schlankes, aber mächtiges Automatisierungswerkzeug** aus der **Linux- und DevOps-Welt**. Die Grundidee: Statt dutzende Raspberry Pis oder Server **manuell einzurichten**, beschreibst du **einmal in einer YAML-Datei**, wie dein System aussehen soll – und Ansible **erledigt den Rest**.
+**Ansible** ist ein **schlankes, aber mächtiges Automatisierungswerkzeug** aus der **Linux- und DevOps-Welt**. Die Grundidee: Statt dutzende Raspberry Pis oder Server **manuell einzurichten**, beschreibst du **einmal in einer [YAML](../Yaml)-Datei**, wie dein System aussehen soll – und Ansible **erledigt den Rest**.
 
 💡 **Wie funktioniert Ansible?**
 
