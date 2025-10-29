@@ -1,29 +1,78 @@
-# Was ist der PiB-Roboter?
+# PiB-Roboter – Einfacher Einstieg in Robotik und Automatisierung
 
-Der **PiB-Roboter** (PiBot, kurz für **„Pi-based Robot“**) ist ein kompaktes, lernfreundliches Robotik-System auf Basis eines **Raspberry Pi**. Er wurde entwickelt, um den Einstieg in **Robotik, Programmierung und Automatisierung** so leicht wie möglich zu machen – ohne teure Spezialhardware oder komplizierte Setups.
+Der **PiB-Roboter** (*Pi-based Robot*) ist ein **kompaktes, lernfreundliches Robotik-System** auf Basis des **Raspberry Pi**.
 
-Im Kern kombiniert der PiB-Roboter drei Komponenten:  
-1. Einen **Raspberry Pi** (meist ein Pi 4 oder Pi 5) als Recheneinheit.  
-2. Eine **Steuerplatine** mit Motorentreibern, Sensoranschlüssen und Kommunikationsschnittstellen (z. B. I²C, UART).  
-3. Eine **Robotik-Plattform** mit Motoren, Rädern, Akkus und optionalen Sensoren wie Ultraschall, Infrarot oder Kamera.
+💡 **Was ist der PiB-Roboter?**
 
-Das System ist **modular aufgebaut**: Du kannst den Roboter mit neuen Sensoren erweitern, eigene Module anschließen oder über WLAN Befehle senden. Durch das offene Design ist alles dokumentiert und leicht anpassbar – perfekt für **Bildung, Forschung und Maker-Projekte**.
+- **Einfacher Einstieg**: **Robotik, Programmierung und Automatisierung** ohne teure Hardware.
+- **Modularer Aufbau**: **Raspberry Pi, Steuerplatine, Robotik-Plattform** mit Motoren, Sensoren und mehr.
+- **Offenes Design**: **Dokumentiert und anpassbar** – perfekt für Bildung, Forschung und Maker-Projekte.
 
-***
+---
 
-### Wofür eignet sich der PiB-Roboter?
+## 🤖 **Aufbau des PiB-Roboters**
 
-Der PiB-Roboter passt hervorragend zu Lernumgebungen, die auf **praktisches Arbeiten mit moderner Technik** setzen:
+Der PiB-Roboter kombiniert **drei Hauptkomponenten**:
 
-- **Bildungseinrichtungen**: Für Informatik- oder Technikunterricht – ideal, um Grundlagen von **Python**, **Linux**, **Sensorik** oder **künstlicher Intelligenz** zu vermitteln.  
-- **Entwickler:innen und Maker**: Zum schnellen Prototyping autonomer Systeme, z. B. Linienfolger, Hindernisvermeidung oder Objekterkennung mit Kamera.  
-- **Lernende und Studierende**: Um praxisnah zu verstehen, wie Hardware und Software im IoT- oder Robotik-Kontext zusammenspielen.
+| **Komponente**       | **Beschreibung**                                                                                     |
+|-----------------------|-------------------------------------------------------------------------------------------------|
+| **Raspberry Pi**      | **Recheneinheit** (meist Pi 4 oder Pi 5).                                                                 |
+| **Steuerplatine**     | **Motorentreiber, Sensoranschlüsse, Schnittstellen** (I²C, UART).                              |
+| **Robotik-Plattform** | **Motoren, Räder, Akkus, Sensoren** (Ultraschall, Infrarot, Kamera).                          |
 
-Der PiB-Roboter bringt die theoretischen Konzepte aus Mathematik, Physik und Informatik direkt auf die Räder. Du kannst in wenigen Minuten vom Python-Skript zum fahrenden Roboter wechseln – ganz ohne komplizierte Einrichtung.
+💡 **Vorteile**:
 
-***
+- **Modular**: **Erweiterbar** mit neuen Sensoren und Modulen.
+- **Offen**: **Dokumentiert und anpassbar**.
+- **Flexibel**: **WLAN-Steuerung** und einfache Programmierung.
 
-### Warum PiB?
+---
 
-Weil er das macht, was viele Robotik-Plattformen kompliziert gestalten: **Er funktioniert einfach.**  
-Er nutzt **offene Standards**, läuft auf **frei verfügbarer Hardware** und lässt sich vollständig **selbst anpassen**. Damit ist der PiB-Roboter nicht nur ein Spielzeug, sondern ein ernstzunehmendes Lehr- und Entwicklungswerkzeug – ganz im Geist des **Open-Source-Gedankens**.
+## 🎓 **Wofür eignet sich der PiB-Roboter?**
+
+Der PiB-Roboter ist **ideal für**:
+
+| **Zielgruppe**            | **Nutzen**                                                                                     |
+|---------------------------|-------------------------------------------------------------------------------------------------|
+| **Bildungseinrichtungen** | **Praktischer Technikunterricht** – Grundlagen von **Python, Linux, Sensorik, KI**.          |
+| **Entwickler:innen & Maker** | **Schnelles Prototyping** – z. B. Linienfolger, Hindernisvermeidung, Objekterkennung.         |
+| **Lernende & Studierende** | **Praktisches Verständnis** – wie Hardware und Software im IoT-Kontext funktionieren.       |
+
+💡 **Beispiel**:
+
+- **Python-Skript** → **Fahrender Roboter** in Minuten.
+- **Sensoren nutzen** – z. B. Ultraschall für Hindernisvermeidung.
+
+---
+
+## 🚀 **Warum PiB?**
+
+Der PiB-Roboter **macht Robotik einfach**:
+
+| **Vorteil**               | **Beschreibung**                                                                                     |
+|---------------------------|-------------------------------------------------------------------------------------------------|
+| **Einfach**              | **Keine komplizierte Einrichtung** – sofort loslegen.                                          |
+| **Offene Standards**      | **Frei verfügbare Hardware** und Software.                                                       |
+| **Anpassbar**             | **Vollständig selbst anpassbar** – im Geist von Open Source.                                   |
+
+💡 **Ziel**:
+
+- **Lehr- und Entwicklungswerkzeug** – nicht nur ein Spielzeug.
+- **Open-Source-Gedanke**: **Lernen, verstehen, gestalten**.
+
+---
+
+## 📌 **Nächste Schritte mit DOITPi**
+
+- **[PiB-Roboter aufbauen](link-zu-pib-aufbau)**: Hardware zusammenbauen und testen.
+- **[PiB programmieren](link-zu-pib-programmierung)**: Python-Skripte für Robotik schreiben.
+- **[PiB erweitern](link-zu-pib-erweiterungen)**: Neue Sensoren und Module anschließen.
+- **[PiB im Unterricht](link-zu-pib-unterricht)**: Robotik und Automatisierung vermitteln.
+
+---
+
+**💡 Warum PiB-Roboter mit DOITPi?**
+
+- **Einfachheit**: **Schneller Einstieg** in Robotik und Automatisierung.
+- **Flexibilität**: **Modular und anpassbar** – für jedes Projekt.
+- **Praktisch**: **Ideal für Bildung, Forschung und Maker-Projekte**!
