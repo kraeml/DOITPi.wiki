@@ -1,8 +1,8 @@
-# PiB-Roboter – Einfacher Einstieg in Robotik und Automatisierung
+# pib-Roboter – Einfacher Einstieg in Robotik und Automatisierung
 
-Der **PiB-Roboter** (*Pi-based Robot*) ist ein **kompaktes, lernfreundliches Robotik-System** auf Basis des **Raspberry Pi**.
+Der **pib-Roboter** (*Pi-based Robot*) ist ein **kompaktes, lernfreundliches Robotik-System** auf Basis des **Raspberry Pi**.
 
-💡 **Was ist der PiB-Roboter?**
+💡 **Was ist der pib-Roboter?**
 
 - **Einfacher Einstieg**: **Robotik, Programmierung und Automatisierung** ohne teure Hardware.
 - **Modularer Aufbau**: **Raspberry Pi, Steuerplatine, Robotik-Plattform** mit Motoren, Sensoren und mehr.
@@ -10,9 +10,9 @@ Der **PiB-Roboter** (*Pi-based Robot*) ist ein **kompaktes, lernfreundliches Rob
 
 ---
 
-## 🤖 **Aufbau des PiB-Roboters**
+## 🤖 **Aufbau des pib-Roboters**
 
-Der PiB-Roboter kombiniert **drei Hauptkomponenten**:
+Der pib-Roboter kombiniert **drei Hauptkomponenten**:
 
 | **Komponente**       | **Beschreibung**                                                                                     |
 |-----------------------|-------------------------------------------------------------------------------------------------|
@@ -28,9 +28,9 @@ Der PiB-Roboter kombiniert **drei Hauptkomponenten**:
 
 ---
 
-## 🎓 **Wofür eignet sich der PiB-Roboter?**
+## 🎓 **Wofür eignet sich der pib-Roboter?**
 
-Der PiB-Roboter ist **ideal für**:
+Der pib-Roboter ist **ideal für**:
 
 | **Zielgruppe**            | **Nutzen**                                                                                     |
 |---------------------------|-------------------------------------------------------------------------------------------------|
@@ -45,9 +45,9 @@ Der PiB-Roboter ist **ideal für**:
 
 ---
 
-## 🚀 **Warum PiB?**
+## 🚀 **Warum pib?**
 
-Der PiB-Roboter **macht Robotik einfach**:
+Der pib-Roboter **macht Robotik einfach**:
 
 | **Vorteil**               | **Beschreibung**                                                                                     |
 |---------------------------|-------------------------------------------------------------------------------------------------|
@@ -64,14 +64,14 @@ Der PiB-Roboter **macht Robotik einfach**:
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[PiB-Roboter aufbauen](link-zu-pib-aufbau)**: Hardware zusammenbauen und testen.
-- **[PiB programmieren](link-zu-pib-programmierung)**: Python-Skripte für Robotik schreiben.
-- **[PiB erweitern](link-zu-pib-erweiterungen)**: Neue Sensoren und Module anschließen.
-- **[PiB im Unterricht](link-zu-pib-unterricht)**: Robotik und Automatisierung vermitteln.
+- **[pib-Roboter aufbauen](link-zu-pib-aufbau)**: Hardware zusammenbauen und testen.
+- **[pib programmieren](link-zu-pib-programmierung)**: Python-Skripte für Robotik schreiben.
+- **[pib erweitern](link-zu-pib-erweiterungen)**: Neue Sensoren und Module anschließen.
+- **[pib im Unterricht](link-zu-pib-unterricht)**: Robotik und Automatisierung vermitteln.
 
 ---
 
-**💡 Warum PiB-Roboter mit DOITPi?**
+**💡 Warum pib-Roboter mit DOITPi?**
 
 - **Einfachheit**: **Schneller Einstieg** in Robotik und Automatisierung.
 - **Flexibilität**: **Modular und anpassbar** – für jedes Projekt.
