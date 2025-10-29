@@ -1,28 +1,102 @@
 # CustomPiOS – Eigene Raspberry-Pi-Distributionen leicht gebaut
 
-Wer regelmäßig mit dem Raspberry Pi experimentiert – sei es als Mediaserver, als IoT-Controller oder als schmales NAS – kennt das Problem: Immer wieder neu aufgesetzte SD-Karten, dutzende von Hand installierte Pakete und einmalige Konfigurationsschritte, die man nach ein paar Monaten garantiert vergessen hat. Für solche Fälle lohnt sich ein automatisierter, reproduzierbarer Bauprozess für eigene Systemabbilder. Genau an dieser Stelle setzt CustomPiOS an.
+**CustomPiOS** ist ein **mächtiges Open-Source-Tool**, das den **automatisierten Bau eigener Linux-Distributionen** für den **Raspberry Pi** vereinfacht.
 
-## Was ist CustomPiOS?
+💡 **Warum CustomPiOS?**
 
-CustomPiOS ist ein mächtiges Open-Source-Tool, das den Bauprozess eigener Linux-Derivate für ARM-Plattformen wie den Raspberry Pi deutlich vereinfacht. Im Kern nimmt es ein bestehendes Image – etwa das aktuelle Raspberry Pi OS – auseinander, fügt nach Belieben Software, Konfigurationen und Scripte ein und packt alles wieder ordentlich zusammen. So entstehen maßgeschneiderte Betriebssystemabbilder, die alle Wünsche erfüllen – und die sich auf beliebig viele Karten flashen lassen, ohne jedes Mal dieselbe Arbeit zu wiederholen.
+- **Reproduzierbare Images**: Kein manuelles Aufsetzen von SD-Karten.
+- **Automatisierung**: Software, Konfigurationen und Skripte werden **automatisch integriert**.
+- **Flexibilität**: Ideal für **Bildung, IoT-Projekte oder DevOps**.
 
-## Installation und Arbeitsweise
+---
 
-Der eigentliche Clou: Der komplette Build-Prozess läuft in einem Docker-Container. Damit spielt es keine Rolle, ob Sie mit Linux, macOS oder sogar Windows arbeiten. Nach dem Klonen des Repositories und kurzer Konfiguration starten Sie den Bauprozess einfach via Docker oder – komfortabler – mit Docker Compose. Beispiel:
+## 🔧 **Was ist CustomPiOS?**
 
-```sh
+CustomPiOS **vereinfacht den Bauprozess** eigener Linux-Derivate für **ARM-Plattformen** (z. B. Raspberry Pi):
+
+| **Feature**               | **Beschreibung**                                                                                     |
+|---------------------------|-------------------------------------------------------------------------------------------------|
+| **Image-Anpassung**       | Bestehende Images (z. B. Raspberry Pi OS) werden **modifiziert**.                            |
+| **Software-Integration**  | Pakete, Konfigurationen und Skripte werden **automatisch hinzugefügt**.                       |
+| **Docker-basiert**         | Der Build-Prozess läuft in einem **Docker-Container** – plattformunabhängig.                  |
+
+💡 **Vorteile**:
+
+- **Zeitersparnis**: Kein manuelles Installieren von Paketen.
+- **Reproduzierbarkeit**: Images lassen sich **jederzeit neu erstellen**.
+- **Skalierbarkeit**: Ideal für **Klassen, Makerspaces oder Projekte**.
+
+---
+
+## 🚀 **Installation und Arbeitsweise**
+
+CustomPiOS nutzt **Docker** für den Build-Prozess:
+
+### **1. Repository klonen**
+
+```bash
+git clone https://github.com/guysoft/CustomPiOS.git
+cd CustomPiOS
+```
+
+### **2. Build-Prozess starten**
+
+```bash
 cd meinprojekt/src
 docker run -v `pwd`:/distro --name mydistro_builder --device /dev/loop-control guysoft/custompios:devel
 ```
 
-Praktisch: Selbst erstellte Varianten (z.B. mit unterschiedlichen Serverdiensten oder Geräteeinstellungen) landen getrennt in eigenen Workspace-Ordnern.
+💡 **Tipp**:
 
-## Typische Anwendungsfälle
+- **Docker Compose** für komfortablere Nutzung:
 
-Ein Beispiel: Sie betreuen eine Schulklasse, in der jeder Schüler am Raspberry Pi arbeitet. Sie möchten nicht jeden Pi von Hand einrichten, sondern ein vorbereitetes Image verteilen – mit installiertem Python, ein paar zusätzlichen Lernprogrammen und einer sicheren Netzwerkeinbindung. Mit CustomPiOS passen Sie ein Master-Image automatisch an und verteilen es in Minuten auf alle Geräte.
+  ```bash
+  docker-compose up
+  ```
 
-Oder: Sie möchten für Ihr Heimautomationsprojekt ein Image bereitstellen, das Ihren MQTT-Broker, Home Assistant und Node-RED bereits so vorkonfiguriert enthält, wie es die Familie erwartet – SD-Karte flashen, Pi starten, loslegen. Dank Docker ist das auch auf Ihrem Laptop im Urlaub kein Problem.
+- **Workspace-Ordnern**: Jede Variante (z. B. mit unterschiedlichen Serverdiensten) wird **getrennt verwaltet**.
 
-## Fazit
+---
 
-CustomPiOS spart Zeit, verhindert Fehler und sorgt für dokumentierte, automatisierte Abläufe in der Bild-Erstellung. Für alle, die mehr als einen Raspberry Pi betreiben oder regelmäßig Systemabbilder anpassen, ist das Tool ein echter Gewinn – und offenbart, wie elegant Linux-Automatisierung heute gelöst werden kann.
+## 🎓 **Typische Anwendungsfälle**
+
+CustomPiOS ist **ideal für Bildung, IoT und DevOps**:
+
+| **Anwendung**               | **Beispiel**                                                                                     |
+|-----------------------------|-------------------------------------------------------------------------------------------------|
+| **Schulklassen**            | Vorbereitetes Image mit **Python, Lernprogrammen und Netzwerkeinbindung**.                     |
+| **Heimautomation**          | Image mit **MQTT-Broker, Home Assistant und Node-RED**.                                         |
+| **DevOps-Projekte**         | Automatisierte Bereitstellung von **vorkonfigurierten Images**.                              |
+
+💬 **Beispiel**:
+
+- **Schulklasse**: Ein Image für alle Schüler:innen – **vorkonfiguriert und bereit zum Flashen**.
+- **Heimautomation**: Image mit **MQTT, Home Assistant und Node-RED** – einfach flashen und starten.
+
+---
+
+## ❓ **Häufige Fragen zu CustomPiOS**
+
+| **Frage**                                  | **Antwort**                                                                                     |
+|--------------------------------------------|-------------------------------------------------------------------------------------------------|
+| **Kann ich CustomPiOS auf Windows nutzen?** | Ja! Dank **Docker** läuft CustomPiOS auf **Linux, macOS und Windows**.                          |
+| **Wie lange dauert ein Build?**           | Abhängig von der Hardware – meist **10–30 Minuten**.                                           |
+| **Kann ich mehrere Images verwalten?**     | Ja! Jede Variante wird in **eigenen Workspace-Ordnern** verwaltet.                            |
+| **Kann ich CustomPiOS für den Raspberry Pi 5 nutzen?** | Ja! CustomPiOS unterstützt **alle Raspberry-Pi-Modelle**.                                       |
+
+---
+
+## 📌 **Nächste Schritte mit DOITPi**
+
+- **[CustomPiOS installieren](link-zu-custompios-installation)**: CustomPiOS auf deinem System einrichten.
+- **[Images anpassen](link-zu-custompios-images)**: Software und Konfigurationen integrieren.
+- **[CustomPiOS und Docker](link-zu-custompios-docker)**: Build-Prozess mit Docker optimieren.
+- **[CustomPiOS für Bildung](link-zu-custompios-bildung)**: Images für Schulklassen erstellen.
+
+---
+
+**💡 Warum CustomPiOS mit DOITPi?**
+
+- **Effizienz**: Images werden **automatisiert und reproduzierbar** erstellt.
+- **Flexibilität**: Von **Bildung** bis **IoT** – CustomPiOS passt sich an.
+- **Praktisch**: Ideal für **Klassen, Makerspaces und DevOps-Projekte**!
