@@ -1,1 +1,1 @@
-Foo links hier
+Für Eilige: [Installation von DoItPi](Installation)

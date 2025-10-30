@@ -47,7 +47,7 @@ DOITPi richtet sich an:
    - **Browser**: Öffne die Weboberfläche unter `http://<deine-pi-ip>`.
    - **SSH**: Verbinde dich per `ssh pi@<deine-pi-ip>`.
 
-💡 **Tipp für Lehrkräfte**: Nutze das [ToDo Schnellstart-Dokument](link-zur-weitere-seite) für eine **schrittweise Anleitung** im Unterricht.
+💡 **Tipp für Lehrkräfte**: Nutze das [Schnellstart-Dokument](Installation) für eine **schrittweise Anleitung** im Unterricht.
 
 ---
 
