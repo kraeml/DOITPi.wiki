@@ -99,7 +99,7 @@ Scratch bleibt die **ideale Plattform** für **spielerisches Lernen**:
 
 ## Fazit
 
-**💡 Fazit: Blockly vs. Scratch (2025)**
+💡 Fazit: Blockly vs. Scratch (2025)
 
 - **Blockly**: **Modulares Schweizer Taschenmesser** für Entwickler:innen – **keine fertige Plattform**, sondern ein **Baukasten** für eigene Tools.
 - **Scratch**: **Buntes Rundum-Sorglos-Paket** für Einsteiger:innen – **fixfertige Lernumgebung** für kreative Projekte.
