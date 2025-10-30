@@ -73,5 +73,5 @@ DOITPi lebt von deiner Beteiligung! Du kannst:
 **📌 Nächste Schritte:**
 
 - [Schnellstart-Anleitung](Installation) – Schritt-für-Schritt zum ersten Projekt.
-- [Systemanforderungen](Installation#Voraussetzungen) – Welche Hardware brauchst du?
+- [Systemanforderungen](Installation#-voraussetzungen) – Welche Hardware brauchst du?
 - [ToDo Use Cases](link) – Inspiration für eigene Projekte.
