@@ -91,7 +91,9 @@ Webots ist eine **etablierte Open-Source-3D-Simulationssoftware** für Roboter. 
 
 ---
 
-**💡 Fazit: Die perfekte Kombination für DOITPi**
+## Fazit
+
+💡 Fazit: Die perfekte Kombination für DOITPi
 
 - **Blockly** für den **schnellen Einstieg** und kreative Lernumgebungen.
 - **Node-RED** für **komplexe Automatisierungen** und IoT-Integrationen.
