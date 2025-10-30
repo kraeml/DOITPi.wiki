@@ -1,34 +1,12 @@
----
-title: "Raspberry Pi: Installation eines benutzerdefinierten Images"  # Titel des Dokuments
-author: "Michael Schaar"  # Autor:innenangabe
-date: "2025-10-13"        # Aktualisiertes Datum (heute)
-subject: "Technische Anleitung für Raspberry Pi mit DOITPi-Image"  # Thema/Kontext
-keywords:                  # Suchbegriffe für die Dokumentation
-  - Raspberry Pi
-  - DOITPi
-  - microSD-Karte
-  - SSH
-  - WLAN-Konfiguration
-  - GitHub-Artifacts
-lang: "de"                 # Sprache: Deutsch
-toc: true                  # Inhaltsverzeichnis aktivieren
-numbersections: true       # Kapitelnummerierung (1., 1.1, 1.2, ...)
-fontsize: 12pt             # Schriftgröße
-mainfont: "DejaVu Sans"     # Hauptschriftart (gut lesbar)
-monofont: "JetBrains Mono"  # Schriftart für Code/Terminal-Beispiele
-geometry: "a4paper, margin=2.5cm"  # Seitenformat (DIN A4, 2,5 cm Rand)
-linkcolor: "blue"          # Farbe für Hyperlinks
-urlcolor: "blue"            # Farbe für URLs
----
-
 # **Raspberry Pi: Vorgefertigtes Image installieren und konfigurieren**
 
-**Ziel:** Diese Anleitung führt dich Schritt für Schritt durch die Installation eines vorkonfigurierten Raspberry Pi-Images – von Download bis zum ersten Start. **Alle Einstellungen (Hostname, WLAN, SSH, Sprache, Tastatur, Zeitzone) werden direkt im Raspberry Pi Imager vorgenommen.**  
+**Ziel:** Diese Anleitung führt dich Schritt für Schritt durch die Installation eines vorkonfigurierten Raspberry Pi-Images – von Download bis zum ersten Start. **Alle Einstellungen (Hostname, WLAN, SSH, Sprache, Tastatur, Zeitzone) werden direkt im Raspberry Pi Imager vorgenommen.**
+
 **Zielgruppe:** Kurs-Teilnehmende und Einsteiger:innen mit Grundkenntnissen.
 
 * * *
 
-## WICHTIGER HINWEIS: DATENVERLUST AUF DER SD-KARTE!
+## WICHTIGER HINWEIS: DATENVERLUST AUF DER SD-KARTE
 
 **Bevor du fortfährst:**
 
@@ -78,7 +56,7 @@ Lade das Image von GitHub herunter:
 
 ## Image auf microSD-Karte schreiben & konfigurieren
 
-Siehe auch: https://www.raspberrypi.com/documentation/computers/getting-started.html#installing-the-operating-system
+Siehe auch: <https://www.raspberrypi.com/documentation/computers/getting-started.html#installing-the-operating-system>
 
 **Schritt 1:** Lege die microSD-Karte in den PC ein.
 
@@ -93,7 +71,7 @@ Siehe auch: https://www.raspberrypi.com/documentation/computers/getting-started.
 
 ## Erweiterte Einstellungen festlegen
 
-Siehe auch: https://www.raspberrypi.com/documentation/computers/getting-started.html#advanced-options
+Siehe auch: <https://www.raspberrypi.com/documentation/computers/getting-started.html#advanced-options>
 
 Hier werden **alle Konfigurationen** vor dem Schreiben gesetzt:
 
@@ -122,7 +100,7 @@ Hier werden **alle Konfigurationen** vor dem Schreiben gesetzt:
 
 ## Raspberry Pi starten & verbinden
 
-Siehe auch: https://www.raspberrypi.com/documentation/computers/getting-started.html#set-up-your-raspberry-pi
+Siehe auch: <https://www.raspberrypi.com/documentation/computers/getting-started.html#set-up-your-raspberry-pi>
 
 1. Stecke die microSD-Karte in den Pi.
 2. **Stromversorgung anschließen** – der Pi startet automatisch.
@@ -141,7 +119,7 @@ ssh pi@piXY.local  # Beispiel: ssh pi@pi01.local
 - **Benutzername:** Dein gewählter Name (Standard: `pi`).
 - **Passwort:** Das von dir gesetzte Passwort.
 
-** Tipp:** Falls die Verbindung scheitert:
+**Tipp:** Falls die Verbindung scheitert:
 
 - Prüfe die **Netzwerkverbindung** (`ping piXY.local`).
 - Kontrolliere, ob **SSH aktiviert** wurde.
@@ -187,7 +165,7 @@ passwd
   ```bash
     sudo apt update && sudo apt full-upgrade -y
   ```
-  
+
 * * *
 
 ## Nützliche Ressourcen
