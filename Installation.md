@@ -75,6 +75,7 @@ Siehe auch: [Raspberry Pi Dokumentation – Erweiterte Optionen](https://www.ras
 | **Zeitzone**           | `Europe/Berlin`              |                                                                                                 |
 | **Tastaturlayout**     | `de` (Deutsch)               |                                                                                                 |
 | **Sprache**            | `de_DE.UTF-8`                |                                                                                                 |
+| **Telemetry**          | deaktivieren                 | Telemetriedaten in der Schule sind schwierig.                                                  |
 
 **Bestätige mit "Speichern".**
 

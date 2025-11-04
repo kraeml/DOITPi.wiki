@@ -65,7 +65,7 @@ DOITPi lebt von deiner Beteiligung! Du kannst:
 
 | Frage                                  | Antwort                                                                 |
 |----------------------------------------|-------------------------------------------------------------------------|
-| **Brauche ich Vorkenntnisse?**         | Nein! DOITPi ist für Anfänger:innen konzipiert. Grundkenntnisse in Linux helfen, sind aber nicht zwingend. |
+| **Brauche ich Vorkenntnisse?**         | Nein! DOITPi ist für Anfänger:innen konzipiert. Grundkenntnisse in Linux helfen, sind aber nicht zwingend notwendig. |
 | **Welche Hardware wird unterstützt?**   | DOITPi läuft auf **Raspberry Pi 3/4/5** (arm64/armhf).                 |
 | **Kann ich DOITPi im Unterricht nutzen?** | Ja! Für den Einsatz in Schulen und Hochschulen konzipiert. DOITPi eignet sich für Kurse zu IoT, Robotik, Linux oder DevOps. |
 
@@ -74,4 +74,4 @@ DOITPi lebt von deiner Beteiligung! Du kannst:
 
 - [Schnellstart-Anleitung](Installation) – Schritt-für-Schritt zum ersten Projekt.
 - [Systemanforderungen](Installation#-voraussetzungen) – Welche Hardware brauchst du?
-- [ToDo Use Cases](link) – Inspiration für eigene Projekte.
+- [Use Cases](Anwendungsfaelle) – Inspiration für eigene Projekte.
