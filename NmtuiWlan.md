@@ -92,20 +92,16 @@
 
   ```bash
   ip a show wlan0  # IP-Adresse anzeigen
-  ping google.com  # Internetverbindung testen
+  ping -c 2 www.heise.de  # Internetverbindung testen
   ```
 
 - **Automatischer Start**: DOITPi speichert WLAN-Einstellungen **persistent** – nach Neustart wird die Verbindung automatisch hergestellt.
-- **Vertiefung**:
-  - [DOITPi + Node-RED: IoT-Daten per WLAN senden](https://doitpi.de/node-red-iot)
-  - [WLAN als Access Point einrichten (AutoHotspot)](https://doitpi.de/autohotspot)
 
 ---
 
 ## 🤝 **Community & Hilfe**
 
-- **Fragen?** Besuche unser [DOITPi-Forum](https://forum.doitpi.de).
-- **Fehler gefunden?** Melde ihn auf [GitHub](https://github.com/doitpi/issues).
+- **Fehler gefunden?** Melde ihn auf [GitHub](https://github.com/kraeml/DOITPi/issues).
 
 ---
 
@@ -116,5 +112,3 @@
 ### **📚 Quellen & Weiterlesen**
 
 - [Linux-Bibel: `nmtui` im Detail](https://linux-bibel.at/index.php/2023/09/02/nmcli-und-nmtui-netzwerkkonfiguration-unter-linux-am-terminal/)
-- [SystemPeaker: WLAN mit `nmtui` verwalten](https://systempeaker.com/de/Linux/So-verwalten-Sie-Linux--WLAN--Netzwerke-mit-nmtui-2/)
-- [DOITPi-Dokumentation: Netzwerkeinrichtung](https://docs.doitpi.de/netzwerk)
