@@ -24,7 +24,7 @@ Du willst **sofort loslegen**? Hier ist der **direkte Weg** zur Installation:
 
 ---
 
-**⚡ DOITPi Auto-Hotspot**
+**⚡ DOITPi [Auto-Hotspot](Autohotspot)**
 
 **Immer verbunden – automatisch!**
 
