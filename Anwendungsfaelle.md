@@ -113,7 +113,7 @@ FAQ zu DOITPi-Projekten
 
 ---
 
-## 🎉 Fertig!
+## 🎉 Fertig
 
 Mit diesen Projekten bringst du **moderne Technologien** in deinen Unterricht, dein Labor oder dein Maker-Projekt. Egal, ob du **Software entwickeln**, **Netzwerke aufbauen** oder **Roboter steuern** möchtest – DOITPi bietet dir die perfekte Plattform.
 
