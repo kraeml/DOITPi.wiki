@@ -1,4 +1,4 @@
-# 🚀 **DOITPi-Projekte: Von der Entwicklungsmaschine bis zum Klassenzimmer-Netzwerk**
+# 🚀 DOITPi-Projekte: Von der Entwicklungsmaschine bis zum Klassenzimmer-Netzwerk
 
 **Ziel**: Entdecke, wie du **DOITPi** in verschiedenen Projekten einsetzen kannst – von der **Entwicklungsmaschine** über **Klassenzimmer-Netzwerke** bis hin zum **DoItPib-Roboter**. Diese Projekte sind ideal für **Einsteiger:innen, Lehrkräfte und Entwickler:innen**, die IoT, DevOps und Robotik praktisch umsetzen möchten.
 
@@ -10,7 +10,7 @@
 
 ---
 
-## 📌 **Übersicht der DOITPi-Projekte**
+## 📌 Übersicht der DOITPi-Projekte
 
 DOITPi-Projekte im Überblick
 
@@ -22,9 +22,9 @@ DOITPi-Projekte im Überblick
 
 ---
 
-## 🛠️ **Projekt 1: Die Entwicklungsmaschine**
+## 🛠️ Projekt 1: Die Entwicklungsmaschine
 
-### **Ziel**
+### Ziel
 
 Eine **fertige Entwicklungsplattform** auf Basis von DOITPi, die alles bietet, was du für **Softwareentwicklung, DevOps und IoT-Prototyping** brauchst.
 
@@ -32,9 +32,10 @@ Da ich keine direkten Bilder hochladen oder speichern kann, kann ich dir den Mar
 
 ---
 
-## 🛠️ **Projekt 1: Die Entwicklungsmaschine**
+## 🛠️ Projekt 1: Die Entwicklungsmaschine
 
-### **Ziel**
+### Ziel
+
 Eine **fertige Entwicklungsplattform** auf Basis von DOITPi, die alles bietet, was du für **Softwareentwicklung, DevOps und IoT-Prototyping** brauchst.
 
 ---
@@ -43,7 +44,7 @@ Hier siehst du die DOITPi-Entwicklungsmaschine:
 
 ![DOITPi Entwicklungsmaschine](pictures/rdf-dev.png)
 
-### **Vorteile**
+### Vorteile
 
 ✅ **All-in-One-Lösung**: Docker, Node-RED und ROS2 vorinstalliert.
 
@@ -51,7 +52,7 @@ Hier siehst du die DOITPi-Entwicklungsmaschine:
 
 ✅ **Ideal für den Unterricht**: Vorbereitete Beispiele für DevOps-Pipelines und IoT-Anwendungen.
 
-### **Anwendungsbeispiele**
+### Anwendungsbeispiele
 
 - **DevOps-Kurse**: Automatisierte Bereitstellung von Anwendungen mit Docker.
 - **IoT-Prototyping**: Schnelle Entwicklung von Sensoranwendungen mit Node-RED.
@@ -59,18 +60,22 @@ Hier siehst du die DOITPi-Entwicklungsmaschine:
 
 ---
 
-## 📡 **Projekt 2: DOITPi als Klassenzimmer-Netz mit WLAN-Hotspot und Mobilfunkanbindung**
+## 📡 Projekt 2: DOITPi als Klassenzimmer-Netz mit WLAN-Hotspot und Mobilfunkanbindung
 
-### **Ziel**
+### Ziel
 
 Ein **mobiles Klassenzimmer-Netzwerk**, das unabhängig von der Schul-IT funktioniert. Ideal für **Schulen mit instabiler Internetverbindung** oder für **Outdoor-Projekte**.
 
 ### **Vorteile**
+
 ✅ **Mobil und flexibel**: Funktioniert überall – ob im Klassenzimmer, im Schulhof oder auf Exkursionen.
+
 ✅ **Sicher**: Integrierte Firewall und VPN für geschützte Verbindungen.
+
 ✅ **Einfach zu verwalten**: Zentrale Steuerung über DOITPi-Dashboard.
 
-### **Anwendungsbeispiele**
+### Anwendungsbeispiele
+
 - **Digitaler Unterricht ohne Schul-IT**: Nutze das DOITPi-Netzwerk für Tablets, Laptops und IoT-Geräte.
 - **Outdoor-Projekte**: Messung von Umweltdaten mit Sensoren und Echtzeit-Auswertung im Klassenzimmer-Netz.
 - **Notfall-Internet**: Mobilfunkanbindung als Backup bei Ausfall des Schulnetzwerks.
@@ -79,17 +84,19 @@ Ein **mobiles Klassenzimmer-Netzwerk**, das unabhängig von der Schul-IT funktio
 
 ## 🤖 **Projekt 3: Der DoItPib-Roboter**
 
-### **Ziel**
+### Ziel
 
 Ein **modularer Roboter** für Bildung und Forschung, der über **DOITPi und ROS2** gesteuert wird. Perfekt für **Robotik-Kurse, Wettbewerbe und Forschungsprojekte**.
 
-### **Vorteile**
+### Vorteile
 
 ✅ **Modularer Aufbau**: Einfache Anpassung an verschiedene Aufgaben (z. B. Linienfolger, Greifarm, autonomes Fahren).
+
 ✅ **ROS2-Integration**: Nahtlose Anbindung an DOITPi für Sensorik, Steuerung und Simulation.
+
 ✅ **Bildungsfreundlich**: Vorbereitete Unterrichtsmaterialien und Code-Beispiele.
 
-### **Anwendungsbeispiele**
+### Anwendungsbeispiele
 
 - **Robotik-Kurse**: Einführung in ROS2 und Python-Programmierung.
 - **Wettbewerbe**: Vorbereitung auf Robotik-Wettbewerbe wie die World Robot Olympiad (WRO).
@@ -97,7 +104,7 @@ Ein **modularer Roboter** für Bildung und Forschung, der über **DOITPi und ROS
 
 ---
 
-## ❓ **Häufige Fragen (FAQ)**
+## ❓ Häufige Fragen (FAQ)
 
 FAQ zu DOITPi-Projekten
 
@@ -110,7 +117,7 @@ FAQ zu DOITPi-Projekten
 
 ---
 
-## 📌 **Nächste Schritte**
+## 📌 Nächste Schritte
 
 - **🔧 Entwicklungsmaschine einrichten**: [Anleitung zur Installation von DOITPi als DevOps-Umgebung](https://doitpi.de/dev-machine)
 - **📡 Klassenzimmer-Netz aufbauen**: [Schritt-für-Schritt-Anleitung für WLAN-Hotspot und Mobilfunk](https://doitpi.de/klassenzimmer-netz)
@@ -118,13 +125,14 @@ FAQ zu DOITPi-Projekten
 
 ---
 
-## 🎉 **Fertig!**
+## 🎉 Fertig!
 
 Mit diesen Projekten bringst du **moderne Technologien** in deinen Unterricht, dein Labor oder dein Maker-Projekt. Egal, ob du **Software entwickeln**, **Netzwerke aufbauen** oder **Roboter steuern** möchtest – DOITPi bietet dir die perfekte Plattform.
 
 **🤝 Fragen oder Ideen?** Tausche dich in unserem [Forum](https://forum.doitpi.de) aus oder teile deine Projekte mit **#DOITPi**!
 
 ---
+
 **📌 Was interessiert dich am meisten?**
 
 - Möchtest du eine **detaillierte Anleitung** zu einem der Projekte?
