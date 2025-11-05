@@ -16,7 +16,7 @@ DOITPi richtet sich an:
 
 ## 💡 **Was bietet DOITPi?**
 
-| Feature                | Beschreibung                                                                 |
+| **Feature**                | **Beschreibung**                                                                 |
 |------------------------|------------------------------------------------------------------------------|
 | **Fertiges Image**     | Ein vorinstalliertes **[Raspberry Pi OS Lite](RaspbianOsLite)** mit allen Tools – einfach flashen und starten! |
 | **DevOps-Tools**       | [Ansible](Ansible), [Docker](Docker), [Git](Git), [CI/CD](CiCd) – alles vorbereitet für Automatisierung und Infrastruktur. |
