@@ -24,4 +24,15 @@ Du willst **sofort loslegen**? Hier ist der **direkte Weg** zur Installation:
 
 ---
 
+**⚡ DOITPi Auto-Hotspot**
+
+**Immer verbunden – automatisch!**
+
+- **Aktiviert sich selbst**, wenn kein WLAN verfügbar ist.
+- **SSID:** `AP_<Hostname>` | **Passwort:** `123456789`
+- **Zugriff per Browser/SSH** – ideal für Headless-Betrieb.
+- **Automatische Umschaltung** alle 60 Sekunden.
+
+🔒 *Passwort anpassen!* 🔧
+
 **Kurz, klar, direkt zum Ziel** – perfekt für alle, die keine Zeit verlieren wollen! 😊
