@@ -31,6 +31,8 @@ Du willst **sofort loslegen**? Hier ist der **direkte Weg** zur Installation:
 - **Aktiviert sich selbst**, wenn kein WLAN verfügbar ist.
 - **SSID:** `AP_<Hostname>` | **Passwort:** `123456789`
 - **Zugriff per Browser/SSH** – ideal für Headless-Betrieb.
+  - [CodeServer (für webbasiertes Code-Editing)](Codeserver)
+  - [Node-RED (für visuelles IoT- ROS2-Programmieren)](NodeRed)
 - **Automatische Umschaltung** alle 60 Sekunden.
 
 🔒 *Passwort anpassen!* 🔧
