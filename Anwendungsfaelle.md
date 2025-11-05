@@ -46,7 +46,9 @@ Hier siehst du die DOITPi-Entwicklungsmaschine:
 ### **Vorteile**
 
 ✅ **All-in-One-Lösung**: Docker, Node-RED und ROS2 vorinstalliert.
+
 ✅ **Schneller Einstieg**: Keine komplexe Einrichtung – einfach Image flashen und loslegen.
+
 ✅ **Ideal für den Unterricht**: Vorbereitete Beispiele für DevOps-Pipelines und IoT-Anwendungen.
 
 ### **Anwendungsbeispiele**
