@@ -6,7 +6,7 @@ DOITPi ist **Open Source** und steht unter der **[MIT-Lizenz](LICENSE)**.
 - **Dokumentation:** [Wiki](https://github.com/kraeml/DOITPi/wiki)
 - **Releases:** [Aktuelles Image herunterladen](https://github.com/kraeml/DOITPi/releases/latest)
 
-> **Hinweis:** DOITPi nutzt Tools und Bibliotheken Dritter. Die jeweiligen Lizenzen finden Sie in den [Danksagungen](#danksagungen).
+> **Hinweis:** DOITPi nutzt Tools und Bibliotheken Dritter. Die jeweiligen Lizenzen finden Sie in den [Danksagungen](#-abh%C3%A4ngigkeiten--danksagungen).
 
 ---
 
