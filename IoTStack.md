@@ -55,7 +55,7 @@ IoTStack ist **perfekt für DOITPi**:
 
 ```bash
 # IoTStack-Repository klonen
-git clone https://github.com/gcgarner/IOTstack.git
+git clone https://github.com/SensorsIot/IOTstack
 cd IOTstack
 ```
 
