@@ -1,4 +1,4 @@
-H# Programmierung & Skripting
+# Programmierung & Skripting
 
 Mit einem **Raspberry Pi** kannst du **viele Aufgaben automatisieren** – vom Systemstart bis zur Sensorsteuerung. **Programmierung & Skripting** hilft dir dabei, **Arbeit zu sparen** und Abläufe **reproduzierbar** zu gestalten.
 
