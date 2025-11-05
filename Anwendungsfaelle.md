@@ -24,25 +24,13 @@ DOITPi-Projekte im Überblick
 
 ## 🛠️ Projekt 1: Die Entwicklungsmaschine
 
-### Ziel
-
-Eine **fertige Entwicklungsplattform** auf Basis von DOITPi, die alles bietet, was du für **Softwareentwicklung, DevOps und IoT-Prototyping** brauchst.
-
-Da ich keine direkten Bilder hochladen oder speichern kann, kann ich dir den Markdown-Code bereitstellen, damit du das Bild selbst in deine Dokumentation einfügen kannst. Hier ist der passende Abschnitt mit dem Bild-Placeholder:
-
----
-
-## 🛠️ Projekt 1: Die Entwicklungsmaschine
-
-### Ziel
-
-Eine **fertige Entwicklungsplattform** auf Basis von DOITPi, die alles bietet, was du für **Softwareentwicklung, DevOps und IoT-Prototyping** brauchst.
-
----
-
 Hier siehst du die DOITPi-Entwicklungsmaschine:
 
 ![DOITPi Entwicklungsmaschine](pictures/rdf-dev.png)
+
+### Ziel
+
+Eine **fertige Entwicklungsplattform** auf Basis von DOITPi, die alles bietet, was du für **Softwareentwicklung, DevOps und IoT-Prototyping** brauchst.
 
 ### Vorteile
 
