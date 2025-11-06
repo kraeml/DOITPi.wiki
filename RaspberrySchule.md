@@ -15,8 +15,11 @@ Der Raspberry Pi ist **mehr als ein Mini-Computer** – er ist ein **pädagogisc
 **Dieser Leitfaden zeigt Ihnen:**
 
 ✅ **Wie Sie mit minimalem Budget** (ab **1.500 € für 30 Geräte**) starten
+
 ✅ **Stabile technische Lösungen** (DOITPi, Auto-Hotspot, Docker)
+
 ✅ **Fertige Projektideen** für Altersstufen 5. Klasse bis Oberstufe
+
 ✅ **Pädagogische Tipps** für selbstgesteuertes Lernen (LiaScript, pib.rocks)
 
 ---
