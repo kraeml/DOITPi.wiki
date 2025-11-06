@@ -1,4 +1,6 @@
-# 📜 Lizenz & Rechtliches: Hier zur [Startseite der Wikis](Home)
+Hier zur [Startseite der Wikis](Home)
+
+# 📜 Lizenz & Rechtliches
 
 DOITPi ist **Open Source** und steht unter der **[MIT-Lizenz](LICENSE)**.
 
