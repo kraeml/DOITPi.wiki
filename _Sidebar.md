@@ -12,7 +12,7 @@ Du willst **sofort loslegen**? Hier ist der **direkte Weg** zur Installation:
 
 - Raspberry Pi (Modell 3/4/5 oder Zero 2 W)
 - microSD-Karte (mind. 32 GB)
-- Kartenleser o.ä
+- Kartenleser o.Ä
 - Netzteil
 - 15 Minuten Zeit
 

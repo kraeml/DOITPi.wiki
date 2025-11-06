@@ -12,6 +12,9 @@ DOITPi richtet sich an:
 - **Entwickler:innen**: Die eine **sofort einsatzbereite Umgebung** für Prototypen, Automatisierung oder IoT-Projekte suchen.
 - **Lernende**: Die **praktische Erfahrungen** mit Raspberry Pi, Linux und modernen Tools sammeln möchten.
 
+> 💡 Tipp für Lehrkräfte:
+> Sie möchten den Raspberry Pi im Unterricht einsetzen? Unser [Leitfaden für Lehrkräfte](RaspberrySchule) zeigt Ihnen, wie Sie kostengünstig, stabil und pädagogisch wertvoll mit DOITPi arbeiten – von der Hardware-Auswahl bis zum fertigen Projekt!
+
 ---
 
 ## 💡 **Was bietet DOITPi?**

@@ -1,4 +1,4 @@
-Hier zur [Startseite der Wikis](Home)
+Hier zur [Startseite der DOITPi-Wiki](Home)
 
 # 📜 Lizenz & Rechtliches
 
