@@ -17,9 +17,9 @@ SELINUX_OPT ?=
 	fi
 	docker run --rm $(SELINUX_OPT) -v $(DOCKER_VOLUME) -w $(DOCKER_WORKDIR) -u $$(id -u):$$(id -g) $(DOCKER_IMAGE) $< -o $@ \
 		--template=$(TEMPLATE) \
-		--from markdown+emoji \
-		--filter=/usr/local/bin/emoji_filter.js \
+		--from markdown \
 		--pdf-engine=lualatex \
+		-V mainfont="Noto Sans" -V emojifont="Noto Color Emoji" \
 		--syntax-highlighting=$(HIGHLIGHT_STYLE) || \
 		{ echo "❌ Fehler: PDF-Erstellung fehlgeschlagen."; exit 1; }
 	@echo "✅ Generiert: $@"

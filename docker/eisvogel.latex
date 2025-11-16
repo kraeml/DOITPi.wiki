@@ -887,8 +887,15 @@ $if(watermark)$
 $endif$
 
 \usepackage{fontspec}
-\newfontfamily\emojifont{NotoColorEmoji.ttf}[Renderer=HarfBuzz,Scale=1]
-\DeclareTextFontCommand{\emoji}{\emojifont}
+\usepackage{luacode}
+\begin{luacode}
+luaotfload.add_fallback("emojifallback", {
+  "Noto Color Emoji:mode=harf;script=DFLT;"
+})
+\end{luacode}
+\setmainfont{Source Sans Pro}[RawFeature={fallback=emojifallback}]
+\setsansfont{Source Sans Pro}[RawFeature={fallback=emojifallback}]
+\setmonofont{Source Code Pro}[RawFeature={fallback=emojifallback}]
 
 \begin{document}
 
