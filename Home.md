@@ -1,52 +1,6 @@
----
-title: "Willkommen bei DOITPi"
-description: >
-  DOITPi – DevOps IoT Pi – is an open-source project that provides a ready-to-use, automated platform for DevOps, IoT, and ROS2 projects on the Raspberry Pi. Whether you are a teacher, student, or developer, DOITPi helps you get started quickly without hours of setup!
-keywords:
-  - Raspberry Pi
-  - DevOps
-  - IoT
-  - ROS2
-  - Open Source
-  - Education
-  - Automation
-  - Prototyping
-  - Robotics
-  - Low-Code
-target_audience:
-  - Educational Institutions
-  - Developers
-  - Students
-  - Teachers
-features:
-  - Ready-to-use Raspberry Pi OS Lite image
-  - Pre-installed DevOps tools (Ansible, Docker, Git, CI/CD)
-  - IoT tools (Node-RED, MQTT, ESPHome)
-  - Robotics support (ROS2)
-  - Low-code options (Blockly, Scratch, Node-RED)
-  - Access via browser or SSH
-quick_start:
-  - Download the latest image from GitHub Releases
-  - Flash the image to an SD card
-  - Boot the Raspberry Pi
-  - Access via browser or SSH
-community:
-  - Report issues or ask questions on GitHub
-  - Contribute via pull requests
-  - Suggest new modules or tools
-faq:
-  - No prior knowledge required
-  - Supported hardware: Raspberry Pi 3/4/5 (arm64/armhf)
-  - Suitable for educational use
-next_steps:
-  - Quick Start Guide
-  - System Requirements
-  - Use Cases and Project Inspiration
----
-
 # Willkommen bei DOITPi
 
-**DOITPi** – **D**ev**O**ps **I**o**T** **Pi** – ist ein **[Open-Source-Projekt](OpenSource)**, das dir eine **fertige, automatisierte Plattform** für [DevOps](DevOps)-, [IoT](IoT) und [ROS2](ROS2)-Projekte  auf dem **[Raspberry Pi](RaspberryPi)** bietet. Egal, ob du **Lehrkraft**, **Studierende:r** oder **Entwickler:in** bist: DOITPi hilft dir, **schnell loszulegen** – ohne stundenlange Einrichtung!
+**DOITPi** – **D**ev**O**ps **I**o**T** **Pi** – ist ein **[Open-Source-Projekt](https://github.com/kraeml/DOITPi/wiki/OpenSource)**, das dir eine **fertige, automatisierte Plattform** für [DevOps](https://github.com/kraeml/DOITPi/wiki/DevOps)-, [IoT](https://github.com/kraeml/DOITPi/wiki/IoT) und [ROS2](https://github.com/kraeml/DOITPi/wiki/ROS2)-Projekte  auf dem **[Raspberry Pi](https://github.com/kraeml/DOITPi/wiki/RaspberryPi)** bietet. Egal, ob du **Lehrkraft**, **Studierende:r** oder **Entwickler:in** bist: DOITPi hilft dir, **schnell loszulegen** – ohne stundenlange Einrichtung!
 
 ***
 
@@ -59,7 +13,7 @@ DOITPi richtet sich an:
 - **Lernende**: Die **praktische Erfahrungen** mit Raspberry Pi, Linux und modernen Tools sammeln möchten.
 
 > 💡 Tipp für Lehrkräfte:
-> Sie möchten den Raspberry Pi im Unterricht einsetzen? Unser [Leitfaden für Lehrkräfte](RaspberrySchule) zeigt Ihnen, wie Sie kostengünstig, stabil und pädagogisch wertvoll mit DOITPi arbeiten – von der Hardware-Auswahl bis zum fertigen Projekt!
+> Sie möchten den Raspberry Pi im Unterricht einsetzen? Unser [Leitfaden für Lehrkräfte](https://github.com/kraeml/DOITPi/wiki/RaspberrySchule) zeigt Ihnen, wie Sie kostengünstig, stabil und pädagogisch wertvoll mit DOITPi arbeiten – von der Hardware-Auswahl bis zum fertigen Projekt!
 
 ***
 
@@ -67,19 +21,19 @@ DOITPi richtet sich an:
 
 | **Feature**                | **Beschreibung**                                                                 |
 |------------------------|------------------------------------------------------------------------------|
-| **Fertiges Image**     | Ein vorinstalliertes **[Raspberry Pi OS Lite](RaspbianOsLite)** mit allen Tools – einfach flashen und starten! |
-| **DevOps-Tools**       | [Ansible](Ansible), [Docker](Docker), [Git](Git), [CI/CD](CiCd) – alles vorbereitet für Automatisierung und Infrastruktur. |
-| **IoT-Tools**          | [Node-RED](NodeRed), [MQTT](MQTT), [ESPHome](ESPHome), Sensoren-Anbindung – perfekt für smarte Projekte.      |
-| **Robotik**            | [ROS2](ROS2) für Bewegungssteuerung und KI.                          |
+| **Fertiges Image**     | Ein vorinstalliertes **[Raspberry Pi OS Lite](https://github.com/kraeml/DOITPi/wiki/RaspbianOsLite)** mit allen Tools – einfach flashen und starten! |
+| **DevOps-Tools**       | [Ansible](https://github.com/kraeml/DOITPi/wiki/Ansible), [Docker](https://github.com/kraeml/DOITPi/wiki/Docker), [Git](https://github.com/kraeml/DOITPi/wiki/Git), [CI/CD](https://github.com/kraeml/DOITPi/wiki/CiCd) – alles vorbereitet für Automatisierung und Infrastruktur. |
+| **IoT-Tools**          | [Node-RED](https://github.com/kraeml/DOITPi/wiki/NodeRed), [MQTT](https://github.com/kraeml/DOITPi/wiki/MQTT), [ESPHome](https://github.com/kraeml/DOITPi/wiki/ESPHome), Sensoren-Anbindung – perfekt für smarte Projekte.      |
+| **Robotik**            | [ROS2](https://github.com/kraeml/DOITPi/wiki/ROS2) für Bewegungssteuerung und KI.                          |
 | **Low-Code-Optionen**  | Blockly, Scratch, Node-RED – ideal für Einsteiger:innen.                     |
-| **Zugangsoptionen**    | Nutze DOITPi **im Browser** (Weboberfläche) oder **per SSH** (headless).     |
+| **Zugangsoptionen**    | Nutze DOITPi **im Browser** (Weboberfläche) oder **per SSH** (https://github.com/kraeml/DOITPi/wiki/headless).     |
 
 ***
 
 ## 🚀 **Warum DOITPi?**
 
 - **Keine komplizierte Einrichtung**: Alle Tools sind **vorinstalliert und konfiguriert**.
-- **[Open Source](OpenSource)**: Du kannst **mitentwickeln**, Fehler melden oder neue Ideen einbringen.
+- **[Open Source](https://github.com/kraeml/DOITPi/wiki/OpenSource)**: Du kannst **mitentwickeln**, Fehler melden oder neue Ideen einbringen.
 - **Praktisch für die Lehre**: DOITPi eignet sich für **Workshops, Projekte oder Prüfungen** – mit klaren Lernzielen.
 
 ***
@@ -96,7 +50,7 @@ DOITPi richtet sich an:
    - **Browser**: Öffne die Weboberfläche unter `http://<deine-pi-ip>`.
    - **SSH**: Verbinde dich per `ssh pi@<deine-pi-ip>`.
 
-💡 **Tipp für Lehrkräfte**: Nutze das [Schnellstart-Dokument](Installation) für eine **schrittweise Anleitung** im Unterricht.
+💡 **Tipp für Lehrkräfte**: Nutze das [Schnellstart-Dokument](https://github.com/kraeml/DOITPi/wiki/Installation) für eine **schrittweise Anleitung** im Unterricht.
 
 ***
 
@@ -121,6 +75,6 @@ DOITPi lebt von deiner Beteiligung! Du kannst:
 ***
 **📌 Nächste Schritte:**
 
-- [Schnellstart-Anleitung](Installation) – Schritt-für-Schritt zum ersten Projekt.
-- [Systemanforderungen](Installation#-voraussetzungen) – Welche Hardware brauchst du?
-- [Use Cases](Anwendungsfaelle) – Inspiration für eigene Projekte.
+- [Schnellstart-Anleitung](https://github.com/kraeml/DOITPi/wiki/Installation) – Schritt-für-Schritt zum ersten Projekt.
+- [Systemanforderungen](https://github.com/kraeml/DOITPi/wiki/Installation#-voraussetzungen) – Welche Hardware brauchst du?
+- [Use Cases](https://github.com/kraeml/DOITPi/wiki/Anwendungsfaelle) – Inspiration für eigene Projekte.

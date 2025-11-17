@@ -9,6 +9,7 @@ TEMPLATE ?= eisvogel
 HIGHLIGHT_STYLE ?= tango
 SELINUX_OPT ?=
 
+
 # PDF aus Markdown erzeugen (z. B. make 03_was.pdf)
 %.pdf: %.md
 	@if [ ! -f "$<" ]; then \
@@ -16,10 +17,12 @@ SELINUX_OPT ?=
 		exit 1; \
 	fi
 	docker run --rm $(SELINUX_OPT) -v $(DOCKER_VOLUME) -w $(DOCKER_WORKDIR) -u $$(id -u):$$(id -g) $(DOCKER_IMAGE) $< -o $@ \
+		--metadata-file=$(DOCKER_WORKDIR)/files/metadata.yaml \
 		--template=$(TEMPLATE) \
 		--from markdown \
 		--pdf-engine=lualatex \
 		-V mainfont="Noto Sans" -V emojifont="Noto Color Emoji" \
+		-V sansfont="Noto Sans" -V monofont="Noto Sans Mono" \
 		--syntax-highlighting=$(HIGHLIGHT_STYLE) || \
 		{ echo "❌ Fehler: PDF-Erstellung fehlgeschlagen."; exit 1; }
 	@echo "✅ Generiert: $@"

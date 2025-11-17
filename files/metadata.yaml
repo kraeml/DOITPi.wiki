@@ -1,0 +1,60 @@
+---
+title: "Willkommen bei DOITPi"
+author: "Michael Schaar"
+date: "2025-11-13"
+description: >
+  DOITPi – DevOps IoT Pi – is an open-source project that provides a ready-to-use, automated platform for DevOps, IoT, and ROS2 projects on the Raspberry Pi. Whether you are a teacher, student, or developer, DOITPi helps you get started quickly without hours of setup!
+keywords:
+  - Raspberry Pi
+  - DevOps
+  - IoT
+  - ROS2
+  - Open Source
+  - Education
+  - Automation
+  - Prototyping
+  - Robotics
+  - Low-Code
+target_audience:
+  - Educational Institutions
+  - Developers
+  - Students
+  - Teachers
+features:
+  - Ready-to-use Raspberry Pi OS Lite image
+  - Pre-installed DevOps tools (Ansible, Docker, Git, CI/CD)
+  - IoT tools (Node-RED, MQTT, ESPHome)
+  - Robotics support (ROS2)
+  - Low-code options (Blockly, Scratch, Node-RED)
+  - Access via browser or SSH
+quick_start:
+  - Download the latest image from GitHub Releases
+  - Flash the image to an SD card
+  - Boot the Raspberry Pi
+  - Access via browser or SSH
+community:
+  - Report issues or ask questions on GitHub
+  - Contribute via pull requests
+  - Suggest new modules or tools
+faq:
+  - No prior knowledge required
+  - Supported hardware: Raspberry Pi 3/4/5 (arm64/armhf)
+  - Suitable for educational use
+next_steps:
+  - Quick Start Guide
+  - System Requirements
+  - Use Cases and Project Inspiration
+# lang: "de"
+toc: true                     # Inhaltsverzeichnis aktivieren
+numbersections: true          # Kapitelnummerierung einschalten
+fontsize: 12pt                # Schriftgröße
+# mainfont: "Liberation Sans"    # Gut lesbare Schriftart für technische Dokumente
+# monofont: "Fira Code"          # Schriftart für Code-Beispiele (mit Ligaturen)
+geometry: "a4paper, margin=2.5cm, top=3cm, bottom=3cm"  # Seitenformat mit Rändern
+linkcolor: "blue"
+urlcolor: "blue"
+header-includes:
+  - \usepackage{needspace}
+  - \let\oldsection\section
+  - \renewcommand{\section}{\needspace{5\baselineskip}\oldsection}
+---

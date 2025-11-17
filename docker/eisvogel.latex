@@ -893,9 +893,9 @@ luaotfload.add_fallback("emojifallback", {
   "Noto Color Emoji:mode=harf;script=DFLT;"
 })
 \end{luacode}
-\setmainfont{Source Sans Pro}[RawFeature={fallback=emojifallback}]
-\setsansfont{Source Sans Pro}[RawFeature={fallback=emojifallback}]
-\setmonofont{Source Code Pro}[RawFeature={fallback=emojifallback}]
+\setmainfont{Noto Sans}[RawFeature={fallback=emojifallback}]
+\setsansfont{Noto Sans}[RawFeature={fallback=emojifallback}]
+\setmonofont{Noto Sans Mono}[RawFeature={fallback=emojifallback}]
 
 \begin{document}
 
