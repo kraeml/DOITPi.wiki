@@ -57,10 +57,11 @@ Siehe auch: [Raspberry Pi Dokumentation](https://www.raspberrypi.com/documentati
 
 1. Lege die microSD-Karte in den PC ein.
 2. Im Imager:
-   - Klicke auf **"Betriebssystem wählen"** -> **"Benutzerdefiniertes Image verwenden"** -> Wähle die `.img`-Datei.
+   - Klicke auf **"Betriebssystem wählen"** -> **"Benutzerdefiniertes Image verwenden"** -> Wähle die `.img`-Datei.  
    ![Choose user image](./pictures/02_piimager_screenshot.png)
-   - Klicke auf **"Speicher wählen"** -> Wähle die microSD-Karte.
+   - Klicke auf **"Speicher wählen"** -> Wähle die microSD-Karte.  
    ![Choose sd card](./pictures/05_piimager_screenshot.png)
+
 3. **Drücke `Strg + Shift + X`**, um die **erweiterten Einstellungen** zu öffnen.
 
 ---
