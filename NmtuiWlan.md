@@ -74,7 +74,7 @@
    sudo nmtui
    ```
 
-2. **"Verbindung aktivieren"** → WLAN auswählen (z. B. `MeinSSID`) → Passwort eingeben (`strengGeheim`).
+2. **"Verbindung aktivieren"** -> WLAN auswählen (z. B. `MeinSSID`) -> Passwort eingeben (`strengGeheim`).
 3. **Verbindung testen**:
 
    ```bash
@@ -85,7 +85,7 @@
 
 ### **3. WLAN manuell hinzufügen (falls SSID nicht sichtbar)**
 
-1. In `nmtui` → **"Verbindung bearbeiten"** → **"Hinzufügen"**.
+1. In `nmtui` -> **"Verbindung bearbeiten"** -> **"Hinzufügen"**.
 2. **Details eingeben**:
    - **Name**: `MeinSSID`
    - **Gerät**: `wlan0` (oder dein Interface)
@@ -100,7 +100,7 @@
 
 | Methode               | Befehl/Tool                          | Use Case                                  |
 |-----------------------|--------------------------------------|-------------------------------------------|
-| **`nmcli` (CLI)**     | `nmcli dev wifi connect MeinSSID password strengGeheim` | Automatisierung, Skripte                 |
+| **`nmcli` (CLI)**     | `nmcli dev wlan0 connect MeinSSID password strengGeheim` | Automatisierung, Skripte                 |
 | **Konfigurationsdatei** | `/etc/NetworkManager/system-connections/` | Manuelle Backups, Versionierung          |
 | **`wpa_supplicant`**  | `/etc/wpa_supplicant/wpa_supplicant.conf` | Legacy-Systeme, minimale Installationen |
 

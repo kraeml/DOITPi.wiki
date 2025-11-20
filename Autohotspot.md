@@ -28,19 +28,25 @@ DOITPi richtet einen **automatischen Hotspot** ein, der sich **selbstständig ak
 ## **✅ Wann ist das nützlich?**
 
 ✅ **Kein WLAN verfügbar?** Der Hotspot springt ein – ideal für **unterwegs oder temporäre Setups**.
+
 ✅ **Headless-Betrieb:** Zugriff auf den Raspberry Pi **ohne Monitor oder Ethernet** – einfach per Smartphone/Laptop verbinden.
+
 ✅ **Bildung & Workshops:** Teilnehmer:innen können sich **sofort verbinden**, ohne komplizierte Netzwerkeinstellungen.
 
 ---
 
 ## **⚠️ Hinweise zur Sicherheit**
 
-⚠️ **Standardpasswort:**
+⚠️ **Standardpasswort:**  
+
    Das Passwort (`123456789`) ist **einfach gehalten**, um den Einstieg zu erleichtern.
-   → **Empfehlung für Produktivumgebungen:**
+
+   **Empfehlung für Produktivumgebungen:**
+
    Ändern Sie das Passwort im Playbook (`hotspot_password`) oder nutzen Sie **stärkere Verschlüsselung** (z. B. WPA3).
 
-⚠️ **Hotspot-Reichweite:**
+⚠️ **Hotspot-Reichweite:**  
+
    Die Reichweite hängt von der **WLAN-Hardware** Ihres Raspberry Pi ab (z. B. Raspberry Pi 4 mit interner WLAN-Karte: ~10–15 Meter).
 
 ---
