@@ -39,7 +39,7 @@ Stell dir vor, du rechnest:
 - **Verschlüsseln** ($5^3 \mod 13$) ist einfach -> Ergebnis: **8**.
 - **Entschlüsseln** (aus **8** wieder **5** machen) ist **ohne privaten Schlüssel** fast unmöglich.
 
-🔹 **Warum?**
+- **Warum?**
 Die Modulo-Operation wirkt wie eine **Einbahnstraße**:
 
 - **Vorwärts** (Verschlüsseln) geht schnell.
@@ -121,7 +121,7 @@ ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa
    - **Passwort:** Klassisch, aber unsicherer.
    - **Schlüsselbasiert:** Client signiert eine Challenge mit seinem **privaten Schlüssel** – der Server prüft die Signatur mit dem **öffentlichen Schlüssel** des Clients.
 
-🔹 **Warum ist das sicher?**
+- **Warum ist das sicher?**
 
 - **Man-in-the-Middle:** Der Server-Fingerprint wird beim ersten Login bestätigt.
 - **Abhören:** Der symmetrische Schlüssel wird **verschlüsselt** übertragen.
