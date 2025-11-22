@@ -1,8 +1,8 @@
 # 🔐 RSA-Schlüssel mit OpenSSL generieren: Schritt-für-Schritt
 
-**Ziel:** Zwei sichere Primzahlen erzeugen und daraus ein **RSA-Schlüsselpaar** erstellen.
-**Zielgruppe:** Einsteiger:innen, Entwickler:innen, Lehrkräfte.
-**Motivation:** In **10 Minuten** lernst du, wie RSA-Schlüssel **praktisch** erzeugt werden – mit OpenSSL und sicherem Hintergrundwissen!
+- **Ziel:** Zwei sichere Primzahlen erzeugen und daraus ein **RSA-Schlüsselpaar** erstellen.
+- **Zielgruppe:** Einsteiger:innen, Entwickler:innen, Lehrkräfte.
+- **Motivation:** In **10 Minuten** lernst du, wie RSA-Schlüssel **praktisch** erzeugt werden – mit OpenSSL und sicherem Hintergrundwissen!
 
 ---
 
@@ -20,9 +20,9 @@
 
 ## Primzahlen generieren
 
-### Schritt 1: Zwei starke Primzahlen erzeugen
+### Schritt 1: Zwei (starke) Primzahlen erzeugen
 
-OpenSSL kann starke Primzahlen erzeugen, die für RSA geeignet sind, hier verwenden wir jedoch zur Demonstration kleine (64 Bit).
+OpenSSL kann **starke** Primzahlen erzeugen, die für RSA geeignet sind, hier verwenden wir jedoch zur **Demonstration kleine (64 Bit)**.
 
 ```bash
 # Primzahl p generieren (64 Bit, stark)
