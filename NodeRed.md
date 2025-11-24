@@ -207,6 +207,8 @@ Erweitere den **Temperatur-Flow** um eine **visuelle Anzeige** im Node-RED Dashb
 
 #### 📋 Schritt-für-Schritt-Anleitung
 
+![Dashboard-Nodes konfigurieren](./pictures/22h_nodered_screenshot.png)
+
 1. **Dashboard-Nodes konfigurieren**
    - **ui_tab**: Erstelle eine neue Registerkarte (z. B. Name: **"Systemmonitoring"**).
    - **ui_group**: Erstelle eine Gruppe (z. B. Name: **"CPU-Status"**).
