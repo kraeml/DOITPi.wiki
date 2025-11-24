@@ -173,6 +173,16 @@ Mit diesem **einfachen Flow** kannst du die **CPU-Temperatur deines Raspberry Pi
 
 ---
 
+#### ⚠️ Häufige Fehler und Lösungen
+
+| **Problem**                          | **Lösung**                                                                 |
+|------------------------------------|---------------------------------------------------------------------------|
+| Exec-Node gibt keine Daten aus      | Prüfe, ob der Befehl `vcgencmd measure_temp` **im Terminal** funktioniert. |
+| Temperatur wird nicht extrahiert   | Überprüfe den **Regulären Ausdruck** im Function-Node (z. B. `/temp=([0-9.]+)'C/`). |
+| Debug zeigt `[object Object]` an   | Stelle sicher, dass der Debug-Node auf **"msg.payload"** gesetzt ist.    |
+
+---
+
 #### 🎓 Tipps für Lehrkräfte
 
 - **Erweiterungsidee**: Nutze einen **Dashboard-Node**, um die Temperatur in einem **Echtzeit-Diagramm** anzuzeigen.
@@ -257,16 +267,6 @@ Erweitere den **Temperatur-Flow** um eine **visuelle Anzeige** im Node-RED Dashb
 - [Node-RED Dashboard: Fortgeschrittene Widgets](https://flows.nodered.org/node/node-red-dashboard)
 - [Alarme und Benachrichtigungen einrichten](https://nodered.org/docs/user-guide/flows)
 - [Daten in einer Datenbank speichern](https://nodered.org/docs/user-guide/storage)
-
----
-
-#### ⚠️ Häufige Fehler und Lösungen
-
-| **Problem**                          | **Lösung**                                                                 |
-|------------------------------------|---------------------------------------------------------------------------|
-| Exec-Node gibt keine Daten aus      | Prüfe, ob der Befehl `vcgencmd measure_temp` **im Terminal** funktioniert. |
-| Temperatur wird nicht extrahiert   | Überprüfe den **Regulären Ausdruck** im Function-Node (z. B. `/temp=([0-9.]+)'C/`). |
-| Debug zeigt `[object Object]` an   | Stelle sicher, dass der Debug-Node auf **"msg.payload"** gesetzt ist.    |
 
 ---
 
