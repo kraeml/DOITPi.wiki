@@ -164,11 +164,24 @@ sudo reboot  # Neustart, um Änderungen zu übernehmen.
 - **SSH absichern:**
   - Schlüsselbasierte Authentifizierung einrichten (optional).
   - Standard-Port 22 ändern (für Fortgeschrittene).
-- **Regelmäßige Updates:**
 
-  ```bash
-  sudo apt update && sudo apt full-upgrade -y
-  ```
+### 🔄 System-Updates durchführen
+
+**📌 Wichtig für Lehrkräfte**:
+Führe Updates **nicht während des Unterrichts** durch – gleichzeitig aktualisierende Raspberry Pis können das Schulnetzwerk überlasten.
+
+**Empfohlener Zeitpunkt**:
+
+- **Nach Schulschluss** oder in den Pausen.
+
+**Befehl**:
+```bash
+sudo apt update && sudo apt full-upgrade -y
+```
+
+**💡 Tipp**:
+
+- **Dokumentation**: [Raspberry Pi – Software-Updates](https://www.raspberrypi.com/documentation/computers/os.html#updating-your-system)
 
 ---
 
