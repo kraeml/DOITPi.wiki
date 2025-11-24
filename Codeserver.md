@@ -139,7 +139,6 @@ sudo systemctl start codeserver.service
 
 - Nutze Code Server, um **Schüler:innen eine einheitliche Entwicklungsumgebung** bereitzustellen.
 - Integriere **Git und Docker** für praxisnahe DevOps-Projekte.
-- Tipp: [DOITPi-Lehrmaterial](https://doitpi.de/lehrmaterial) für Unterrichtsideen.
 
 ---
 
