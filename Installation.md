@@ -62,13 +62,13 @@ Siehe auch: [Raspberry Pi Dokumentation](https://www.raspberrypi.com/documentati
    - Klicke auf **"Speicher wählen"** -> Wähle die microSD-Karte.  
    ![Choose sd card](./pictures/05_piimager_screenshot.png)
 
-3. **Drücke `Strg + Shift + X`**, um die **erweiterten Einstellungen** zu öffnen.
+3. **Klicke auf Next**, um die **erweiterten Einstellungen** zu bearbeiten.
+
+![Einstellungen Bearbeiten](./pictures/06_piimager_screenshot.png)
 
 ---
 
 ## ⚙️ **Erweiterte Einstellungen festlegen**
-
-Siehe auch: [Raspberry Pi Dokumentation – Erweiterte Optionen](https://www.raspberrypi.com/documentation/computers/getting-started.html#advanced-options)
 
 | **Einstellung**       | **Wert**                     | **Hinweis**                                                                                     |
 |------------------------|------------------------------|-------------------------------------------------------------------------------------------------|
@@ -82,15 +82,25 @@ Siehe auch: [Raspberry Pi Dokumentation – Erweiterte Optionen](https://www.ras
 | **Sprache**            | `de_DE.UTF-8`                |                                                                                                 |
 | **Telemetry**          | deaktivieren                 | Telemetriedaten in der Schule sind schwierig.                                                  |
 
-**Bestätige mit "Speichern".**
+![Erweiterte Einstellungen festlegen Tab Genral](./pictures/07_piimager_screenshot.png)
+
+![Erweiterte Einstellungen festlegen Tab Services](./pictures/08_piimager_screenshot.png)
+
+![Erweiterte Einstellungen festlegen Tab Options](./pictures/09_piimager_screenshot.png)
+
+Siehe auch: [Raspberry Pi Dokumentation – Erweiterte Optionen](https://www.raspberrypi.com/documentation/computers/getting-started.html#advanced-options)
+
+**Bestätige mit "Speichern" und "YES"**.
 
 ---
 
 ## 💾 **Image schreiben**
 
-1. Klicke auf **"Schreiben"**.
+1. Bestätigen mit einen Klicke auf **"YES"**.
 2. **Warte ab**, bis der Vorgang abgeschlossen ist (Dauer: 10–30 Minuten).
    **⚠️ Warnung:** Unterbreche den Prozess **nicht**!
+
+![Speichern und Bestätigen](./pictures/10_piimager_screenshot.png)
 
 ---
 
@@ -98,7 +108,7 @@ Siehe auch: [Raspberry Pi Dokumentation – Erweiterte Optionen](https://www.ras
 
 Siehe auch: [Raspberry Pi Dokumentation – Erste Schritte](https://www.raspberrypi.com/documentation/computers/getting-started.html#set-up-your-raspberry-pi)
 
-1. Stecke die microSD-Karte in den Pi.
+1. Stecke die microSD-Karte in den spannungslosen Pi.
 2. **Stromversorgung anschließen** – der Pi startet automatisch.
 3. **Warte 1–2 Minuten**, bis der Pi hochgefahren ist.
 
