@@ -1,6 +1,8 @@
 # Raspberry Pi: Vorgefertigtes Image installieren und konfigurieren
 
-**Ziel:** Diese Anleitung führt dich **Schritt für Schritt** durch die Installation eines **vorkonfigurierten Raspberry Pi-Images** – von Download bis zum ersten Start. **Alle Einstellungen** (Hostname, WLAN, SSH, Sprache, Tastatur, Zeitzone) werden direkt im **Raspberry Pi Imager** vorgenommen.
+**Ziel:** Diese Anleitung führt dich **Schritt für Schritt** durch die Installation eines **vorkonfigurierten Raspberry Pi-Images** – von Download bis zum ersten Start.
+
+**Alle Einstellungen** (Hostname, WLAN, SSH, Sprache, Tastatur, Zeitzone) werden direkt im **Raspberry Pi Imager** vorgenommen.
 
 💡 **Zielgruppe:**
 
@@ -8,7 +10,7 @@
 
 ---
 
-## ⚠️ **WICHTIGER HINWEIS: DATENVERLUST AUF DER SD-KARTE!**
+## ⚠️ WICHTIGER HINWEIS: DATENVERLUST AUF DER SD-KARTE
 
 **Bevor du fortfährst:**
 
@@ -23,7 +25,7 @@ Wenn du im Raspberry Pi Imager eine Karte mit dem Namen **"SanDisk Ultra 32GB"**
 
 ---
 
-## 📋 **Voraussetzungen**
+## 📋 Voraussetzungen
 
 | **Kategorie**       | **Details**                                                                                     |
 |----------------------|-------------------------------------------------------------------------------------------------|
@@ -32,7 +34,7 @@ Wenn du im Raspberry Pi Imager eine Karte mit dem Namen **"SanDisk Ultra 32GB"**
 
 ---
 
-## 📥 **Image herunterladen und entpacken**
+## 📥 Image herunterladen und entpacken
 
 1. Lade das Image von GitHub herunter:
    [DOITPi Image (latest release)](https://github.com/kraeml/DOITPi/releases/latest)
@@ -42,7 +44,7 @@ Wenn du im Raspberry Pi Imager eine Karte mit dem Namen **"SanDisk Ultra 32GB"**
 
 ---
 
-## 💻 **Raspberry Pi Imager installieren und starten**
+## 💻 Raspberry Pi Imager installieren und starten
 
 1. Lade den Imager von der [offiziellen Website](https://www.raspberrypi.com/software/) herunter.
 2. Installiere und starte das Programm.
@@ -51,24 +53,26 @@ Wenn du im Raspberry Pi Imager eine Karte mit dem Namen **"SanDisk Ultra 32GB"**
 
 ---
 
-## 📁 **Image auf microSD-Karte schreiben & konfigurieren**
+## 📁 Image auf microSD-Karte schreiben & konfigurieren
 
 Siehe auch: [Raspberry Pi Dokumentation](https://www.raspberrypi.com/documentation/computers/getting-started.html#installing-the-operating-system)
 
 1. Lege die microSD-Karte in den PC ein.
 2. Im Imager:
-   - Klicke auf **"Betriebssystem wählen"** -> **"Benutzerdefiniertes Image verwenden"** -> Wähle die `.img`-Datei.  
-   ![Choose user image](./pictures/02_piimager_screenshot.png)
-   - Klicke auf **"Speicher wählen"** -> Wähle die microSD-Karte.  
-   ![Choose sd card](./pictures/05_piimager_screenshot.png)
+   - Klicke auf **"Betriebssystem wählen"** -> **"Benutzerdefiniertes Image verwenden"** -> Wähle die `.img`-Datei.
+   - Klicke auf **"Speicher wählen"** -> Wähle die microSD-Karte.
 
-3. **Klicke auf Next**, um die **erweiterten Einstellungen** zu bearbeiten.
+![Benutzerdefiniertes Image auswählen](./pictures/02_piimager_screenshot.png)
+
+![SD Karte auswählen, **Achtung** Hacken setzen](./pictures/05_piimager_screenshot.png)
+
+1. **Klicke auf Next**, um die **erweiterten Einstellungen** zu bearbeiten.
 
 ![Einstellungen Bearbeiten](./pictures/06_piimager_screenshot.png)
 
 ---
 
-## ⚙️ **Erweiterte Einstellungen festlegen**
+## ⚙️ Erweiterte Einstellungen festlegen
 
 | **Einstellung**       | **Wert**                     | **Hinweis**                                                                                     |
 |------------------------|------------------------------|-------------------------------------------------------------------------------------------------|
@@ -94,7 +98,7 @@ Siehe auch: [Raspberry Pi Dokumentation – Erweiterte Optionen](https://www.ras
 
 ---
 
-## 💾 **Image schreiben**
+## 💾 Image schreiben
 
 1. Bestätigen mit einen Klicke auf **"YES"**.
 2. **Warte ab**, bis der Vorgang abgeschlossen ist (Dauer: 10–30 Minuten).
@@ -104,7 +108,7 @@ Siehe auch: [Raspberry Pi Dokumentation – Erweiterte Optionen](https://www.ras
 
 ---
 
-## 🔌 **Raspberry Pi starten & verbinden**
+## 🔌 Raspberry Pi starten & verbinden
 
 Siehe auch: [Raspberry Pi Dokumentation – Erste Schritte](https://www.raspberrypi.com/documentation/computers/getting-started.html#set-up-your-raspberry-pi)
 
@@ -114,7 +118,7 @@ Siehe auch: [Raspberry Pi Dokumentation – Erste Schritte](https://www.raspberr
 
 ---
 
-## 🖥️ **Verbindung per SSH herstellen**
+## 🖥️ Verbindung per SSH herstellen
 
 Öffne ein Terminal (Linux/macOS) oder **PuTTY** (Windows) und verbinde dich:
 
@@ -132,18 +136,7 @@ ssh pi@piXY.local  # Beispiel: ssh pi@pi01.local
 
 ---
 
-## 🔄 **Erste Schritte: System aktualisieren**
-
-Führe **sofort** nach dem Login ein Update durch:
-
-```bash
-sudo apt update && sudo apt full-upgrade -y
-sudo reboot  # Neustart, um Änderungen zu übernehmen.
-```
-
----
-
-## ❓ **Fehlerbehebung**
+## ❓ Fehlerbehebung
 
 | **Problem**               | **Lösung**                                                                                     |
 |---------------------------|-------------------------------------------------------------------------------------------------|
@@ -153,7 +146,7 @@ sudo reboot  # Neustart, um Änderungen zu übernehmen.
 
 ---
 
-## 🔒 **Sicherheitshinweise**
+## 🔒 Sicherheitshinweise
 
 - **Passwort ändern** (falls noch nicht geschehen):
   
@@ -168,6 +161,7 @@ sudo reboot  # Neustart, um Änderungen zu übernehmen.
 ### 🔄 System-Updates durchführen
 
 **📌 Wichtig für Lehrkräfte**:
+
 Führe Updates **nicht während des Unterrichts** durch – gleichzeitig aktualisierende Raspberry Pis können das Schulnetzwerk überlasten.
 
 **Empfohlener Zeitpunkt**:
@@ -175,6 +169,7 @@ Führe Updates **nicht während des Unterrichts** durch – gleichzeitig aktuali
 - **Nach Schulschluss** oder in den Pausen.
 
 **Befehl**:
+
 ```bash
 sudo apt update && sudo apt full-upgrade -y
 ```
@@ -185,7 +180,7 @@ sudo apt update && sudo apt full-upgrade -y
 
 ---
 
-## 📚 **Nützliche Ressourcen**
+## 📚 Nützliche Ressourcen
 
 - [Raspberry Pi Imager – Offizielle Doku](https://www.raspberrypi.com/documentation/computers/getting-started.html)
 - [GitHub Artifacts – Download-Hilfe](https://docs.github.com/actions/managing-workflow-runs/downloading-workflow-artifacts)
