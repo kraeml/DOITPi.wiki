@@ -87,12 +87,6 @@ Der **Inject-Node** ist der **Startpunkt** für jeden Flow in Node-RED. Mit ihm 
 - **Einstiegsübung**: Lass Schüler\:innen einen Inject-Node mit einer Begrüßungsnachricht (z. B. `"Hallo Klasse!"`) erstellen.
 - **Erweiterung**: Kombiniere den Inject-Node mit einem **Function-Node**, um die Nachricht zu bearbeiten (z. B. in Großbuchstaben umwandeln).
 
-#### ⚠️ Häufige Fehler
-
-Hier der vollständige und präzise Satz mit zusätzlichen Tipps für die Fehlerbehebung:
-
----
-
 #### ⚠️ **Häufige Fehler**
 
 - **Nachricht erscheint nicht?**
