@@ -1,6 +1,6 @@
 # Node-RED – Visuelle Programmierung für IoT
 
-**Node-RED** ist ein **grafisches Programmierwerkzeug** auf Basis von **Node.js**, das ursprünglich von **IBM** entwickelt wurde und heute als **Open-Source-Projekt der OpenJS Foundation** weitergeführt wird. Es wurde speziell dafür geschaffen, **Geräte, APIs und Online-Dienste** miteinander zu verknüpfen – ideal für **IoT- und Automatisierungsprojekte**.
+**Node-RED** ist ein **grafisches Programmierwerkzeug** auf Basis von **Node.js**, das ursprünglich von **IBM** entwickelt wurde und heute als **Open-Source-Projekt der OpenJS Foundation** gepflegt wird. Es ermöglicht das einfache Verknüpfen von **Geräten, APIs und Online-Diensten** – perfekt für **IoT-, Automatisierungs- und Datenverarbeitungsprojekte**.
 
 💡 **Kernprinzip von Node-RED**:
 
@@ -17,7 +17,7 @@ Node-RED basiert auf **Node.js** und läuft auf **praktisch jeder Plattform**, e
 | **Feature**               | **Beschreibung**                                                                                     |
 |---------------------------|-------------------------------------------------------------------------------------------------|
 | **Web-Interface**         | Du baust deine Flows **visuell im Browser** zusammen.                                          |
-| **Deploy mit einem Klick** | Keine komplizierte Kompilierung – einfach **Deploy** klicken, und dein Flow läuft.         |
+| **Deploy mit einem Klick** | Keine komplizierte Kompilierung – einfach **Deploy** klicken, und dein Flow wird sofort aktiv. |
 | **Echtzeit-Feedback**      | Sieh sofort, ob deine Flows funktionieren.                                                     |
 
 💬 **Beispiel-Flow**:
@@ -34,7 +34,7 @@ Node-RED ist **ideal für DOITPi**, weil es:
 
 | **Zielgruppe**            | **Nutzen**                                                                                     |
 |---------------------------|-------------------------------------------------------------------------------------------------|
-| **Lehrkräfte**            | IoT- und Automatisierungsprojekte **leicht vermitteln**.                                      |
+| **Lehrkräfte**            | IoT- und Automatisierungsprojekte **anschaulich vermitteln**.                                  |
 | **Lernende**              | **Sofort sichtbare Ergebnisse** – Zusammenhänge zwischen Hardware, Software und Cloud-Diensten verstehen. |
 | **Entwickler:innen**      | Prototypen bauen oder **REST-APIs und Docker-Container** elegant verbinden.                   |
 
@@ -48,11 +48,11 @@ Node-RED ist für DOITPi das, was **Lego Mindstorms für den Informatikunterrich
 
 ### Node-RED verwenden
 
-Node-RED ist auf DOITPi in der Regel **vorinstalliert** und läuft standardmäßig unter:
+Node-RED ist auf DOITPi **vorinstalliert** und läuft standardmäßig unter:
 
 👉 [http://<deine-pi-ip>:1880](http://<deine-pi-ip>:1880)
 
-Falls mal was nicht läuft:
+Falls Node-RED nicht läuft:
 
 ```bash
 sudo systemctl status nodered.service
@@ -84,7 +84,7 @@ Der **Inject-Node** ist der **Startpunkt** für jeden Flow in Node-RED. Mit ihm 
 
 #### 💡 Tipps für den Unterricht
 
-- **Einstiegsübung**: Lass Schüler:innen einen Inject-Node mit einer Begrüßungsnachricht (`"Hallo Klasse!"`) erstellen.
+- **Einstiegsübung**: Lass Schüler\:innen einen Inject-Node mit einer Begrüßungsnachricht (z. B. `"Hallo Klasse!"`) erstellen.
 - **Erweiterung**: Kombiniere den Inject-Node mit einem **Function-Node**, um die Nachricht zu bearbeiten (z. B. in Großbuchstaben umwandeln).
 
 #### ⚠️ Häufige Fehler
@@ -114,11 +114,11 @@ Mit diesem **einfachen Flow** kannst du die **CPU-Temperatur deines Raspberry Pi
 
 1. **Inject-Node konfigurieren**
    - Platziere einen **Inject-Node** auf der Arbeitsfläche.
-   - **Hacken** für einmal injezieren nach **0.1 Sekunden** danach.
-   - Setze den **Auslöser** auf **"Wiederholung"** mit einem Intervall von z. B. **60 Sekunden**.
+   - Haken setzen, um einmaliges Injizieren nach 0,1 Sekunden auszulösen.
+   - Setze den **Auslöser** auf **"Wiederholung"** mit einem Intervall von z. B. **60 Sekunden** (für regelmäßige Abfrage).
     ![Inject-Node konfigurieren](./pictures/22b_nodered_screenshot.png)
 
-1. **Exec-Node einrichten**
+2. **Exec-Node einrichten**
    - Füge einen **Exec-Node** hinzu und verbinde ihn mit dem Inject-Node.
    - Gib im Feld **"Command"** folgenden Befehl ein:
 
@@ -129,7 +129,7 @@ Mit diesem **einfachen Flow** kannst du die **CPU-Temperatur deines Raspberry Pi
    - **Hinweis**: Dieser Befehl ist **standardmäßig auf dem Raspberry Pi verfügbar** und gibt die Temperatur im Format `temp=42.0'C` zurück.
     ![Exec-Node einrichten](./pictures/22c_nodered_screenshot.png)
 
-2. **Function-Node für Datenaufbereitung**
+3. **Function-Node für Datenaufbereitung**
    - Füge einen **Function-Node** hinzu und verbinde ihn mit dem Exec-Node.
    - Nutze folgenden **JavaScript-Code**, um die Temperatur zu extrahieren:
 
@@ -147,21 +147,21 @@ Mit diesem **einfachen Flow** kannst du die **CPU-Temperatur deines Raspberry Pi
          };
      } else {
          // Fehlermeldung, falls die Extraktion fehlschlägt
-         msg.payload = {
-             error: "Temperatur konnte nicht extrahiert werden",
-             raw: tempString
-         };
+         msg.payload = { 
+             error: "Temperatur konnte nicht extrahiert werden", 
+             raw: tempString, 
+             timestamp: new Date().toISOString() };
      }
      return msg;
      ```
 
     ![Function-Node für Datenaufbereitung](./pictures/22d_nodered_screenshot.png)
 
-3. **Debug-Node anschließen**
+4. **Debug-Node anschließen**
    - Füge einen **Debug-Node** hinzu und verbinde ihn mit dem Function-Node.
    - Setze den Debug-Node auf **"msg.payload"**, um die **aufbereiteten Daten** anzuzeigen.
 
-4. **Flow deployen und testen**
+5. **Flow deployen und testen**
    - Klicke auf **"Deploy"**.
    - Die **CPU-Temperatur** wird nun **automatisch alle 60 Sekunden** im Debug-Tab angezeigt.
 
@@ -171,6 +171,14 @@ Mit diesem **einfachen Flow** kannst du die **CPU-Temperatur deines Raspberry Pi
 
 - **Erweiterungsidee**: Nutze einen **Dashboard-Node**, um die Temperatur in einem **Echtzeit-Diagramm** anzuzeigen.
 - **Fehlerbehebung**: Falls der Exec-Node keine Ausgabe liefert, prüfe, ob der Befehl `vcgencmd measure_temp` **im Terminal des Raspberry Pi** funktioniert.
+
+---
+
+#### 📌 Nächste Schritte
+
+- [Temperaturdaten in eine Datenbank speichern](https://nodered.org/docs/user-guide/storage)
+- [Node-RED Dashboard: Echtzeit-Monitoring](https://flows.nodered.org/node/node-red-dashboard)
+- [Automatisierungen mit Temperaturwerten](<https://nodered.org/docs/user-guide/flows>)
 
 ---
 
@@ -209,9 +217,11 @@ Erweitere den **Temperatur-Flow** um eine **visuelle Anzeige** im Node-RED Dashb
 
 3. **Dashboard starten**
    - Öffne das Dashboard im Browser:
-     ```
+
+     ```plaintext
      http://<deine-pi-ip>:1880/ui
      ```
+
    - Die **CPU-Temperatur** wird nun **live** in der Gauge und/oder als Text angezeigt.
     ![Dashboard](./pictures/22g_nodered_screenshot.png)
 
@@ -247,16 +257,8 @@ Erweitere den **Temperatur-Flow** um eine **visuelle Anzeige** im Node-RED Dashb
 | **Problem**                          | **Lösung**                                                                 |
 |------------------------------------|---------------------------------------------------------------------------|
 | Exec-Node gibt keine Daten aus      | Prüfe, ob der Befehl `vcgencmd measure_temp` **im Terminal** funktioniert. |
-| Temperatur wird nicht extrahiert   | Überprüfe den **Regulären Ausdruck** im Function-Node.                   |
+| Temperatur wird nicht extrahiert   | Überprüfe den **Regulären Ausdruck** im Function-Node (z. B. `/temp=([0-9.]+)'C/`). |
 | Debug zeigt `[object Object]` an   | Stelle sicher, dass der Debug-Node auf **"msg.payload"** gesetzt ist.    |
-
----
-
-#### 📌 Nächste Schritte
-
-- [Temperaturdaten in eine Datenbank speichern](https://nodered.org/docs/user-guide/storage)
-- [Node-RED Dashboard: Echtzeit-Monitoring](https://flows.nodered.org/node/node-red-dashboard)
-- [Automatisierungen mit Temperaturwerten](https://nodered.org/docs/user-guide/flows
 
 ---
 
