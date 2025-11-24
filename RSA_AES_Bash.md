@@ -53,7 +53,7 @@ openssl rand 32 > aes_key.bin
 
 ```bash
 # AES-Schlüssel mit RSA verschlüsseln
-+ openssl pkeyutl -encrypt -pubin -inkey public_key.pem \
+openssl pkeyutl -encrypt -pubin -inkey public_key.pem \
 -in aes_key.bin -out encrypted_aes_key.bin
 ```
 
@@ -100,7 +100,7 @@ cp verschluesselt.bin encrypted_aes_key.bin uebertragung/
 
 ```bash
 # AES-Schlüssel entschlüsseln
-+ openssl pkeyutl -decrypt -inkey private_key.pem \
+openssl pkeyutl -decrypt -inkey private_key.pem \
 -in uebertragung/encrypted_aes_key.bin -out entschluesselter_aes_key.bin
 ```
 
