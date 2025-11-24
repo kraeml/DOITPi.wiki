@@ -89,7 +89,19 @@ Der **Inject-Node** ist der **Startpunkt** für jeden Flow in Node-RED. Mit ihm 
 
 #### ⚠️ Häufige Fehler
 
-- **Nachricht erscheint nicht?** Prüfe, ob der **Debug-Node verbunden** ist und der Flow **deploy
+Hier der vollständige und präzise Satz mit zusätzlichen Tipps für die Fehlerbehebung:
+
+---
+
+#### ⚠️ **Häufige Fehler**
+
+- **Nachricht erscheint nicht?**
+  Prüfe, ob der **Debug-Node verbunden** ist und der Flow **deployed** wurde.
+  **Zusätzliche Tipps:**
+  - Stelle sicher, dass der **Inject-Node** aktiviert ist (z. B. **"Repeat"** oder **manueller Trigger**).
+  - Überprüfe im **Debug-Tab**, ob Fehlermeldungen angezeigt werden.
+  - Falls der **Exec-Node** verwendet wird: Teste den Befehl **manuell im Terminal** (z. B. `vcgencmd measure_temp`).
+  - Prüfe, ob die **Payload** im Function-Node korrekt verarbeitet wird (z. B. `msg.payload` nicht `undefined`).
 
 ---
 
