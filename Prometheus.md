@@ -100,10 +100,10 @@ docker run -d --name=grafana -p 3000:3000 grafana/grafana
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[Prometheus installieren](link-zu-prometheus-installation)**: Prometheus auf dem Raspberry Pi einrichten.
-- **[PromQL lernen](link-zu-promql)**: Metriken abfragen und analysieren.
-- **[Grafana anbinden](link-zu-grafana)**: Dashboards für Monitoring erstellen.
-- **[Prometheus für IoT](link-zu-prometheus-iot)**: IoT-Geräte überwachen.
+- **Prometheus installieren**: Prometheus auf dem Raspberry Pi einrichten.
+- **PromQL lernen**: Metriken abfragen und analysieren.
+- **Grafana anbinden**: Dashboards für Monitoring erstellen.
+- **Prometheus für IoT**: IoT-Geräte überwachen.
 
 ---
 

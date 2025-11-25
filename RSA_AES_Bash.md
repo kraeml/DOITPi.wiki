@@ -183,9 +183,14 @@ chmod +x hybrid_verschluesselung.sh
 
 ## Nächste Schritte
 
-- [🔗 OpenSSL-Dokumentation zu `enc`](https://www.openssl.org/docs/man1.1.1/man1/enc.html)
-- [🔗 OpenSSL-Dokumentation zu `pkeyutl`](https://www.openssl.org/docs/man1.1.1/man1/pkeyutl.html)
-- [🔗 Bash-Skripting für Fortgeschrittene](https://wiki.bash-hackers.org/start)
+- [🔗 OpenSSL-Dokumentation zu `enc`](https://www.openssl.org/docs/man1.1.1/man1/enc.html)  
+  Offizielle Dokumentation zu OpenSSL Verschlüsselungsbefehlen.
+
+- [🔗 OpenSSL-Dokumentation zu `pkeyutl`](https://www.openssl.org/docs/man1.1.1/man1/pkeyutl.html)  
+  Offizielle Anleitung zum Schlüsselmanagement per `pkeyutl`.
+
+- [🔗 Python Encryption Tutorial (Real Python)](https://realpython.com/lessons/encryption/)  
+  Aktuelle Einführung in Verschlüsselung mit Python, inklusive symmetrischer und asymmetrischer Verfahren.
 
 ---
 

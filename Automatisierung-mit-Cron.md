@@ -97,10 +97,10 @@ crontab -l
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[Cron-Grundlagen](link-zu-cron-grundlagen)**: Zeitpläne und Befehle verstehen.
-- **[Cron und Backups](link-zu-cron-backups)**: Automatische Datensicherung einrichten.
-- **[Cron und IoT](link-zu-cron-iot)**: IoT-Skripte mit Cron automatisieren.
-- **[Cron und DevOps](link-zu-cron-devops)**: Cron in DevOps-Workflows integrieren.
+- **Cron-Grundlagen**: Zeitpläne und Befehle verstehen.
+- **Cron und Backups**: Automatische Datensicherung einrichten.
+- **Cron und IoT**: IoT-Skripte mit Cron automatisieren.
+- **Cron und DevOps**: Cron in DevOps-Workflows integrieren.
 
 ---
 

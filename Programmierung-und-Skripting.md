@@ -107,10 +107,10 @@ services:
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[Bash-Skripting vertiefen](link-zu-bash)**: Automatisierung mit Shell-Skripten.
-- **[Python für IoT](link-zu-python-iot)**: Sensoren und Aktoren steuern.
-- **[YAML in DOITPi](link-zu-yaml)**: Konfigurationen für Docker und Ansible.
-- **[JupyterLab nutzen](link-zu-jupyterlab)**: Interaktive Python-Notebooks erstellen.
+- **Bash-Skripting vertiefen**: Automatisierung mit Shell-Skripten.
+- **Python für IoT**: Sensoren und Aktoren steuern.
+- **YAML in DOITPi**: Konfigurationen für Docker und Ansible.
+- **JupyterLab nutzen**: Interaktive Python-Notebooks erstellen.
 
 ---
 

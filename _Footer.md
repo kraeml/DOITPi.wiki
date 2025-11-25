@@ -1,8 +1,8 @@
-Hier zur [Startseite der DOITPi-Wiki](Home)
+Hier zu [[Home]]
 
 # 📜 Lizenz & Rechtliches
 
-DOITPi ist **Open Source** und steht unter der **[MIT-Lizenz](LICENSE)**.
+DOITPi ist **Open Source** und steht unter der **MIT-[[LICENSE]]**.
 
 - **Code:** [GitHub Repository](https://github.com/kraeml/DOITPi)
 - **Dokumentation:** [Wiki](https://github.com/kraeml/DOITPi/wiki)
@@ -16,7 +16,7 @@ DOITPi ist **Open Source** und steht unter der **[MIT-Lizenz](LICENSE)**.
 
 DOITPi steht auf den Schultern von Riesen. Besonderer Dank gilt:
 
-- **[Raspberry Pi OS](https://www.raspberrypi.com/software/)** (Basis-System)
+- **[Raspberry Pi OS](https://www.raspberrypi.com/software/operating-systems/)** (Basis-System)
 - **[CustomPiOS](https://github.com/guysoft/CustomPiOS)** (Image-Erstellung)
 - **[NetworkManager](https://networkmanager.dev/)** (Auto-Hotspot-Funktion)
 - **[ROS2](https://docs.ros.org/)** & **[Node-RED](https://nodered.org/)** (Robotik & IoT)

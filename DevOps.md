@@ -133,9 +133,9 @@ deploy_job:
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[DevOps-Werkzeuge in DOITPi](link-zu-devops-werkzeuge)**: Ansible, Docker und Git nutzen.
-- **[CI/CD-Pipelines einrichten](link-zu-cicd)**: Automatisierte Tests und Deployments umsetzen.
-- **[Infrastruktur als Code](link-zu-ansible)**: Raspberry Pis mit Skripten verwalten.
+- **DevOps-Werkzeuge in DOITPi**: Ansible, Docker und Git nutzen.
+- **CI/CD-Pipelines einrichten**: Automatisierte Tests und Deployments umsetzen.
+- **Infrastruktur als Code**: Raspberry Pis mit Skripten verwalten.
 
 ---
 **💡 Warum DevOps mit DOITPi?**

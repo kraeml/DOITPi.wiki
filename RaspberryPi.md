@@ -97,10 +97,10 @@ Mit **DOITPi** kannst du den Raspberry Pi **sofort produktiv nutzen**:
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[Raspberry Pi einrichten](link-zu-raspberry-pi-einrichten)**: Betriebssystem installieren und konfigurieren.
-- **[GPIO-Pins nutzen](link-zu-gpio)**: Sensoren und Aktoren ansteuern.
-- **[Docker auf dem Raspberry Pi](link-zu-docker)**: Container für IoT-Projekte nutzen.
-- **[ROS 2 mit Raspberry Pi](link-zu-ros2)**: Robotik-Projekte umsetzen.
+- **Raspberry Pi einrichten**: Betriebssystem installieren und konfigurieren.
+- **GPIO-Pins nutzen**: Sensoren und Aktoren ansteuern.
+- **Docker auf dem Raspberry Pi**: Container für IoT-Projekte nutzen.
+- **ROS 2 mit Raspberry Pi**: Robotik-Projekte umsetzen.
 
 ---
 

@@ -119,8 +119,8 @@ esphome run livingroom-sensor.yaml
 ## 📌 **Nächste Schritte mit DOITPi**
 
 - **[ESPHome-Dokumentation](https://esphome.io/)**: Offizielle Anleitung und Beispiele.
-- **[DOITPi und ESPHome](link-zu-doitpi-esphome)**: IoT-Projekte mit ESPHome und DOITPi umsetzen.
-- **[MQTT und IoT](link-zu-mqtt)**: Kommunikation zwischen ESPHome-Geräten und DOITPi.
+- **DOITPi und ESPHome**: IoT-Projekte mit ESPHome und DOITPi umsetzen.
+- **MQTT und IoT**: Kommunikation zwischen ESPHome-Geräten und DOITPi.
 
 ---
 

@@ -78,10 +78,10 @@ docker run -d --name=mariadb -e MYSQL_ROOT_PASSWORD=deinpasswort -e MYSQL_DATABA
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[Nextcloud installieren](link-zu-nextcloud-installation)**: Nextcloud auf dem Raspberry Pi einrichten.
-- **[Nextcloud erweitern](link-zu-nextcloud-apps)**: Apps für Aufgaben, Videokonferenzen und mehr nutzen.
-- **[Nextcloud und IoT](link-zu-nextcloud-iot)**: Messdaten und Protokolle speichern.
-- **[Nextcloud sichern](link-zu-nextcloud-sicherheit)**: Daten verschlüsseln und Backups erstellen.
+- **Nextcloud installieren**: Nextcloud auf dem Raspberry Pi einrichten.
+- **Nextcloud erweitern**: Apps für Aufgaben, Videokonferenzen und mehr nutzen.
+- **Nextcloud und IoT**: Messdaten und Protokolle speichern.
+- **Nextcloud sichern**: Daten verschlüsseln und Backups erstellen.
 
 ---
 

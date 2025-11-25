@@ -174,7 +174,7 @@ Host internal-server
 
 - [🔗 SSH-Konfiguration vertiefen](https://www.ssh.com/academy/ssh/config)
 - [🔗 SSH-Agent unter Windows (Pageant)](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
-- [🔗 SSH-Zertifikate für Teams](https://smallstep.com/blog/ssh-certificates/)
+- [🔗 SSH-Zertifikate für Teams (GitHub)](https://docs.github.com/de/enterprise-cloud@latest/organizations/managing-git-access-to-your-organizations-repositories/about-ssh-certificate-authorities)
 
 ---
 

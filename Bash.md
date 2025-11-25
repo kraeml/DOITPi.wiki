@@ -100,9 +100,9 @@ chmod +x mein_skript.sh
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[Bash-Grundlagen](link-zu-bash-grundlagen)**: Befehle und Skripting verstehen.
-- **[Bash und Automatisierung](link-zu-bash-automatisierung)**: Skripte für Backups und IoT nutzen.
-- **[Bash und DevOps](link-zu-bash-devops)**: Bash in DevOps-Workflows integrieren.
+- **Bash-Grundlagen**: Befehle und Skripting verstehen.
+- **Bash und Automatisierung**: Skripte für Backups und IoT nutzen.
+- **Bash und DevOps**: Bash in DevOps-Workflows integrieren.
 
 ---
 

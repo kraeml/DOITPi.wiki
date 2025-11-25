@@ -87,10 +87,10 @@ pyenv local 3.10.13
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[pyenv installieren](link-zu-pyenv-installation)**: pyenv auf dem Raspberry Pi einrichten.
-- **[Python-Versionen verwalten](link-zu-pyenv-versionen)**: Mehrere Python-Versionen nutzen.
-- **[pyenv und pipenv](link-zu-pyenv-pipenv)**: Virtuelle Umgebungen kombinieren.
-- **[pyenv im Unterricht](link-zu-pyenv-unterricht)**: Python-Versionen für Projekte nutzen.
+- **pyenv installieren**: pyenv auf dem Raspberry Pi einrichten.
+- **Python-Versionen verwalten**: Mehrere Python-Versionen nutzen.
+- **pyenv und pipenv**: Virtuelle Umgebungen kombinieren.
+- **pyenv im Unterricht**: Python-Versionen für Projekte nutzen.
 
 ---
 

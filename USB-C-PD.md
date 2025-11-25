@@ -100,9 +100,9 @@ while True:
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[USB-C PD-Netzteile](link-zu-usb-c-pd-netzteile)**: Empfohlene Netzteile für Raspberry Pi.
-- **[USV-Module für Raspberry Pi](link-zu-usv-module)**: Unterbrechungsfreie Stromversorgung einrichten.
-- **[Mobil mit Powerbanks](link-zu-powerbanks)**: USB-C PD-Powerbanks für unterwegs nutzen.
+- **USB-C PD-Netzteile**: Empfohlene Netzteile für Raspberry Pi.
+- **USV-Module für Raspberry Pi**: Unterbrechungsfreie Stromversorgung einrichten.
+- **Mobil mit Powerbanks**: USB-C PD-Powerbanks für unterwegs nutzen.
 
 ---
 

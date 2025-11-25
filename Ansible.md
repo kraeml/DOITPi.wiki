@@ -1,6 +1,6 @@
 # Ansible – Automatisierung für DOITPi
 
-**Ansible** ist ein **schlankes, aber mächtiges Automatisierungswerkzeug** aus der **Linux- und DevOps-Welt**. Die Grundidee: Statt dutzende Raspberry Pis oder Server **manuell einzurichten**, beschreibst du **einmal in einer [YAML](Yaml)-Datei**, wie dein System aussehen soll – und Ansible **erledigt den Rest**.
+**Ansible** ist ein **schlankes, aber mächtiges Automatisierungswerkzeug** aus der **Linux- und DevOps-Welt**. Die Grundidee: Statt dutzende Raspberry Pis oder Server **manuell einzurichten**, beschreibst du **einmal in einer [[YAML]]-Datei**, wie dein System aussehen soll – und Ansible **erledigt den Rest**.
 
 💡 **Wie funktioniert Ansible?**
 
@@ -139,8 +139,8 @@ ansible-playbook -i inventory.ini raspberry_setup.yml
 ## 📌 **Nächste Schritte mit DOITPi**
 
 - **[Ansible-Dokumentation](https://docs.ansible.com/)**: Offizielle Anleitung für Fortgeschrittene.
-- **[DOITPi und Ansible](link-zu-doitpi-ansible)**: Ansible in DOITPi-Projekten einsetzen.
-- **[Playbook-Beispiele](link-zu-playbook-beispielen)**: Praktische Beispiele für IoT und DevOps.
+- **DOITPi und Ansible**: Ansible in DOITPi-Projekten einsetzen.
+- **Playbook-Beispiele**: Praktische Beispiele für IoT und DevOps.
 - **[Ansible Galaxy](https://galaxy.ansible.com/)**: Fertige Rollen für häufige Aufgaben.
 
 ---

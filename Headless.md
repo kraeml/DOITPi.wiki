@@ -96,10 +96,10 @@ ssh pi@<IP-Adresse-des-Raspberry-Pi>
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[Headless-Setup einrichten](link-zu-headless-setup)**: Raspberry Pi ohne Monitor vorbereiten.
-- **[SSH mit DOITPi](link-zu-ssh)**: Sichere Fernzugriffe einrichten.
-- **[Headless für IoT](link-zu-headless-iot)**: Raspberry Pi in IoT-Projekten nutzen.
-- **[Headless in der Bildung](link-zu-headless-bildung)**: Klassensätze schnell bereitstellen.
+- **Headless-Setup einrichten**: Raspberry Pi ohne Monitor vorbereiten.
+- **SSH mit DOITPi**: Sichere Fernzugriffe einrichten.
+- **Headless für IoT**: Raspberry Pi in IoT-Projekten nutzen.
+- **Headless in der Bildung**: Klassensätze schnell bereitstellen.
 
 ---
 **💡 Warum Headless mit DOITPi?**

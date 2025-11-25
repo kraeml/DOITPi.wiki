@@ -93,10 +93,10 @@ sudo certbot --nginx
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[Netzwerk einrichten](link-zu-netzwerk)**: LAN/WLAN für den Raspberry Pi konfigurieren.
-- **[Firewall aktivieren](link-zu-firewall)**: UFW für mehr Sicherheit einrichten.
-- **[Reverse Proxy nutzen](link-zu-reverse-proxy)**: Webdienste mit Nginx/Traefik verwalten.
-- **[SSL-Zertifikate einrichten](link-zu-ssl)**: HTTPS mit Let’s Encrypt absichern.
+- **Netzwerk einrichten**: LAN/WLAN für den Raspberry Pi konfigurieren.
+- **Firewall aktivieren**: UFW für mehr Sicherheit einrichten.
+- **Reverse Proxy nutzen**: Webdienste mit Nginx/Traefik verwalten.
+- **SSL-Zertifikate einrichten**: HTTPS mit Let’s Encrypt absichern.
 
 ---
 

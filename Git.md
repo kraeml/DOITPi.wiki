@@ -107,9 +107,9 @@ git push -u origin main
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[Git-Grundlagen](link-zu-git-grundlagen)**: Commits, Branches und Merge-Konflikte verstehen.
-- **[GitHub/GitLab mit DOITPi](link-zu-git-remote)**: Remote-Repositories einrichten und nutzen.
-- **[Git in CI/CD-Pipelines](link-zu-git-cicd)**: Automatisierte Tests und Deployments mit Git.
+- **Git-Grundlagen**: Commits, Branches und Merge-Konflikte verstehen.
+- **GitHub/GitLab mit DOITPi**: Remote-Repositories einrichten und nutzen.
+- **Git in CI/CD-Pipelines**: Automatisierte Tests und Deployments mit Git.
 
 ---
 **💡 Warum Git mit DOITPi?**

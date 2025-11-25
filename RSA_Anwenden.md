@@ -128,9 +128,9 @@ Hallo DOITPi! Dies ist eine geheime Nachricht.
 
 ## Nächste Schritte
 
-- [🔗 Hybridverschlüsselung mit RSA + AES (OpenSSL)](https://wiki.openssl.org/index.php/Encrypt_data_using_public_key)
 - [🔗 RSA in der Praxis: TLS/SSL (Mozilla Wiki)](https://wiki.mozilla.org/Security/Server_Side_TLS)
 - [🔗 CyberChef: RSA online testen](https://gchq.github.io/CyberChef/#recipe=RSA_Encrypt())
+- [🔗 OpenSSL Public Key Encryption Tutorial (metaschool)](https://metaschool.so/articles/public-key-cryptography-explained/)
 
 ---
 

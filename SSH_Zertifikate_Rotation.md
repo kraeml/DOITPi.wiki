@@ -34,6 +34,7 @@ ssh-keygen -t ed25519 -f /etc/ssh/ssh_host_ed25519_key
 ssh-keygen -s ~/.ssh/ca_host_key -I "Host-Zertifikat" \
   -h -n server1 -V +30d -z 67890 /etc/ssh/ssh_host_ed25519_key.pub
 ```
+
 - **`-h`:** Signiert ein **Host-Zertifikat** (nicht Benutzer-Zertifikat).
 - **`-n server1`:** Hostname des Servers.
 - **`-V +30d`:** Gültigkeit (90 Tage).
@@ -53,6 +54,7 @@ scp ssh_host_ed25519_key-cert.pub admin@server1:/etc/ssh/
 # Auf dem Server ausführen
 sudo nano /etc/ssh/sshd_config
 ```
+
 ```plaintext
 HostCertificate /etc/ssh/ssh_host_ed25519_key-cert.pub
 ```
@@ -96,6 +98,7 @@ for SERVER in "${SERVERS[@]}"; do
   rm /tmp/${SERVER}_host_key.pub /tmp/${SERVER}_host_key-cert.pub
 done
 ```
+
 - **Automatisierung:** Das Skript **holt Host-Schlüssel**, **signiert neue Zertifikate** und **aktualisiert die Server**.
 
 ### Schritt 7: Skript ausführbar machen
@@ -130,6 +133,7 @@ echo "67890" | sudo tee -a /etc/ssh/revoked_host_keys
 # Auf dem Server
 sudo nano /etc/ssh/sshd_config
 ```
+
 ```plaintext
 RevokedKeys /etc/ssh/revoked_host_keys
 ```
@@ -166,7 +170,7 @@ sudo systemctl restart sshd
 ## Nächste Schritte
 
 - [🔗 OpenSSH-Zertifikate (Manpage)](https://man.openbsd.org/sshd.8#CERTIFICATES)
-- [🔗 Automatisierung mit Ansible](https://docs.ansible.com/ansible/latest/collections/community/crypto/docs.html)
+- [🔗 Automatisierung mit Ansible](https://docs.ansible.com/projects/ansible/latest/collections/community/crypto/index.html)
 - [🔗 SSH-Zertifikate in Kubernetes](https://kubernetes.io/docs/concepts/cluster-administration/certificates/)
 - Empfohlene Tools: HashiCorp Vault, CyberArk SSH Key Manager zur Schlüsselverwaltung und Rotation.
 

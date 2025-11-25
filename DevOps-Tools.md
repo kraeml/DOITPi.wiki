@@ -117,10 +117,10 @@ DOITPi kombiniert **DevOps-Konzepte** für den Raspberry Pi:
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[Ansible mit DOITPi](link-zu-ansible)**: Automatisierung mit Ansible lernen.
-- **[Git und GitOps](link-zu-git-gitops)**: Infrastruktur als Code verwalten.
-- **[Docker und LXC](link-zu-docker-lxc)**: Container für Raspberry Pi nutzen.
-- **[CI/CD mit DOITPi](link-zu-ci-cd)**: Automatisierte Tests und Deployments einrichten.
+- **Ansible mit DOITPi**: Automatisierung mit Ansible lernen.
+- **Git und GitOps**: Infrastruktur als Code verwalten.
+- **Docker und LXC**: Container für Raspberry Pi nutzen.
+- **CI/CD mit DOITPi**: Automatisierte Tests und Deployments einrichten.
 
 ---
 

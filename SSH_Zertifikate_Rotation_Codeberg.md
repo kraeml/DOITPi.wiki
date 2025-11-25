@@ -156,9 +156,9 @@ deploy_host_cert:
 
 ## Nächste Schritte
 
-- [🔗 Codeberg CI-Dokumentation](https://docs.codeberg.org/codeberg-ci/)
+- [🔗 Codeberg CI-Dokumentation](https://docs.codeberg.org/ci/)
 - [🔗 SSH-Zertifikate in Kubernetes](https://kubernetes.io/docs/concepts/cluster-administration/certificates/)
-- [🔗 Automatisierung mit GitLab CI (ähnlich)](https://docs.gitlab.com/ee/ci/ssh_keys/)
+- [🔗 Automatisierung mit GitLab CI und SSH (ähnlich)](https://docs.gitlab.com/ci/jobs/ssh_keys/)
 
 ---
 

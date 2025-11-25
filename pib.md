@@ -64,10 +64,10 @@ Der pib-Roboter **macht Robotik einfach**:
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[pib-Roboter aufbauen](link-zu-pib-aufbau)**: Hardware zusammenbauen und testen.
-- **[pib programmieren](link-zu-pib-programmierung)**: Python-Skripte für Robotik schreiben.
-- **[pib erweitern](link-zu-pib-erweiterungen)**: Neue Sensoren und Module anschließen.
-- **[pib im Unterricht](link-zu-pib-unterricht)**: Robotik und Automatisierung vermitteln.
+- **pib-Roboter aufbauen**: Hardware zusammenbauen und testen.
+- **pib programmieren**: Python-Skripte für Robotik schreiben.
+- **pib erweitern**: Neue Sensoren und Module anschließen.
+- **pib im Unterricht**: Robotik und Automatisierung vermitteln.
 
 ---
 

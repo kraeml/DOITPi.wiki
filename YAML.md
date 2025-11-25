@@ -111,10 +111,10 @@ projekt: DOITPi  # Projektname
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[YAML-Grundlagen](link-zu-yaml-grundlagen)**: Syntax und Struktur verstehen.
-- **[Docker Compose mit YAML](link-zu-docker-compose)**: Container mit YAML definieren.
-- **[Ansible mit YAML](link-zu-ansible)**: Automatisierung mit YAML-Konfigurationen.
-- **[GitHub Actions mit YAML](link-zu-github-actions)**: CI/CD-Workflows mit YAML erstellen.
+- **YAML-Grundlagen**: Syntax und Struktur verstehen.
+- **Docker Compose mit YAML**: Container mit YAML definieren.
+- **Ansible mit YAML**: Automatisierung mit YAML-Konfigurationen.
+- **GitHub Actions mit YAML**: CI/CD-Workflows mit YAML erstellen.
 
 ---
 

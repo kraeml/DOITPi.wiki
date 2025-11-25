@@ -126,10 +126,10 @@ sudo systemctl start mosquitto
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[MQTT-Grundlagen](link-zu-mqtt-grundlagen)**: Topics, QoS und Broker verstehen.
-- **[Node-RED mit MQTT](link-zu-node-red-mqtt)**: Visuelle IoT-Workflows erstellen.
-- **[ESPHome & MQTT](link-zu-esphome-mqtt)**: Mikrocontroller mit MQTT verbinden.
-- **[Daten visualisieren](link-zu-grafana-mqtt)**: MQTT-Daten in Grafana anzeigen.
+- **MQTT-Grundlagen**: Topics, QoS und Broker verstehen.
+- **Node-RED mit MQTT**: Visuelle IoT-Workflows erstellen.
+- **ESPHome & MQTT**: Mikrocontroller mit MQTT verbinden.
+- **Daten visualisieren**: MQTT-Daten in Grafana anzeigen.
 
 ---
 

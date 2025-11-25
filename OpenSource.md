@@ -105,7 +105,7 @@ Die Wahl der Lizenz hängt vom Projektziel ab. Für Bildungsprojekte wie **DOITP
 ## 📖 **Literatur & Vertiefung**
 
 - Eric S. Raymond: [*The Cathedral and the Bazaar*](https://creatingaction.stanford.edu/pdf/cathedral-bazaar.pdf) (1999) – Klassiker über Open-Source-Entwicklung.
-- Yochai Benkler: [*The Wealth of Networks*](https://www.benkler.org/wealth_of_networks/index.php/Main_Page) (2006) – Über soziale Produktion und digitale Freiheit.
+- Yochai Benkler: [*The Wealth of Networks* (Harvard University)](https://cyber.harvard.edu/wealth_of_networks/Summary_Chapter_1) (2006) – Über soziale Produktion und digitale Freiheit.
 - Karl Fogel: [*Producing Open Source Software*](https://producingoss.com/) (2005) – Praktische Anleitung für Open-Source-Projekte.
 
 ---

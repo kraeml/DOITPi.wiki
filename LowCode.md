@@ -121,10 +121,10 @@ docker run -d --name=heimdall -p 80:80 -p 443:443 lscr.io/linuxserver/heimdall:l
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[Node-RED einrichten](link-zu-nodered)**: Visuelle IoT-Programmierung starten.
-- **[Scratch für IoT](link-zu-scratch-iot)**: Hardware mit Scratch steuern.
-- **[Heimdall nutzen](link-zu-heimdall)**: Projekt-Dashboard einrichten.
-- **[Low-Code in der Bildung](link-zu-lowcode-bildung)**: Visuelle Tools im Unterricht einsetzen.
+- **Node-RED einrichten**: Visuelle IoT-Programmierung starten.
+- **Scratch für IoT**: Hardware mit Scratch steuern.
+- **Heimdall nutzen**: Projekt-Dashboard einrichten.
+- **Low-Code in der Bildung**: Visuelle Tools im Unterricht einsetzen.
 
 ---
 

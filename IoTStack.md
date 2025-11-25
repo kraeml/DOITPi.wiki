@@ -89,10 +89,10 @@ docker-compose up -d
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[IoTStack installieren](link-zu-iotstack-installation)**: IoTStack auf dem Raspberry Pi einrichten.
-- **[Docker und IoTStack](link-zu-docker-iotstack)**: Docker-Container für IoT nutzen.
-- **[Node-RED mit IoTStack](link-zu-nodered-iotstack)**: Grafische IoT-Steuerung einrichten.
-- **[Grafana mit IoTStack](link-zu-grafana-iotstack)**: Sensordaten visualisieren.
+- **IoTStack installieren**: IoTStack auf dem Raspberry Pi einrichten.
+- **Docker und IoTStack**: Docker-Container für IoT nutzen.
+- **Node-RED mit IoTStack**: Grafische IoT-Steuerung einrichten.
+- **Grafana mit IoTStack**: Sensordaten visualisieren.
 
 ---
 

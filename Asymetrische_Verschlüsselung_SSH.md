@@ -143,9 +143,9 @@ ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa
 ## Nächste Schritte
 
 - [🔗 SSH-Schlüssel mit `ssh-keygen` erzeugen (Ubuntu-Dokumentation)](https://ubuntu.com/server/docs/service-openssh)
-- [🔗 RSA in OpenSSL testen (OpenSSL Wiki)](https://wiki.openssl.org/index.php/OpenSSL_Cookbook)
 - [🔗 SSH-Hardening Guide (SSH Audit)](https://www.ssh-audit.com/hardening_guides.html)
-- [🔗 SSH-Zertifikate für automatisierte Key-Rotation](https://goteleport.com/blog/ssh-certificates/)
+- [🔗 RSA in OpenSSL testen (OpenSSL Cookbook)](https://www.feistyduck.com/books/openssl-cookbook/)
+- [🔗 SSH-Zertifikate für automatisierte Key-Rotation (GitHub Docs)](https://docs.github.com/de/enterprise-cloud@latest/organizations/managing-git-access-to-your-organizations-repositories/about-ssh-certificate-authorities)
 
 ---
 

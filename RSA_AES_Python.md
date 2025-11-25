@@ -247,7 +247,8 @@ print("Entschlüsselte Nachricht:", decrypted_message.decode())
 ## Nächste Schritte
 
 - [🔗 `cryptography`-Dokumentation](https://cryptography.io/en/latest/)
-- [🔗 Python & Kryptografie: Best Practices](https://realpython.com/python-encryption/)
+- [🔗 Python Verschlüsselung Best Practices (pyca/cryptography)](https://cryptography.io/en/latest/)  
+  Umfassende und gepflegte Bibliothek und Dokumentation für sichere Kryptografie in Python.
 - [🔗 Hybridverschlüsselung in TLS (Cloudflare)](https://www.cloudflare.com/learning/ssl/how-does-public-key-encryption-work/)
 
 ---

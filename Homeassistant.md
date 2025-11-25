@@ -85,10 +85,10 @@ docker run -d --name homeassistant --privileged --restart=unless-stopped -v /pat
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[Home Assistant installieren](link-zu-home-assistant-installation)**: Home Assistant auf dem Raspberry Pi einrichten.
-- **[Geräte integrieren](link-zu-home-assistant-geraete)**: Lampen, Sensoren und mehr anbinden.
-- **[Automatisierungen erstellen](link-zu-home-assistant-automatisierung)**: Intelligente Regeln und Skripte erstellen.
-- **[Home Assistant und IoT](link-zu-home-assistant-iot)**: Eigene IoT-Projekte integrieren.
+- **Home Assistant installieren**: Home Assistant auf dem Raspberry Pi einrichten.
+- **Geräte integrieren**: Lampen, Sensoren und mehr anbinden.
+- **Automatisierungen erstellen**: Intelligente Regeln und Skripte erstellen.
+- **Home Assistant und IoT**: Eigene IoT-Projekte integrieren.
 
 ---
 

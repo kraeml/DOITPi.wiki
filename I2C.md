@@ -88,10 +88,10 @@ sudo i2cdetect -y 1
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[I²C aktivieren](link-zu-i2c-aktivieren)**: I²C auf dem Raspberry Pi einrichten.
-- **[I²C und Sensoren](link-zu-i2c-sensoren)**: Temperatursensoren und mehr anbinden.
-- **[I²C und Displays](link-zu-i2c-displays)**: OLED- und LCD-Displays ansteuern.
-- **[I²C und Python](link-zu-i2c-python)**: I²C-Geräte mit Python programmieren.
+- **I²C aktivieren**: I²C auf dem Raspberry Pi einrichten.
+- **I²C und Sensoren**: Temperatursensoren und mehr anbinden.
+- **I²C und Displays**: OLED- und LCD-Displays ansteuern.
+- **I²C und Python**: I²C-Geräte mit Python programmieren.
 
 ---
 

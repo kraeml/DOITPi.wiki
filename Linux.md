@@ -87,10 +87,10 @@ sudo nano /etc/network/interfaces
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[Linux installieren](link-zu-linux-installation)**: Linux auf dem Raspberry Pi einrichten.
-- **[Grundlagen lernen](link-zu-linux-grundlagen)**: Befehle und Dateisystem verstehen.
-- **[Netzwerke konfigurieren](link-zu-linux-netzwerke)**: Netzwerkeinstellungen anpassen.
-- **[Linux für IoT](link-zu-linux-iot)**: Linux in IoT-Projekten nutzen.
+- **Linux installieren**: Linux auf dem Raspberry Pi einrichten.
+- **Grundlagen lernen**: Befehle und Dateisystem verstehen.
+- **Netzwerke konfigurieren**: Netzwerkeinstellungen anpassen.
+- **Linux für IoT**: Linux in IoT-Projekten nutzen.
 
 ---
 

@@ -87,10 +87,10 @@ ende
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[Scratch installieren](link-zu-scratch-installation)**: Scratch auf dem Raspberry Pi einrichten.
-- **[Scratch und GPIO](link-zu-scratch-gpio)**: Hardware mit Scratch steuern.
-- **[Scratch im Unterricht](link-zu-scratch-unterricht)**: Programmieren lernen mit Scratch.
-- **[Scratch und DOITPi](link-zu-scratch-doitpi)**: IoT-Projekte mit Scratch umsetzen.
+- **Scratch installieren**: Scratch auf dem Raspberry Pi einrichten.
+- **Scratch und GPIO**: Hardware mit Scratch steuern.
+- **Scratch im Unterricht**: Programmieren lernen mit Scratch.
+- **Scratch und DOITPi**: IoT-Projekte mit Scratch umsetzen.
 
 ---
 

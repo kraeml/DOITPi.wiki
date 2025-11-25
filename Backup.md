@@ -111,10 +111,10 @@ In **Kursen oder Makerspaces** können alle Teilnehmenden **eigenes Repository**
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[BorgBackup installieren](link-zu-borgbackup-installation)**: BorgBackup auf dem Raspberry Pi einrichten.
-- **[BorgBackup automatisieren](link-zu-borgbackup-automatisierung)**: Backups mit Cron oder systemd-Timer planen.
-- **[BorgBackup und NAS](link-zu-borgbackup-nas)**: Backups auf Netzwerkspeicher sichern.
-- **[BorgBackup für DevOps](link-zu-borgbackup-devops)**: Backups in DevOps-Workflows integrieren.
+- **BorgBackup installieren**: BorgBackup auf dem Raspberry Pi einrichten.
+- **BorgBackup automatisieren**: Backups mit Cron oder systemd-Timer planen.
+- **BorgBackup und NAS**: Backups auf Netzwerkspeicher sichern.
+- **BorgBackup für DevOps**: Backups in DevOps-Workflows integrieren.
 
 ---
 

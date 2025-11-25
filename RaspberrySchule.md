@@ -169,14 +169,6 @@ Mit den richtigen Tools (**DOITPi, pib.rocks, LiaScript**) und einer **klaren St
 
 ---
 
-## 📎 Anhang ToDO
-
-- [Glossar (IoT, ROS2, Docker, etc.)](#)
-- [FAQ (Häufige Probleme & Lösungen)](#)
-- [Kontaktliste (Support, Sponsoring, Workshops)](#)
-
----
-
 ## 🔗 Quellen & Weiterführendes
 
 - [DOITPi GitHub](https://github.com/kraeml/DOITPi)

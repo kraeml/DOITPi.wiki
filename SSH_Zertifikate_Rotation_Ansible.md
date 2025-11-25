@@ -248,7 +248,7 @@ Cronjob bereinigt für 30-Tage-Intervalle (jeden 30. Tag).
 
 - [🔗 Ansible-Dokumentation zu `openssh_cert`](https://docs.ansible.com/ansible/latest/collections/community/crypto/openssh_cert_module.html)
 - [🔗 SSH-Zertifikate in Kubernetes](https://kubernetes.io/docs/concepts/cluster-administration/certificates/)
-- [🔗 Automatisierung mit GitLab CI](https://docs.gitlab.com/ee/ci/ssh_keys/)
+- [🔗 Automatisierung mit GitLab CI](https://docs.gitlab.com/ci/jobs/ssh_keys/)
 
 ---
 

@@ -137,7 +137,6 @@ nmcli dev status                  # Netzwerkstatus
 
 ## 📚 **Quellen & Weiterlesen**
 
-- [Raspberry Pi OS: Netzwerk](https://www.raspberrypi.com/documentation/computers/os.html#networking)
 - [Linux-Bibel: `nmtui` im Detail](https://linux-bibel.at/index.php/2023/09/02/nmcli-und-nmtui-netzwerkkonfiguration-unter-linux-am-terminal/)
 
 ---

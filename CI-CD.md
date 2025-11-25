@@ -140,9 +140,9 @@ jobs:
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[ToDo CI/CD mit GitLab Runner](link-zu-gitlab-runner)**: Lokale Pipelines auf dem Raspberry Pi einrichten.
-- **[ToDo Docker in DOITPi](link-zu-docker)**: Container für CI/CD nutzen.
-- **[ToDo Automatisierte Tests mit pytest](link-zu-pytest)**: Unit-Tests für deine IoT-Projekte schreiben.
+- **CI/CD mit GitLab Runner**: Lokale Pipelines auf dem Raspberry Pi einrichten.
+- **Docker in DOITPi**: Container für CI/CD nutzen.
+- **Automatisierte Tests mit pytest**: Unit-Tests für deine IoT-Projekte schreiben.
 
 ---
 **💡 Warum CI/CD mit DOITPi?**

@@ -47,7 +47,7 @@ Raspberry Pi OS Lite ist die **ideale Basis** für DOITPi, da es **schnell, flex
 
 ### **2. Image auf SD-Karte flashen**
 
-- **Empfohlenes Tool**: [Raspberry Pi Imager](https://www.raspberrypi.com/software/)
+- **Empfohlenes Tool**: [🔗 Raspberry Pi Imager Releases (GitHub)](https://github.com/raspberrypi/rpi-imager/releases)
   - SD-Karte auswählen (mind. **8 GB**, besser **32 GB**).
   - Image auswählen und flashen.
 
@@ -83,9 +83,9 @@ Raspberry Pi OS Lite ist die **ideale Basis** für DOITPi, da es **schnell, flex
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[DOITPi installieren](link-zu-doitpi-installation)**: Schritt-für-Schritt-Anleitung für die Einrichtung.
-- **[Headless-Setup vertiefen](link-zu-headless-setup)**: SSH, WLAN und Remote-Zugriff konfigurieren.
-- **[IoT-Projekte starten](link-zu-iot-projekten)**: Sensoren ansteuern, Node-RED nutzen und Daten sammeln.
+- **DOITPi installieren**: Schritt-für-Schritt-Anleitung für die Einrichtung.
+- **Headless-Setup vertiefen**: SSH, WLAN und Remote-Zugriff konfigurieren.
+- **IoT-Projekte starten**: Sensoren ansteuern, Node-RED nutzen und Daten sammeln.
 
 ---
 

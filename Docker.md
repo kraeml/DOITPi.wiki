@@ -108,9 +108,9 @@ services:
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[Docker-Grundlagen](link-zu-docker-grundlagen)**: Container erstellen und verwalten.
-- **[Docker Compose vertiefen](link-zu-docker-compose)**: Komplexe IoT-Umgebungen aufbauen.
-- **[Docker in CI/CD-Pipelines](link-zu-docker-cicd)**: Automatisierte Deployments mit Docker.
+- **Docker-Grundlagen**: Container erstellen und verwalten.
+- **Docker Compose vertiefen**: Komplexe IoT-Umgebungen aufbauen.
+- **Docker in CI/CD-Pipelines**: Automatisierte Deployments mit Docker.
 
 ---
 **💡 Warum Docker mit DOITPi?**

@@ -172,9 +172,9 @@ sudo systemctl restart sshd
 
 ## Nächste Schritte
 
-- [🔗 SSH-Zertifikate in der Praxis (Google)](https://cloud.google.com/compute/docs/ssh-certificates)
+- [🔗 SSH-Zertifikate (Hetzner)](https://community.hetzner.com/tutorials/simple-ca-for-ssh/de)
 - [🔗 OpenSSH-Zertifikate (Manpage)](https://man.openbsd.org/sshd.8#CERTIFICATES)
-- [🔗 Automatisierung mit Ansible](https://docs.ansible.com/ansible/latest/collections/community/crypto/docs.html)
+- [🔗 Automatisierung mit Ansible](https://docs.ansible.com/projects/ansible/latest/collections/community/crypto/index.html)
 
 ---
 

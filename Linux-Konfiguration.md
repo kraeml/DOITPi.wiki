@@ -95,10 +95,10 @@ nano ~/.bashrc
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[Linux-Grundlagen](link-zu-linux-grundlagen)**: Dateisystem und Befehle verstehen.
-- **[Konfigurationsdateien](link-zu-konfigurationsdateien)**: Wichtige Dateien kennenlernen.
-- **[Systemdienste verwalten](link-zu-systemdienste)**: Dienste mit `systemctl` steuern.
-- **[Sicherungen erstellen](link-zu-sicherungen)**: Konfigurationen sichern und wiederherstellen.
+- **Linux-Grundlagen**: Dateisystem und Befehle verstehen.
+- **Konfigurationsdateien**: Wichtige Dateien kennenlernen.
+- **Systemdienste verwalten**: Dienste mit `systemctl` steuern.
+- **Sicherungen erstellen**: Konfigurationen sichern und wiederherstellen.
 
 ---
 

@@ -92,10 +92,10 @@ direnv allow
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[direnv installieren](link-zu-direnv-installation)**: direnv auf dem Raspberry Pi einrichten.
-- **[direnv für DevOps](link-zu-direnv-devops)**: Umgebungsvariablen für DevOps-Projekte verwalten.
-- **[direnv für IoT](link-zu-direnv-iot)**: Umgebungen für IoT-Prototypen einrichten.
-- **[direnv im Unterricht](link-zu-direnv-unterricht)**: Saubere Umgebungen für Lernende bereitstellen.
+- **direnv installieren**: direnv auf dem Raspberry Pi einrichten.
+- **direnv für DevOps**: Umgebungsvariablen für DevOps-Projekte verwalten.
+- **direnv für IoT**: Umgebungen für IoT-Prototypen einrichten.
+- **direnv im Unterricht**: Saubere Umgebungen für Lernende bereitstellen.
 
 ---
 

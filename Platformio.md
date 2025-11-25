@@ -78,10 +78,10 @@ pio run --target upload
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[PlatformIO installieren](link-zu-platformio-installation)**: PlatformIO für Mikrocontroller einrichten.
-- **[Projekte erstellen](link-zu-platformio-projekte)**: Code für Arduino, ESP32, STM32 schreiben.
-- **[PlatformIO und CI/CD](link-zu-platformio-cicd)**: Automatisierte Workflows einrichten.
-- **[PlatformIO im Unterricht](link-zu-platformio-unterricht)**: Mikrocontroller-Entwicklung vermitteln.
+- **PlatformIO installieren**: PlatformIO für Mikrocontroller einrichten.
+- **Projekte erstellen**: Code für Arduino, ESP32, STM32 schreiben.
+- **PlatformIO und CI/CD**: Automatisierte Workflows einrichten.
+- **PlatformIO im Unterricht**: Mikrocontroller-Entwicklung vermitteln.
 
 ---
 

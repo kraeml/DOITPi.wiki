@@ -92,8 +92,8 @@ Scratch bleibt die **ideale Plattform** für **spielerisches Lernen**:
 
 - **[Blockly ausprobieren](https://developers.google.com/blockly)**: Eigene Programmierumgebungen bauen.
 - **[Scratch entdecken](https://scratch.mit.edu/)**: Spielerisch Programmieren lernen.
-- **[Blockly und DOITPi](link-zu-blockly-doitpi)**: Individuelle Lösungen für IoT-Projekte.
-- **[Scratch im Unterricht](link-zu-scratch-unterricht)**: Kreatives Programmieren vermitteln.
+- **Blockly und DOITPi**: Individuelle Lösungen für IoT-Projekte.
+- **Scratch im Unterricht**: Kreatives Programmieren vermitteln.
 
 ---
 
@@ -112,4 +112,3 @@ Scratch bleibt die **ideale Plattform** für **spielerisches Lernen**:
 - [Blockly vs. Scratch – Vergleich](https://www.robotlab.com/blog/blockly-vs-scratch-whats-best-for-me)
 - [Blockly-Dokumentation (2025)](https://developers.google.com/blockly)
 - [Scratch-Offizielle Website](https://scratch.mit.edu/)
-- [Blockly v12.3.0 – Scratch Wiki (2025)](https://www.en.scratch-wiki.info/wiki/Blockly)

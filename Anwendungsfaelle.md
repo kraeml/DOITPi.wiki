@@ -101,15 +101,14 @@ FAQ zu DOITPi-Projekten
 | **Welche Hardware wird für die Entwicklungsmaschine benötigt?** | Raspberry Pi 4 (4 GB RAM), 32 GB microSD-Karte, optional: USB-SSD für bessere Performance.      |
 | **Kann das Klassenzimmer-Netz auch ohne Internet genutzt werden?** | Ja! Das Netzwerk funktioniert vollständig offline. Mobilfunk dient nur als Backup.             |
 | **Ist der DoItPib-Roboter für Anfänger geeignet?** | Ja! Es gibt Schritt-für-Schritt-Anleitungen und vorbereitete Code-Beispiele für den Einstieg.   |
-| **Wo finde ich Unterrichtsmaterialien?**        | Auf der [ToDo DOITPi-Bildungsplattform](https://doitpi.de/lehrmaterial) gibt es fertige Module.      |
 
 ---
 
 ## 📌 Nächste Schritte
 
-- **🔧 Entwicklungsmaschine einrichten**: [ToDo Anleitung zur Installation von DOITPi als DevOps-Umgebung](https://doitpi.de/dev-machine)
-- **📡 Klassenzimmer-Netz aufbauen**: [ToDo Schritt-für-Schritt-Anleitung für WLAN-Hotspot und Mobilfunk](https://doitpi.de/klassenzimmer-netz)
-- **🤖 DoItPib-Roboter bauen**: [ToDo Robotik-Kit bestellen und loslegen](https://doitpi.de/robotik-kit)
+- **🔧 Entwicklungsmaschine einrichten**
+- **📡 Klassenzimmer-Netz aufbauen**:
+- **🤖 DoItPib-Roboter bauen**:
 
 ---
 

@@ -152,8 +152,6 @@ ssh-add ~/.ssh/id_ed25519
 ## Nächste Schritte
 
 - [🔗 SSH-Konfiguration optimieren (`~/.ssh/config`)](https://www.ssh.com/academy/ssh/config)
-- [🔗 Schlüssel widerrufen (bei Verlust)](https://www.digitalocean.com/community/tutorials/how-to-remove-ssh-keys-from-a-server)
-- [🔗 2FA für SSH einrichten](https://www.linode.com/docs/guides/use-google-authenticator-for-two-factor-ssh-authentication/)
 
 ---
 

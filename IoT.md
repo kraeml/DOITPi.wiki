@@ -111,10 +111,10 @@ Mit diesen Tools lässt sich ein **sensorbasiertes System** nicht nur bauen, son
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[IoT-Grundlagen](link-zu-iot-grundlagen)**: Sensoren, Aktoren und Protokolle verstehen.
-- **[Node-RED für IoT](link-zu-node-red)**: Visuelle Programmierung für IoT-Workflows.
-- **[ESPHome mit DOITPi](link-zu-esphome)**: Mikrocontroller einfach programmieren.
-- **[Daten visualisieren](link-zu-grafana)**: Echtzeit-Dashboards mit Grafana erstellen.
+- **IoT-Grundlagen**: Sensoren, Aktoren und Protokolle verstehen.
+- **Node-RED für IoT**: Visuelle Programmierung für IoT-Workflows.
+- **ESPHome mit DOITPi**: Mikrocontroller einfach programmieren.
+- **Daten visualisieren**: Echtzeit-Dashboards mit Grafana erstellen.
 
 ---
 

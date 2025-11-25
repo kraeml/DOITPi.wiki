@@ -129,10 +129,10 @@ if __name__ == '__main__':
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[ROS 2 installieren](link-zu-ros2-installation)**: ROS 2 auf dem Raspberry Pi einrichten.
-- **[ROS 2-Grundlagen](link-zu-ros2-grundlagen)**: Nodes, Topics und Services verstehen.
-- **[ROS 2 und IoT](link-zu-ros2-iot)**: ROS 2 mit Sensoren und Aktoren verbinden.
-- **[ROS 2 und Docker](link-zu-ros2-docker)**: Containerisierte ROS 2-Anwendungen nutzen.
+- **ROS 2 installieren**: ROS 2 auf dem Raspberry Pi einrichten.
+- **ROS 2-Grundlagen**: Nodes, Topics und Services verstehen.
+- **ROS 2 und IoT**: ROS 2 mit Sensoren und Aktoren verbinden.
+- **ROS 2 und Docker**: Containerisierte ROS 2-Anwendungen nutzen.
 
 ---
 

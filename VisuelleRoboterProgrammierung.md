@@ -87,7 +87,7 @@ Webots ist eine **etablierte Open-Source-3D-Simulationssoftware** für Roboter. 
 - **[Blockly ausprobieren](https://developers.google.com/blockly)**: Eigene Programmierumgebungen bauen.
 - **[Node-RED installieren](https://nodered.org/)**: IoT-Projekte automatisieren.
 - **[Webots entdecken](https://cyberbotics.com/)**: Roboter simulieren.
-- **[DOITPi und visuelle Programmierung](link-zu-doitpi-visuell)**: Tools für deine Projekte kombinieren.
+- **DOITPi und visuelle Programmierung**: Tools für deine Projekte kombinieren.
 
 ---
 

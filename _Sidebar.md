@@ -4,7 +4,7 @@
 
 Du willst **sofort loslegen**? Hier ist der **direkte Weg** zur Installation:
 
-👉 **[Installation von DOITPi](Installation)**
+👉 **[[Installation]] von DOITPi**
 
 ---
 
@@ -20,19 +20,19 @@ Du willst **sofort loslegen**? Hier ist der **direkte Weg** zur Installation:
 
 **Los geht’s!** 🎉
 
-[Jetzt installieren →](Installation)
+Jetzt zur [[Installation]]
 
 ---
 
-**⚡ DOITPi [Auto-Hotspot](Autohotspot)**
+**⚡ DOITPi [[Autohotspot]]**
 
 **Immer verbunden – automatisch!**
 
 - **Aktiviert sich selbst**, wenn kein WLAN verfügbar ist.
 - **SSID:** `AP_<Hostname>` | **Passwort:** `123456789`
 - **Zugriff per Browser/SSH** – ideal für Headless-Betrieb.
-  - [CodeServer (für webbasiertes Code-Editing)](Codeserver)
-  - [Node-RED (für visuelles IoT- ROS2-Programmieren)](NodeRed)
+  - [[Codeserver]] (für webbasiertes Code-Editing)
+  - [[NodeRed]] (für visuelles IoT- ROS2-Programmieren)
 - **Automatische Umschaltung** alle 60 Sekunden.
 
 🔒 *Passwort anpassen!* 🔧

@@ -91,10 +91,10 @@ pytest test_nginx.py --hosts=user@raspberrypi.local
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[Testinfra installieren](link-zu-testinfra-installation)**: Testinfra für Infrastrukturtests einrichten.
-- **[Tests schreiben](link-zu-testinfra-tests)**: Infrastruktur prüfen.
-- **[Testinfra und Ansible](link-zu-testinfra-ansible)**: Automatisierte Tests nach dem Deployment.
-- **[Testinfra im Unterricht](link-zu-testinfra-unterricht)**: Infrastrukturtests vermitteln.
+- **Testinfra installieren**: Testinfra für Infrastrukturtests einrichten.
+- **Tests schreiben**: Infrastruktur prüfen.
+- **Testinfra und Ansible**: Automatisierte Tests nach dem Deployment.
+- **Testinfra im Unterricht**: Infrastrukturtests vermitteln.
 
 ---
 

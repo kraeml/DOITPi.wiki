@@ -88,10 +88,10 @@ CustomPiOS ist **ideal für Bildung, IoT und DevOps**:
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[CustomPiOS installieren](link-zu-custompios-installation)**: CustomPiOS auf deinem System einrichten.
-- **[Images anpassen](link-zu-custompios-images)**: Software und Konfigurationen integrieren.
-- **[CustomPiOS und Docker](link-zu-custompios-docker)**: Build-Prozess mit Docker optimieren.
-- **[CustomPiOS für Bildung](link-zu-custompios-bildung)**: Images für Schulklassen erstellen.
+- **CustomPiOS installieren**: CustomPiOS auf deinem System einrichten.
+- **Images anpassen**: Software und Konfigurationen integrieren.
+- **CustomPiOS und Docker**: Build-Prozess mit Docker optimieren.
+- **CustomPiOS für Bildung**: Images für Schulklassen erstellen.
 
 ---
 

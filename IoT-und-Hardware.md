@@ -128,10 +128,10 @@ pip install platformio
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[IoT-Grundlagen](link-zu-iot-grundlagen)**: IoT-Konzepte verstehen.
-- **[MQTT mit DOITPi](link-zu-mqtt)**: MQTT-Broker einrichten und nutzen.
-- **[PlatformIO und ESPHome](link-zu-platformio-esphome)**: Mikrocontroller programmieren.
-- **[IoT-Projekte mit DOITPi](link-zu-iot-projekte)**: Sensoren und Aktoren ansteuern.
+- **IoT-Grundlagen**: IoT-Konzepte verstehen.
+- **MQTT mit DOITPi**: MQTT-Broker einrichten und nutzen.
+- **PlatformIO und ESPHome**: Mikrocontroller programmieren.
+- **IoT-Projekte mit DOITPi**: Sensoren und Aktoren ansteuern.
 
 ---
 

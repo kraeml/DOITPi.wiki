@@ -125,10 +125,10 @@ Mit **DOITPi** und SSH kannst du **effizient und sicher** arbeiten:
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[SSH-Schlüssel einrichten](link-zu-ssh-schluessel)**: Sichere Authentifizierung ohne Passwort.
-- **[Fail2ban konfigurieren](link-zu-fail2ban)**: Schutz vor Brute-Force-Angriffen.
-- **[SSH und Git](link-zu-ssh-git)**: Fernzugriff auf Git-Repositories.
-- **[SSH und Docker](link-zu-ssh-docker)**: Container über SSH verwalten.
+- **SSH-Schlüssel einrichten**: Sichere Authentifizierung ohne Passwort.
+- **Fail2ban konfigurieren**: Schutz vor Brute-Force-Angriffen.
+- **SSH und Git**: Fernzugriff auf Git-Repositories.
+- **SSH und Docker**: Container über SSH verwalten.
 
 ---
 

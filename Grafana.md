@@ -82,10 +82,10 @@ sudo systemctl start grafana-server
 
 ## 📌 **Nächste Schritte mit DOITPi**
 
-- **[Grafana installieren](link-zu-grafana-installation)**: Grafana auf dem Raspberry Pi einrichten.
-- **[Grafana und IoT](link-zu-grafana-iot)**: Sensordaten visualisieren.
-- **[Grafana und Prometheus](link-zu-grafana-prometheus)**: Systemdaten überwachen.
-- **[Grafana-Plug-ins](link-zu-grafana-plugins)**: Zusätzliche Funktionen nutzen.
+- **Grafana installieren**: Grafana auf dem Raspberry Pi einrichten.
+- **Grafana und IoT**: Sensordaten visualisieren.
+- **Grafana und Prometheus**: Systemdaten überwachen.
+- **Grafana-Plug-ins**: Zusätzliche Funktionen nutzen.
 
 ---
 

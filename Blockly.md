@@ -84,9 +84,9 @@ function steuereLED() {
 ## 📌 **Nächste Schritte mit DOITPi**
 
 - **[Blockly ausprobieren](https://blockly.games)**: Spielerisch Programmieren lernen.
-- **[Blockly und IoT](link-zu-blockly-iot)**: Grafische Programmierung für Sensoren und Aktoren.
-- **[Blockly und Python](link-zu-blockly-python)**: Blockly-Generierten Code in Python-Projekten nutzen.
-- **[Blockly integrieren](link-zu-blockly-integration)**: Blockly in eigene Web-Apps einbinden.
+- **Blockly und IoT**: Grafische Programmierung für Sensoren und Aktoren.
+- **Blockly und Python**: Blockly-Generierten Code in Python-Projekten nutzen.
+- **Blockly integrieren**: Blockly in eigene Web-Apps einbinden.
 
 ---
 
