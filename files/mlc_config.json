@@ -1,0 +1,14 @@
+{
+  "httpHeaders": [
+    {
+      "urls": ["https://www.lpi.org/*", "https://www.thomas-krenn.com/*"],
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (compatible; MarkdownLinkCheck/1.0; +https://github.com/tcort/markdown-link-check)"
+      }
+    }
+  ],
+  "ignorePatterns": [
+        "https://www.lpi.org/*",
+        "https://www.thomas-krenn.com/*"
+  ]
+}
