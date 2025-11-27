@@ -20,7 +20,7 @@ Du willst **sofort loslegen**? Hier ist der **direkte Weg** zur Installation:
 
 **Los geht’s!** 🎉
 
-Jetzt zur [[Installation]]
+Jetzt zur [[01_Installation]]
 
 ---
 
