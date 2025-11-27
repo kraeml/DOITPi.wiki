@@ -2,9 +2,7 @@
 
 **Für Eilige:**
 
-Du willst **sofort loslegen**? Hier ist der **direkte Weg** zur Installation:
-
-👉 **[[Installation]] von DOITPi**
+Du willst **sofort loslegen**? Hier ist der **direkte Weg** zur [[01_Installation]]
 
 ---
 
