@@ -39,6 +39,7 @@
 ```bash
 Kommando [Optionen] [Argumente]
 ```
+
 - **Kommando**: Was wird gemacht? (z. B. `ls`, `grep`)
 - **Optionen**: Wie wird es gemacht? (z. B. `-l`, `--help`)
 - **Argumente**: Womit wird es gemacht? (z. B. Dateinamen)
@@ -69,6 +70,7 @@ ls -l              # Listet Dateien im Detail
    ```bash
    echo $0
    ```
+
    -> Gibt die aktuelle Shell aus (z. B. `/bin/bash`).
 
 2. **Hilfe anzeigen**:
@@ -84,6 +86,7 @@ ls -l              # Listet Dateien im Detail
    #!/bin/bash
    echo "Mein erstes Skript!"
    ```
+
    -> Speichere als `test.sh`, mache ausführbar mit `chmod +x test.sh` und führe aus mit `./test.sh`.
 
 ***
