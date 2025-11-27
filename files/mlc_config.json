@@ -1,14 +1,26 @@
 {
+  "aliveStatusCodes": [200, 301, 302, 307, 308],
   "httpHeaders": [
     {
-      "urls": ["https://www.lpi.org/*", "https://www.thomas-krenn.com/*"],
+      "urls": ["*"],
       "headers": {
         "User-Agent": "Mozilla/5.0 (compatible; MarkdownLinkCheck/1.0; +https://github.com/tcort/markdown-link-check)"
       }
     }
   ],
   "ignorePatterns": [
-        "https://www.lpi.org/*",
-        "https://www.thomas-krenn.com/*"
-  ]
+    {
+      "pattern": "^https?://(www\\.)?raspberrypi\\.com.*"
+    },
+    {
+      "pattern": "^https?://(www\\.)?lpi\\.org.*"
+    },
+    {
+      "pattern": "^https?://(www\\.)?thomas-krenn\\.com.*"
+    }
+  ],
+  "maxSocketCount": 10,
+  "retryCount": 3,
+  "retryDelay": 5000,
+  "useVerboseMode": false
 }
