@@ -41,6 +41,23 @@
 - **Performance**: Die kommende **Bash 5.3** bringt Geschwindigkeitssteigerungen und bessere Skript-Unterstützung, dank des neuen **C23-Standards**.
 - **Allgegenwärtig**: Ob Raspberry Pi, Docker-Container oder DevOps-Pipelines – die Bash ist überall im Einsatz und ermöglicht **Automatisierung, IoT-Steuerung und komplexe Systemverwaltung**.
 
+```mermaid
+timeline
+    title Historische Entwicklung der Bash-Shell
+    section 1970er–1980er
+        1979 : Bourne Shell (sh) von Stephen Bourne
+        1980 : C-Shell (csh) und Korn-Shell (ksh) als Konkurrenz
+    section 1987–1990
+        1987 : Entwicklung der Bash durch Brian Fox (GNU-Projekt)
+        1990 : Übernahme der Bash-Entwicklung durch Chet Ramey
+    section 2000er–2010er
+        2004 : Bash Version 3 (neue Funktionen)
+        2009 : Bash Version 4 (assoziative Arrays)
+        2019 : Bash Version 5 (weitere Verbesserungen)
+    section Moderne Alternativen
+        1990 : Zsh, Fish, PowerShell
+```
+
 📖 [Warum die Shell auch 2025 relevant ist](https://kraeml.codeberg.page/LinuxEssentialsPages/04%20Keine%20Angst%20vor%20der%20Shell/#41-warum)
 
 💡 **Tipp für Lehrkräfte**: Nutze die Bash, um Schüler:innen **logisches Denken und Problemlösung** näherzubringen – perfekt für MINT-Fächer!
