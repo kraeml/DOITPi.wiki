@@ -117,12 +117,12 @@
 
 ## 📋 Kommandos im Überblick
 
-| **Kommando**  | **Beschreibung**                                  |
-|***************|*********************************************--|
-| `help`        | Hilfe für **interne Bash-Kommandos**.          |
+| **Kommando**  | **Beschreibung**                              |
+|---------------|-----------------------------------------------|
+| `help`        | Hilfe für **interne Bash-Kommandos**.         |
 | `man`         | Zeigt **Handbuchseiten** an.                  |
 | `apropos`     | Sucht Handbuchseiten nach **Stichworten**.    |
-| `whatis`      | Zeigt kurze Beschreibung eines **Kommandos**.  |
+| `whatis`      | Zeigt kurze Beschreibung eines **Kommandos**. |
 | `info`        | Zeigt **GNU-Info-Seiten** an.                 |
 | `groff`       | Formatiert Handbuchseiten für Druck/Anzeige.  |
 
