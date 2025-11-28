@@ -15,6 +15,8 @@
 - **Performance**: Die kommende **Bash 5.3** bringt Geschwindigkeitssteigerungen und bessere Skript-Unterstützung, dank des neuen **C23-Standards**.
 - **Allgegenwärtig**: Ob Raspberry Pi, Docker-Container oder DevOps-Pipelines – die Bash ist überall im Einsatz und ermöglicht **Automatisierung, IoT-Steuerung und komplexe Systemverwaltung**.
 
+📖 [Warum die Shell auch 2025 relevant ist](https://kraeml.codeberg.page/LinuxEssentialsPages/04%20Keine%20Angst%20vor%20der%20Shell/#41-warum)
+
 💡 **Tipp für Lehrkräfte**: Nutze die Bash, um Schüler:innen **logisches Denken und Problemlösung** näherzubringen – perfekt für MINT-Fächer!
 
 ***
@@ -30,6 +32,8 @@
 
 📌 **DOITPi-Bezug**: Die Bash ist die **Standard-Shell im DOITPi-Image** – ideal für ROS2, Node-RED und IoT-Projekte!
 
+📖 **Vertiefung**: [Was ist die Shell?](https://kraeml.codeberg.page/LinuxEssentialsPages/04%20Keine%20Angst%20vor%20der%20Shell/#42-was-ist-die-shell)
+
 ***
 
 ## 📋 Kommandos im Detail – So funktioniert’s
@@ -43,6 +47,8 @@ Kommando [Optionen] [Argumente]
 - **Kommando**: Was wird gemacht? (z. B. `ls`, `grep`)
 - **Optionen**: Wie wird es gemacht? (z. B. `-l`, `--help`)
 - **Argumente**: Womit wird es gemacht? (z. B. Dateinamen)
+
+📖 **Mehr dazu**: [Wie Kommandos aufgebaut sind](https://kraeml.codeberg.page/LinuxEssentialsPages/04%20Keine%20Angst%20vor%20der%20Shell/#432-wie-sind-kommandos-aufgebaut)
 
 ### Beispiele
 
@@ -60,6 +66,8 @@ ls -l              # Listet Dateien im Detail
 | Extern       | `ls`, `grep`       | `type ls` -> "/bin/ls"      |
 
 ⚠️ **WICHTIG**: Groß-/Kleinschreibung zählt! `Echo` nicht gleich `echo`.
+
+📖 **Vertiefung**: [Arten von Kommandos](https://kraeml.codeberg.page/LinuxEssentialsPages/04%20Keine%20Angst%20vor%20der%20Shell/#433-arten-von-kommandos-intern-und-extern)
 
 ***
 
