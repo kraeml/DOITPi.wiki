@@ -85,6 +85,8 @@
 
 ### **3. WLAN manuell hinzufügen (falls SSID nicht sichtbar)**
 
+![NMTU Wlan hinzufügen](./pictures/15_nmtui_screenshot.png)
+
 1. In `nmtui` -> **"Verbindung bearbeiten"** -> **"Hinzufügen"**.
 2. **Details eingeben**:
    - **Name**: `MeinSSID`
