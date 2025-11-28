@@ -22,7 +22,7 @@ Jetzt zur [[01_Installation]]
 
 ---
 
-**⚡ DOITPi [[Autohotspot]]**
+**⚡ DOITPi [[01a_Autohotspot]]**
 
 **Immer verbunden – automatisch!**
 
