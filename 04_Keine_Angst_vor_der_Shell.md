@@ -141,9 +141,32 @@ ls -l              # Listet Dateien im Detail
 - **Vertiefung**: Lerne [Bash-Skripting für Automatisierung](https://datascientest.com/de/bash-skripting)
 - **Community**: Tausche dich in Foren wie [Linux-Magazin](https://www.linux-magazin.de) oder [Stack Overflow](https://stackoverflow.com) aus.
 
-***
-
-**🎉 Fertig!** Du hast die Grundlagen der Bash gemeistert – jetzt kannst du **Projekte automatisieren, IoT-Geräte steuern oder eigene Skripte schreiben**. Viel Erfolg! 🚀
+```asci
+  ╭───────────────────────────────────────────────────────────────────────────────╮
+  │  🎉  D U   H A S T   D I E   B A S H   G E M E I S T E R T !  🚀              │
+  │                                                                               │
+  │    ╭───────────────────────────────────────────────────╮                      │
+  │    │  user@doitpi:~$ _                                 │                      │
+  │    │  ███████████████████████████████████████████████  │                      │
+  │    │  █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░█  │                      │
+  │    │  █░░🎉  DU HAST DIE BASH GMEISTERT!  🎉░░░░░░░░█  │                      │
+  │    │  █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░█  │                      │
+  │    │  ███████████████████████████████████████████████  │                      │
+  │    │  user@doitpi:~$ _                                 │                      │
+  │    ╰───────────────────────────────────────────────────╯                      │
+  │                                                                               │
+  │     🖥️  [ Raspberry Pi ]                            🤖  [ IoT ]               │
+  │       ╭─────────────╮                          ╭───────────────────╮          │
+  │       │  ● 🟢 ● 🟢  │                          │  🔴 Sensoren      │          │
+  │       │  ●     ●    │                          │  🟢 LEDs          │          │
+  │       │  ● 🟢 ● 🟢  │                          │  🔵 Roboterarm    │          │
+  │       ╰─────────────╯                          ╰───────────────────╯          │
+  │                                                                               │
+  │  💡  "Jetzt kannst du Projekte automatisieren, IoT-Geräte steuern oder        │
+  │      eigene Skripte schreiben. Viel Erfolg! 🚀"                               │
+  │                                                                               │
+  ╰───────────────────────────────────────────────────────────────────────────────╯
+```
 
 ***
 
