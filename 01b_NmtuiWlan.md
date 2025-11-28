@@ -1,8 +1,8 @@
 # 📶 DOITPi: WLAN mit `nmtui` einrichten – Aktualisierte Anleitung (2025)
 
-**Ziel**: Lerne, wie du **in 5 Minuten** dein WLAN (z. B. `wlan0`) auf dem Raspberry Pi mit DOITPi über das **textbasierte Tool `nmtui`** konfigurierst – **sicher, aktuell und ohne komplexe Befehle**!
-**Zielgruppe**: Einsteiger:innen (Schüler:innen, Lehrkräfte), Maker und Entwickler:innen, die eine **schnelle, terminalbasierte Lösung** für **DOITPi (2025)** suchen.
-**Motivation**: Ideal für **Bildungsumgebungen**, Projekte ohne grafische Oberfläche oder Headless-Betrieb (z. B. IoT-Geräte). Diese Anleitung ist **kompatibel mit Raspberry Pi OS Bullseye und neuer** sowie DOITPi v2025+.
+- **Ziel**: Lerne, wie du **in 5 Minuten** dein WLAN (z. B. `wlan0`) auf dem Raspberry Pi mit DOITPi über das **textbasierte Tool `nmtui`** konfigurierst – **sicher, aktuell und ohne komplexe Befehle**!
+- **Zielgruppe**: Einsteiger:innen (Schüler:innen, Lehrkräfte), Maker und Entwickler:innen, die eine **schnelle, terminalbasierte Lösung** für **DOITPi (2025)** suchen.
+- **Motivation**: Ideal für **Bildungsumgebungen**, Projekte ohne grafische Oberfläche oder Headless-Betrieb (z. B. IoT-Geräte). Diese Anleitung ist **kompatibel mit Raspberry Pi OS Bullseye und neuer** sowie DOITPi v2025+.
 
 ---
 
