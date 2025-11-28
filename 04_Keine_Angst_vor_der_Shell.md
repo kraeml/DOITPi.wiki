@@ -158,7 +158,7 @@ ls -l              # Listet Dateien im Detail
   │     🖥️  [ Raspberry Pi ]                            🤖  [ IoT ]               │
   │       ╭─────────────╮                          ╭───────────────────╮          │
   │       │  ● 🟢 ● 🟢  │                          │  🔴 Sensoren      │          │
-  │       │  ●     ●    │                          │  🟢 LEDs          │          │
+  │       │  ●    ●     │                          │  🟢 LEDs          │          │
   │       │  ● 🟢 ● 🟢  │                          │  🔵 Roboterarm    │          │
   │       ╰─────────────╯                          ╰───────────────────╯          │
   │                                                                               │
