@@ -4,6 +4,32 @@
 - **Zielgruppe**: Schüler:innen, Lehrkräfte, Maker und alle, die Linux oder DevOps-Projekte umsetzen wollen.
 - **Motivation**: In 10 Minuten verstehst du, warum die Shell kein Relikt, sondern ein **Supertool** für Automatisierung, IoT und Robotik ist!
 
+```ascii
+╭───────────────────────────────────────────────────────────────────────────────╮
+│  🐧  K E I N E   A N G S T   V O R   D E R   S H E L L :   2 0 2 5  🚀        │
+│                                                                               │
+│    ╭───────────────────────────────────────────────────╮                      │
+│    │  user@doitpi:~$ echo "Hallo Welt!"                │                      │
+│    │  ████████████████████████████████████████████████ │                      │
+│    │  █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░█ │                      │
+│    │  █░░Hallo Welt!░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░█ │                      │
+│    │  █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░█ │                      │
+│    │  ████████████████████████████████████████████████ │                      │
+│    │  user@doitpi:~$ _                                 │                      │
+│    ╰───────────────────────────────────────────────────╯                      │
+│                                                                               │
+│     🖥️  [ Raspberry Pi ]                                🤖  [ IoT ]           │
+│       ╭─────────────╮                          ╭───────────────────╮          │
+│       │  ● ● ● ●    │                          │  🔴 Sensoren      │          │
+│       │  ●     ●    │                          │  🟢 LEDs          │          │
+│       │  ● ● ● ●    │                          │  🔵 Roboterarm    │          │
+│       ╰─────────────╯                          ╰───────────────────╯          │
+│                                                                               │
+│  💡  "Die Shell ist dein Supertool für Automatisierung, IoT & Robotik!"       │
+│                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────╯
+```
+
 ***
 
 ## 📌 Warum die Shell? – Aktuelle Relevanz 2025
