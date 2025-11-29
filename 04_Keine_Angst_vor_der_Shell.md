@@ -91,6 +91,8 @@ Kommando [Optionen] [Argumente]
 - **Optionen**: Wie wird es gemacht? (z. B. `-l`, `--help`)
 - **Argumente**: Womit wird es gemacht? (z. B. Dateinamen)
 
+![Aufbau eines Kommandos](./pictures/Kommando.png)
+
 📖 **Mehr dazu**: [Wie Kommandos aufgebaut sind](https://kraeml.codeberg.page/LinuxEssentialsPages/04%20Keine%20Angst%20vor%20der%20Shell/#432-wie-sind-kommandos-aufgebaut)
 
 ### Beispiele
@@ -107,6 +109,8 @@ ls -l              # Listet Dateien im Detail
 |--------------|--------------------|---------------------------|
 | Intern       | `cd`, `exit`       | `type cd` -> "shell builtin"|
 | Extern       | `ls`, `grep`       | `type ls` -> "/bin/ls"      |
+
+![Intern vs. externe Kommandos](./pictures/27_intern_extern_screenshot.png)
 
 ⚠️ **WICHTIG**: Groß-/Kleinschreibung zählt! `Echo` nicht gleich `echo`.
 
