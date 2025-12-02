@@ -3,7 +3,8 @@
 - **Ziel**: Du lernst, wie Linux **Dateien und Verzeichnisse** strukturiert, **benennt, durchsucht, kopiert und verwaltet** – inklusive **typischer Fallstricke** und **effizienter Lösungen** für den Alltag
 - **Zielgruppe**: Einsteiger:innen, Umsteiger:innen von Windows/macOS, Lehrkräfte (Informatik/IT-Grundlagen).
 - **Warum das wichtig ist**:
-  > *"Dateien und Verzeichnisse sind das **Rückgrat** jedes Linux-Systems. Wer sie sicher beherrscht, meistert nicht nur die Shell, sondern vermeidet auch **90% der typischen Anfängerfehler** – von Skripten bis zur Systemadministration!"*
+  > "Dateien und Verzeichnisse sind das **Rückgrat** jedes Linux-Systems. Wer sie sicher beherrscht, meistert nicht nur die Shell, sondern vermeidet auch **90% der typischen Anfängerfehler** – von Skripten bis zur Systemadministration!"
+
   📖 **Vertiefung**: [LPI-Essentials Dokumentation zu Dateien & Verzeichnissen](https://kraeml.codeberg.page/LinuxEssentialsPages/06%20Dateien%20Aufzucht%20und%20Pflege/)
 
 ***
@@ -19,8 +20,9 @@
 
 💡 **Tipp für Lehrkräfte**:
 
-> *"Nutzen Sie diese Regeln für eine **‘Fehlersuche-Challenge’**: Geben Sie Schüler:innen absichtlich falsche Dateinamen vor und lassen Sie sie debuggen!"*
-> *"Nutzen Sie die Übungen am Ende jedes Abschnitts als **Hausaufgaben oder Vertretungsstunden-Material**. Besonders die Aufgaben zu `ls`, `cp` und Suchmustern eignen sich für **praktische Gruppenarbeit**."*
+*"Nutzen Sie diese Regeln für eine **‘Fehlersuche-Challenge’**: Geben Sie Schüler:innen absichtlich falsche Dateinamen vor und lassen Sie sie debuggen!"*
+
+*"Nutzen Sie die Übungen am Ende jedes Abschnitts als **Hausaufgaben oder Vertretungsstunden-Material**. Besonders die Aufgaben zu `ls`, `cp` und Suchmustern eignen sich für **praktische Gruppenarbeit**."*
 
 ***
 
@@ -37,7 +39,7 @@
 | **Umlaute**          | –                         | `äöüÄÖÜß` (Plattformabhängig) | – |
 
 ⚠️ **Warnung:**
-> *"Verwende **nie** Leerzeichen oder Umlaute in Dateinamen für **Skripte oder Systemdateien** – sie können in `cron`-Jobs oder Backups zu Fehlern führen und sind schwer zu debuggen!"*
+> "Verwende **nie** Leerzeichen oder Umlaute in Dateinamen für **Skripte oder Systemdateien** – sie können in `cron`-Jobs oder Backups zu Fehlern führen und sind schwer zu debuggen!"
 
 💡 **Best Practice**:
 
@@ -63,14 +65,17 @@ Meine Notizen (2025)!.txt
 ### 🌳 Die Verzeichnisbaum-Struktur – so navigierst du sicher
 
 - **Wurzelverzeichnis (`/`)**:
+  
   Der **Ausgangspunkt** aller Pfade in Linux. **Jede Datei und jedes Verzeichnis** hängt direkt oder indirekt hieran.
   **Beispiel**: `/etc/passwd` (absolute Pfadangabe).
 
 - **Absolute Pfade**:
+  
   Beginnt **immer mit `/`** und beschreibt den **vollständigen Weg** von der Wurzel aus.
   **Beispiel**: `/home/benutzer/dokumente/brief.txt`
 
 - **Relative Pfade**:
+  
   Bezieht sich auf das **aktuelle Arbeitsverzeichnis** (erkennbar mit `pwd`).
 
 💡 **Beispiel:**
@@ -83,13 +88,19 @@ cd /var/log
 cd ../downloads  # Wechselt von z. B. ~/dokumente zu ~/downloads
 ```
 
-📖 **Hinweis:** Eine ausführliche Erklärung zu relativen und Absoluten Pfade findest du in der [Dokumentation zu Absolute und relative Pfadnamen](https://kraeml.codeberg.page/LinuxEssentialsPages/06%20Dateien%20Aufzucht%20und%20Pflege/#613-absolute-und-relative-pfadnamen)].
+**Vorteile:**
 
-| Zeichen | Bedeutung | Beispiel |
-|---------|-----------|----------|
-|. |Aktuelles Verzeichnis | cp ./datei.txt ../backup/ |
-|.. | Übergeordnetes Verzeichnis | cd ../sibling_ordner |
-| ~ |Heimatverzeichnis | cd ~/dokumente |
+- Kürzer und portabler (funktioniert unabhängig vom Benutzernamen).
+- Ideal für Skripte, die in verschiedenen Verzeichnissen ausgeführt werden.
+- Spezialzeichen für schnelle Navigation:
+  
+  | Zeichen | Bedeutung | Beispiel |
+  |---------|-----------|----------|
+  |. |Aktuelles Verzeichnis | cp ./datei.txt ../backup/ |
+  |.. | Übergeordnetes Verzeichnis | cd ../sibling_ordner |
+  | ~ |Heimatverzeichnis | cd ~/dokumente |
+
+📖 **Hinweis:** Eine ausführliche Erklärung zu relativen und Absoluten Pfade findest du in der [Dokumentation zu Absolute und relative Pfadnamen](https://kraeml.codeberg.page/LinuxEssentialsPages/06%20Dateien%20Aufzucht%20und%20Pflege/#613-absolute-und-relative-pfadnamen)].
 
 ***
 
@@ -103,12 +114,12 @@ cd ../downloads  # Wechselt von z. B. ~/dokumente zu ~/downloads
 | `cd ~benutzer`    | `cd ~anna`              | Wechselt ins Heimatverzeichnis von `anna`. | Benötigt **Leserechte**!          |
 
 💡 **Profi-Tipp:**
-> *"Kombiniere `cd` mit **Tab-Vervollständigung**: Tippe `cd /u` + `Tab` → Linux schlägt `/usr/` vor!"*
+> "Kombiniere `cd` mit **Tab-Vervollständigung**: Tippe `cd /u` + `Tab` → Linux schlägt `/usr/` vor!"
 
 ***
 
 💡 **Tipp:**
-> *"Nutze `cd ~` für schnellen Sprung ins Heimatverzeichnis – auch von anderen Orten aus!"*
+> "Nutze `cd ~` für schnellen Sprung ins Heimatverzeichnis – auch von anderen Orten aus!"
 
 📖 **Hinweis:** Eine ausführliche Erklärung zu Kommandos für Verzeichnisse findest du in der [Dokumentation zu Kommandos für Verzeichnisse](https://kraeml.codeberg.page/LinuxEssentialsPages/06%20Dateien%20Aufzucht%20und%20Pflege/#62-kommandos-fur-verzeichnisse)
 
@@ -139,22 +150,23 @@ cd ../downloads  # Wechselt von z. B. ~/dokumente zu ~/downloads
 | Datum/Uhrzeit | Oct 4 11:11 | Letzte Änderung. | Sortieren mit ls -lt (neueste zuerst). |
 
 ⚠️ **Warnung:**
-> *"Verwende `ls -l` nie in Skripten, um Dateiinformationen zu parsen – die Ausgabe ist **sprachabhängig**! Nutze stattdessen `stat` oder `find`."*
+> "Verwende `ls -l` nie in Skripten, um Dateiinformationen zu parsen – die Ausgabe ist **sprachabhängig**! Nutze stattdessen `stat` oder `find`."
 
 ### 🔍 Mehr zu `ls` – Der Schlüssel zur Verzeichnis-Herrschaft
 
-📌 **Entdecke alle Geheimnisse von `ls`** – von **Farbcodierung** über **versteckte Dateien** bis zu **Profi-Tricks** wie `-d` oder `--sort=size`:
-👉 **[Hier klicken: `ls` meistern – mit Übungen & Tipps!](https://kraeml.codeberg.page/LinuxEssentialsPages/06%20Dateien%20Aufzucht%20und%20Pflege/#622-dateien-und-verzeichnisse-auflisten-ls)**
-
-**Warum lohnt es sich?**
-
-- **Versteckte Dateien** sichtbar machen (`ls -a`)
-- **Größen sortieren** (`ls -lS`) – perfekt für **Speicherplatz-Analysen**
-- **Farben verstehen** – warum ist `ausfuehrbar.sh` grün?
-- **Praktische Übungen** für Lehrkräfte & Einsteiger
+> 📌 **Entdecke alle Geheimnisse von `ls`** – von **Farbcodierung** über **versteckte Dateien** bis zu **Profi-Tricks** wie `-d` oder `--sort=size`:
+> 👉 **[Hier klicken: `ls` meistern – mit Übungen & Tipps!](https://kraeml.codeberg.page/LinuxEssentialsPages/06%20Dateien%20Aufzucht%20und%20Pflege/#622-dateien-und-verzeichnisse-auflisten-ls)**
+>
+> **Warum lohnt es sich?**
+>
+> - **Vers teckte Dateien** sichtbar machen (`ls -a`)
+> - **Größen sortieren** (`ls -lS`) – perfekt für **Speicherplatz-Analysen**
+> - **Farben verstehen** – warum ist `ausfuehrbar.sh` grün?
+> - **Praktische Übungen** für Lehrkräfte & Einsteiger
 
 💡 **Profi-Tipp:**
-> *"Kombiniere `ls` mit `grep`, um gezielt nach Dateien zu suchen:*
+
+> "Kombiniere `ls` mit `grep`, um gezielt nach Dateien zu suchen:
 
 ```bash
 ls -l | grep "\.conf$"  # Zeigt alle Konfigurationsdateien
@@ -164,7 +176,7 @@ ls -l | grep "\.conf$"  # Zeigt alle Konfigurationsdateien
 
 ### 📄 Dateien kopieren, verschieben & löschen – sicher und effizient
 
-| **Befehl** | **Beispiel**               | **Wirkung**                          | **Risiken**                     | **Sichere Alternative**               |
+| **Befehl**  | **Beispiel**               | **Wirkung**                          | **Risiken**                     | **Sichere Alternative**               |
 |-------------|----------------------------|---------------------------------------|----------------------------------|---------------------------------------|
 | `cp`        | `cp brief.txt archiv/`     | Kopiert `brief.txt` nach `archiv/`.   | **Überschreibt ohne Warnung!**  | `cp -i` (interaktiv) oder `rsync -av` |
 | `cp -r`     | `cp -r bilder/ backup/`   | Kopiert **rekursiv** (inkl. Unterverzeichnisse). | **Große Datenmengen** können lange dauern. | `rsync -av --progress` (mit Fortschritt). |
@@ -176,29 +188,29 @@ ls -l | grep "\.conf$"  # Zeigt alle Konfigurationsdateien
 
 #### 💡 Übung für Lehrkräfte & Einsteiger:innen
 
-> *"Erstelle mit **einem Befehl** eine Jahresstruktur für ein Schulprojekt:*
+> "Erstelle mit **einem Befehl** eine Jahresstruktur für ein Schulprojekt:
 
 ```bash
 mkdir -p schuljahr_2025/{mathe,physik,informatik}/{tests,hausaufgaben}
 ```
 
-**Warum das cool ist?**
-
-- Trainiert **verschachtelte Verzeichnisse** (`-p`).
-- Zeigt **geschweifte Klammern** `{a,b}` in Aktion.
-- Perfekt für **Gruppenarbeit** (z. B. jedes Fach = ein Team)."
+> **Warum das cool ist?**
+>
+> - Trainiert **verschachtelte Verzeichnisse** (`-p`).
+> - Zeigt **geschweifte Klammern** `{a,b}` in Aktion.
+> - Perfekt für **Gruppenarbeit** (z. B. jedes Fach = ein Team)."
 
 ***
 
 #### 🚀 Vertiefung: Alles über `mkdir` & `rmdir` – mit Übungen & Tricks
 
-📌 **Entdecke hier:**
-
-- **Wie du `mkdir` mit `touch` kombinierst**, um **Dateien + Ordner in einem Schritt** zu erstellen.
-- **Warum `rmdir` sicherer ist als `rm -r`** – und wann du **trotzdem `rm -r` brauchst**.
-- **Praktische Übungen** für den Unterricht (z. B. **"Verzeichnis-Labyrinth"** mit `cd` und `pwd`).
-
-👉 **[Hier klicken: Verzeichnisse meistern – mit Lösungen & Profi-Tipps!](https://kraeml.codeberg.page/LinuxEssentialsPages/06%20Dateien%20Aufzucht%20und%20Pflege/#623-verzeichnisse-anlegen-und-loschen-mkdir-und-rmdir)**
+> 📌 **Entdecke hier:**
+>
+> - **Wie du `mkdir` mit `touch` kombinierst**, um **Dateien + Ordner in einem Schritt** zu erstellen.
+> - **Warum `rmdir` sicherer ist als `rm -r`** – und wann du **trotzdem `rm -r` brauchst**.
+> - **Praktische Übungen** für den Unterricht (z. B. **"Verzeichnis-Labyrinth"** mit `cd` und `pwd`).
+>
+> 👉 **[Hier klicken: Verzeichnisse meistern – mit Lösungen & Profi-Tipps!](https://kraeml.codeberg.page/LinuxEssentialsPages/06%20Dateien%20Aufzucht%20und%20Pflege/#623-verzeichnisse-anlegen-und-loschen-mkdir-und-rmdir)**
 
 ***
 
@@ -215,7 +227,7 @@ mkdir -p schuljahr_2025/{mathe,physik,informatik}/{tests,hausaufgaben}
 
 #### 🎓 Für Lehrkräfte: Projektidee "Ordnung im Chaos"
 
-> *"Lasst Schüler:innen ein **‘Verzeichnis-Chaos’** mit 10 zufälligen Dateien und Ordnern erstellen (z. B. `touch datei{1..5}.txt; mkdir -p ordner{1..3}/unterordner`).*
+> "Lasst Schüler:innen ein **‘Verzeichnis-Chaos’** mit 10 zufälligen Dateien und Ordnern erstellen (z. B. `touch datei{1..5}.txt; mkdir -p ordner{1..3}/unterordner`).
 
 **Aufgabe:**
 
@@ -244,10 +256,10 @@ mkdir -p schuljahr_2025/{mathe,physik,informatik}/{tests,hausaufgaben}
 | `{a,b}`      | `backup_{1,2}.tar` | `backup_1.tar`, `backup_2.tar`        | `backup_3.tar`              |
 
 ⚠️ **Achtung**:
-> *"`rm *` löscht **alle Dateien** im Verzeichnis – außer versteckte (z. B. `.bashrc`)! Nutze **`rm -i *`** für interaktives Löschen oder **`trash-cli`** für einen Papierkorb!"*
+> "`rm *` löscht **alle Dateien** im Verzeichnis – außer versteckte (z. B. `.bashrc`)! Nutze **`rm -i *`** für interaktives Löschen oder **`trash-cli`** für einen Papierkorb!"
 
 💡 **Übung für Lehrkräfte**:
-> *"Lassen Sie Schüler:innen mit **`touch datei{1..5}.txt`** fünf Dateien erstellen und dann mit **`rm datei[2-4].txt`** gezielt löschen – perfekt, um **Muster und Bereiche** zu üben!"*
+> "Lassen Sie Schüler:innen mit **`touch datei{1..5}.txt`** fünf Dateien erstellen und dann mit **`rm datei[2-4].txt`** gezielt löschen – perfekt, um **Muster und Bereiche** zu üben!"
 
 ***
 📖 **[Einfache Suchmuster vertiefen: Sternchen, Fragezeichen & Co.](https://kraeml.codeberg.page/LinuxEssentialsPages/06%20Dateien%20Aufzucht%20und%20Pflege/#631-einfache-suchmuster)**
@@ -291,10 +303,10 @@ trash-put unnoetig.txt
 ```
 
 ⚠️ **Achtung bei `rm`**:
-> *"Es gibt **keinen Papierkorb**! Gelöschte Dateien sind **weg** – außer du nutzt Tools wie **`trash-cli`** oder **`rm -i`** für interaktives Löschen!"
+> "Es gibt **keinen Papierkorb**! Gelöschte Dateien sind **weg** – außer du nutzt Tools wie **`trash-cli`** oder **`rm -i`** für interaktives Löschen!"
 
 💡 **Tipp für Skripte**:
-> *"Nutze **`cp -v`** (verbose), um **Kopiervorgänge zu protokollieren** – ideal für Logdateien oder Automatisierungen. Bei komplexeren Sicherungen sind werkzeugspezifische Optionen wie `rsync` empfehlenswert."*
+> "Nutze **`cp -v`** (verbose), um **Kopiervorgänge zu protokollieren** – ideal für Logdateien oder Automatisierungen. Bei komplexeren Sicherungen sind werkzeugspezifische Optionen wie `rsync` empfehlenswert."
 
 ***
 
@@ -308,16 +320,16 @@ trash-put unnoetig.txt
 | `ls: keine Farben`                  | Terminal unterstützt keine Farben. | `ls --color=auto` oder in `~/.bashrc`: `alias ls='ls --color=auto'`. | **Dauerhaft einstellen**: `echo "alias ls='ls --color=auto'" >> ~/.bashrc`. | Farben helfen, **Dateitypen** schnell zu erkennen (z. B. grün = ausführbar). |
 
 💡 **Debugging-Tipp**:
-> *"Nutze `strace` für tiefgehende Einblicke (z. B. `strace ls -l`), um zu sehen, **welche Systemaufrufe** ein Kommando ausführt!"*
+> "Nutze `strace` für tiefgehende Einblicke (z. B. `strace ls -l`), um zu sehen, **welche Systemaufrufe** ein Kommando ausführt!"
 
 ***
 
 ## 🎓 Für Lehrkräfte: Unterrichtsideen
 
 - **Praktische Übung**:
-  > *"Lassen Sie Schüler:innen mit `touch`, `mkdir` und `ls` eine **Mini-Website-Struktur** erstellen (z. B. `index.html`, `bilder/`, `styles/`) – ideal für **fächerübergreifenden Unterricht** (Informatik + Mediengestaltung)."*
+  > "Lassen Sie Schüler:innen mit `touch`, `mkdir` und `ls` eine **Mini-Website-Struktur** erstellen (z. B. `index.html`, `bilder/`, `styles/`) – ideal für *fächerübergreifenden Unterricht (Informatik + Mediengestaltung)."
 - **Vertiefung**:
-  > *"Thema **Zugriffsrechte**: Nutzen Sie `chmod` und `chown`, um **Gruppenprojekte** zu simulieren (z. B. `chmod 750 projekt/` für Teamzugriff)."*
+  > "Thema **Zugriffsrechte**: Nutzen Sie `chmod` und `chown`, um **Gruppenprojekte* zu simulieren (z. B. `chmod 750 projekt/` für Teamzugriff)."
 
 ***
 
@@ -357,7 +369,7 @@ trash-put unnoetig.txt
 #### Praktische Anwendung
 
 - **DOITPi-Bezug**:
-  > *"Nutze diese Kommandos in **ROS2-Projekten** (z. B. Logdateien mit `tail -f /var/log/ros/*.log` überwachen) oder **Node-RED-Flows** (Dateiänderungen als Trigger für Automatisierungen mit `inotifywait`)."*
+  > "Nutze diese Kommandos in **ROS2-Projekten** (z. B. Logdateien mit `tail -f /var/log/ros/*.log` überwachen) oder **Node-RED-Flows** (Dateiänderungen als Trigger für Automatisierungen mit `inotifywait`)."
 - **Tools für Fortgeschrittene**:
   - **`rsync`**: Sicheres Kopieren über Netzwerk (z. B. Backups):
 
@@ -388,4 +400,4 @@ trash-put unnoetig.txt
 **🎉 Fertig!**
 
 Du kannst jetzt **Dateien und Verzeichnisse** wie ein Profi verwalten – das Fundament für **Skripte, Backups und Systemadministration**. 🚀
-> *"Übung macht den Meister: Probiere die Kommandos direkt in deinem Terminal aus!"*
+> "Übung macht den Meister: Probiere die Kommandos direkt in deinem Terminal aus!"
