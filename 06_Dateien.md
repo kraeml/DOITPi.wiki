@@ -20,9 +20,9 @@
 
 💡 **Tipp für Lehrkräfte**:
 
-*"Nutzen Sie diese Regeln für eine **‘Fehlersuche-Challenge’**: Geben Sie Schüler:innen absichtlich falsche Dateinamen vor und lassen Sie sie debuggen!"*
-
-*"Nutzen Sie die Übungen am Ende jedes Abschnitts als **Hausaufgaben oder Vertretungsstunden-Material**. Besonders die Aufgaben zu `ls`, `cp` und Suchmustern eignen sich für **praktische Gruppenarbeit**."*
+> "Nutzen Sie diese Regeln für eine **‘Fehlersuche-Challenge’**: Geben Sie Schüler:innen absichtlich falsche Dateinamen vor und lassen Sie sie debuggen!"
+>
+> "Nutzen Sie die Übungen am Ende jedes Abschnitts als **Hausaufgaben oder Vertretungsstunden-Material**. Besonders die Aufgaben zu `ls`, `cp` und Suchmustern eignen sich für **praktische Gruppenarbeit**."
 
 ***
 
@@ -189,11 +189,11 @@ ls -l | grep "\.conf$"  # Zeigt alle Konfigurationsdateien
 #### 💡 Übung für Lehrkräfte & Einsteiger:innen
 
 > "Erstelle mit **einem Befehl** eine Jahresstruktur für ein Schulprojekt:
-
-```bash
-mkdir -p schuljahr_2025/{mathe,physik,informatik}/{tests,hausaufgaben}
-```
-
+>
+> ```bash
+> mkdir -p schuljahr_2025/{mathe,physik,informatik}/{tests,hausaufgaben}
+> ```
+>
 > **Warum das cool ist?**
 >
 > - Trainiert **verschachtelte Verzeichnisse** (`-p`).
@@ -227,7 +227,7 @@ mkdir -p schuljahr_2025/{mathe,physik,informatik}/{tests,hausaufgaben}
 
 #### 🎓 Für Lehrkräfte: Projektidee "Ordnung im Chaos"
 
-> "Lasst Schüler:innen ein **‘Verzeichnis-Chaos’** mit 10 zufälligen Dateien und Ordnern erstellen (z. B. `touch datei{1..5}.txt; mkdir -p ordner{1..3}/unterordner`).
+> "Lasst Schüler:innen ein **‘Verzeichnis-Chaos’** mit 10 zufälligen Dateien und Ordnern erstellen (z. B. `touch datei{1..5}.txt; mkdir -p ordner{1..3}/unterordner`)."
 
 **Aufgabe:**
 
