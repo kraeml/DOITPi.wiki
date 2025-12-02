@@ -10,12 +10,12 @@
 
 ***
 
-⚠️ **Kritische Regeln für Dateinamen**
+⚠️ **Kritische Regeln für Dateinamen:**
 
 | **Regel**               | **Beispiel**               | **Konsequenz bei Missachtung**          |
 |-------------------------|----------------------------|----------------------------------------|
 | **Groß-/Kleinschreibung** | `datei.txt` ≠ `Datei.TXT` | Datei wird **nicht gefunden**!        |
-| **Verbotene Zeichen**   | `/`, `Nullbyte` (ASCII 0)  | **Fehler** oder **Sicherheitsrisiko**!|
+| **Verbotene Zeichen**   | `/`, `Nullbyte` (ASCII 0)  | **Fehler** oder im Extremfall **Sicherheitsrisiko**! (z. B. Nullbyte-Attacken)!|
 | **Sonderzeichen**       | Leerzeichen, `!`, `$`     | **Maskierung nötig** (z. B. `"datei mit leerzeichen.txt"`). |
 | **Umlaute**             | `äöü.txt`                 | **Probleme auf anderen Systemen** (z. B. Windows). |
 
@@ -38,8 +38,8 @@
 | **Sonderzeichen**   | `.`, `+`, `~`             | `!`, `$`, `&` (Shell-Metazeichen) | – |
 | **Umlaute**          | –                         | `äöüÄÖÜß` (Plattformabhängig) | – |
 
-⚠️ **Warnung**:
-> *"Verwende **nie** Leerzeichen oder Umlaute in Dateinamen für **Skripte oder Systemdateien** – sie führen zu Fehlern in `cron`-Jobs oder Backups!"*
+⚠️ **Warnung:**
+> *"Verwende **nie** Leerzeichen oder Umlaute in Dateinamen für **Skripte oder Systemdateien** – sie können in `cron`-Jobs oder Backups zu Fehlern führen und sind schwer zu debuggen!"*
 
 💡 **Best Practice**:
 
@@ -52,13 +52,13 @@ Meine Notizen (2025)!.txt
 
 ⚠️ **Achtung**:
 
-- **Länge**: Theoretisch bis zu 255 Zeichen, aber **14 Zeichen** sichern Kompatibilität mit älteren Systemen.
+- **Länge**: Theoretisch bis zu 255 Zeichen, aber **14 Zeichen** oder weniger sichern Kompatibilität mit sehr alten Systemen (z. B. FAT16).
 - **Versteckte Dateien**: Beginnt der Name mit `.` (z. B. `.bashrc`), wird die Datei in `ls` standardmäßig **nicht angezeigt**.
 - **Praktische Tipps**:
   - Verwende **keine Umlaute** in Dateinamen, wenn die Datei auf anderen Systemen (z. B. Windows) genutzt werden soll.
-  - Tools wie `conmv` helfen, falsch kodierte Dateinamen zu reparieren.
+  - Tools wie `convmv` helfen, falsch kodierte Dateinamen zu reparieren.
 
-📖 **Hinweis:** Eine ausführliche Erklärung zu Datei und Pfadnamen findest du in der [Dokumentation zu Datei und Pfadnamen](https://kraeml.codeberg.page/LinuxEssentialsPages/06%20Dateien%20Aufzucht%20und%20Pflege/#61-datei-undpfadnamen)].
+📖 **Hinweis:** Eine ausführliche Erklärung zu Datei- und Pfadnamen findest du in der [Dokumentation zu Datei und Pfadnamen](https://kraeml.codeberg.page/LinuxEssentialsPages/06%20Dateien%20Aufzucht%20und%20Pflege/#61-datei-undpfadnamen)].
 
 ***
 
@@ -72,7 +72,7 @@ Meine Notizen (2025)!.txt
   - `..` = Übergeordnetes Verzeichnis
   - `~` = Heimatverzeichnis des Benutzers (z. B. `/home/benutzer`).
 
-💡 **Beispiel**:
+💡 **Beispiel:**
 
 ```bash
 # Absolute Pfade
@@ -90,17 +90,17 @@ cd ../downloads  # Wechselt von z. B. ~/dokumente zu ~/downloads
 
 | **Befehl**       | **Beispiel**            | **Erklärung**                          | **Typischer Fehler**               |
 |-------------------|-------------------------|----------------------------------------|------------------------------------|
-| `cd <verz>`       | `cd bilder`             | Wechselt ins Verzeichnis `bilder`.     | `cd bilder/` (überflüssiger `/`)  |
+| `cd <verz>`       | `cd bilder`             | Wechselt ins Verzeichnis `bilder`.     | `cd bilder/` funktioniert auch, der `/` ist optional und harmlos |
 | `cd`              | `cd`                    | Springt ins **Heimatverzeichnis**.     | –                                  |
 | `cd -`            | `cd -`                  | Wechselt zum **letzten Verzeichnis**.  | Vergisst, dass `-` ein Argument ist! |
 | `cd ~benutzer`    | `cd ~anna`              | Wechselt ins Heimatverzeichnis von `anna`. | Benötigt **Leserechte**!          |
 
-💡 **Profi-Tipp**:
+💡 **Profi-Tipp:**
 > *"Kombiniere `cd` mit **Tab-Vervollständigung**: Tippe `cd /u` + `Tab` → Linux schlägt `/usr/` vor!"*
 
 ***
 
-💡 **Tipp**:
+💡 **Tipp:**
 > *"Nutze `cd ~` für schnellen Sprung ins Heimatverzeichnis – auch von anderen Orten aus!"*
 
 📖 **Hinweis:** Eine ausführliche Erklärung zu Kommandos für Verzeichnisse findest du in der [Dokumentation zu Kommandos für Verzeichnisse](https://kraeml.codeberg.page/LinuxEssentialsPages/06%20Dateien%20Aufzucht%20und%20Pflege/#62-kommandos-fur-verzeichnisse)
@@ -116,7 +116,7 @@ cd ../downloads  # Wechselt von z. B. ~/dokumente zu ~/downloads
 | `-F`       | `ls -F`             | Fügt **Typ-Kennzeichen** hinzu (z. B. `/` für Verzeichnisse). |
 | `-d`       | `ls -d bilder`      | Zeigt Infos zum **Verzeichnis selbst** (nicht dessen Inhalt). |
 
-📌 **Ausgabe von `ls -l` entschlüsselt**:
+📌 **Ausgabe von `ls -l` entschlüsselt:**
 
 ```bash
 -rw-r--r-- 1 benutzer gruppe 4711 Oct 4 11:11 datei.txt
@@ -129,7 +129,7 @@ cd ../downloads  # Wechselt von z. B. ~/dokumente zu ~/downloads
 - `4711`: **Größe in Bytes**.
 - `Oct 4 11:11`: **Letzte Änderung**.
 
-⚠️ **Warnung**:
+⚠️ **Warnung:**
 > *"Verwende `ls -l` nie in Skripten, um Dateiinformationen zu parsen – die Ausgabe ist **sprachabhängig**! Nutze stattdessen `stat` oder `find`."*
 
 ### 🔍 Mehr zu `ls` – Der Schlüssel zur Verzeichnis-Herrschaft
@@ -144,7 +144,7 @@ cd ../downloads  # Wechselt von z. B. ~/dokumente zu ~/downloads
 - **Farben verstehen** – warum ist `ausfuehrbar.sh` grün?
 - **Praktische Übungen** für Lehrkräfte & Einsteiger
 
-💡 **Profi-Tipp**:
+💡 **Profi-Tipp:**
 > *"Kombiniere `ls` mit `grep`, um gezielt nach Dateien zu suchen:*
 
 ```bash
@@ -268,7 +268,7 @@ mkdir -p umsatz/2025/q{1,2,3,4}
 | `cp`        | `cp brief.txt archiv/`     | Kopiert `brief.txt` nach `archiv/`.    | Überschreibt **ohne Warnung**! |
 | `cp -i`     | `cp -i datei1 datei2`      | **Fragt nach**, bevor überschrieben wird. | –                              |
 | `mv`        | `mv alt.txt neu.txt`       | **Bennt um** oder **verschiebt**.      | **Kein Backup** bei Überschreiben! |
-| `rm`        | `rm unnoetig.txt`          | **Löscht unwiederbringlich!**          | **Kein Papierkorb**!          |
+| `rm`        | `rm unnoetig.txt`          | **Löscht unwiederbringlich!**          | **Kein Papierkorb standardmäßig!** Nutze `trash-cli` für einen Papierkorb. |
 
 💡 **Sichere Alternativen**:
 
@@ -284,7 +284,7 @@ trash-put unnoetig.txt
 > *"Es gibt **keinen Papierkorb**! Gelöschte Dateien sind **weg** – außer du nutzt Tools wie **`trash-cli`** oder **`rm -i`** für interaktives Löschen!"
 
 💡 **Tipp für Skripte**:
-> *"Nutze **`cp -v`** (verbose), um **Kopiervorgänge zu protokollieren** – ideal für Logdateien oder Automatisierungen!"
+> *"Nutze **`cp -v`** (verbose), um **Kopiervorgänge zu protokollieren** – ideal für Logdateien oder Automatisierungen. Bei komplexeren Sicherungen sind werkzeugspezifische Optionen wie `rsync` empfehlenswert."*
 
 ***
 
@@ -298,7 +298,7 @@ trash-put unnoetig.txt
 | Dateinamen mit Leerzeichen          | Shell interpretiert Leerzeichen als Trennzeichen. | Maskiere mit `"` oder `\` (z. B. `rm "meine datei.txt"`). | Vermeide Leerzeichen in Skripten! |
 
 💡 **Debugging-Tipp**:
-> *"Nutze `strace` für tiefe Einblicke (z. B. `strace ls -l`), um zu sehen, **welche Systemcalls** ein Kommando ausführt!"*
+> *"Nutze `strace` für tiefgehende Einblicke (z. B. `strace ls -l`), um zu sehen, **welche Systemaufrufe** ein Kommando ausführt!"*
 
 ***
 
@@ -311,7 +311,7 @@ trash-put unnoetig.txt
 
 ***
 
-## Kommandos in diesem Kapitel
+## [Kommandos in diesem Kapitel](https://kraeml.codeberg.page/LinuxEssentialsPages/06%20Dateien%20Aufzucht%20und%20Pflege/#65-kommandos-in-diesem-kapitel)
 
 |Kommando| Beschreibung | manpage |
 |--------|--------------------|---|
