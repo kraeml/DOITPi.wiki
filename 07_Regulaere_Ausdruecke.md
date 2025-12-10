@@ -56,7 +56,7 @@ Moderne Tools (z. B. **Perl, Python, GNU grep**) unterstützen zusätzliche Fu
 | `{n,m}`     | **Wiederholung**: Mindestens `n`-mal, höchstens `m`-mal                     | `a{2,4}`                   |
 | `\1`, `\2` | **Rückreferenz**: Verweis auf eine vorherige Gruppe                         | `(ab)\1` passt auf `abab` |
 
-**Entdecke die Möglichkeiten!** Im [detaillierten Abschnitt zu erweiterten Features](https://kraeml.codeberg.page/LinuxEssentialsPages/07%20Regul%C3%A4re%20Ausdr%C3%BCcke/#72-regulare-ausdrucke-extras) findest du praktische Beispiele und Tipps, wie du diese Funktionen optimal nutzt.
+**Entdecke die Möglichkeiten!** Im [detaillierten Abschnitt zu erweiterten Features](https://kraeml.codeberg.page/LinuxEssentialsPages/07%20Regul%C3%A4re%20Ausdr%C3%BCcke/#72-regulare-ausdrucke-extras) findest du praktische Beispiele, Tipps und eine Übersicht, welche Tools welche Erweiterungen unterstützen.
 
 ---
 
@@ -80,8 +80,8 @@ Moderne Tools (z. B. **Perl, Python, GNU grep**) unterstützen zusätzliche Fu
   grep --color=auto "Muster" datei.txt
   ```
 
-  Oder dauerhaft in `~/.bashrc`:
-  
+  Oder dauerhaft in ~/.bashrc (oder ~/.bash_profile):
+
   ```bash
   export GREP_OPTIONS="--color=auto"
   ```
@@ -136,7 +136,7 @@ Moderne Tools (z. B. **Perl, Python, GNU grep**) unterstützen zusätzliche Fu
 
 ---
 
-## ⚠️ Häufige Fallstricke & Lösungen
+## ⚠️ Häufige Fallstricke und Lösungen
 
 | **Problem**                          | **Lösung**                                                                 |
 |--------------------------------------|----------------------------------------------------------------------------|
@@ -156,7 +156,7 @@ Moderne Tools (z. B. **Perl, Python, GNU grep**) unterstützen zusätzliche Fu
 
 ---
 
-## Kommandos in diesem Kapitel
+## 📖 Kommandos und Referenzen
 
 |Kommando| Beschreibung | manpage |
 |--------|--------------------|---|
