@@ -5,7 +5,7 @@
 
 ## 🎯 Lernziele & Zielgruppe
 
-- **Ziel**: Du lernst, wie du **reguläre Ausdrücke** (RegEx) in Linux einsetzt – von den Grundlagen bis zu erweiterten Mustern. Du wirst **grep**, **egrep** und **fgrep** sicher beherrschen und Textmuster in Dateien effizient durchsuchen.
+- **Ziel**: Du lernst, wie du **reguläre Ausdrücke** (RegEx) in Linux und Skriptsprachen einsetzt – von den Grundlagen bis zu erweiterten Mustern. Du wirst **grep**, **egrep** und **fgrep** sicher beherrschen und Textmuster in Dateien, Logs und Skripten effizient durchsuchen und manipulieren.
 - **Zielgruppe**: Linux-Einsteiger:innen, Systemadministrator:innen, Entwickler:innen und Lehrkräfte, die Textverarbeitung und Automatisierung optimieren wollen.
 
 ---
@@ -14,7 +14,7 @@
 
 Reguläre Ausdrücke sind **mächtige Werkzeuge**, um Textmuster präzise zu beschreiben und zu verarbeiten. Sie ermöglichen nicht nur einfache Suchmuster, sondern bieten erweiterte Funktionen wie Zeichenklassen, Wiederholungen und Verankerungen – etwa mit `^` für den Zeilenanfang oder `$` für das Zeilenende. Mit regulären Ausdrücken kannst du effizient Text durchsuchen, filtern und manipulieren, sei es in Dateien, Logs oder Skripten. Besonders nützlich sind sie in Kombination mit Linux-Tools wie `grep`, das dir hilft, komplexe Suchanfragen in Sekunden zu lösen. **Probiere es aus und entdecke, wie viel Zeit und Mühe du sparen kannst!**
 
-**Möchtest du mehr lernen?** Besuche die [detaillierte Anleitung mit praktischen Beispielen und Übungen](https://kraeml.codeberg.page/LinuxEssentialsPages/07%20Regul%C3%A4re%20Ausdr%C3%BCcke/) und entdecke, wie du reguläre Ausdrücke optimal nutzen kannst!
+**Möchtest du mehr lernen?** Besuche die [detaillierte Anleitung mit praktischen Beispielen, Übungen und Hintergrundwissen](https://kraeml.codeberg.page/LinuxEssentialsPages/07%20Regul%C3%A4re%20Ausdr%C3%BCcke/) und entdecke, wie du reguläre Ausdrücke optimal nutzen kannst!
 
 ---
 
@@ -34,7 +34,7 @@ Reguläre Ausdrücke sind **mächtige Werkzeuge**, um Textmuster präzise zu bes
 
 ### 💡 Wichtige Hinweise
 
-- **Zeilenorientierung**: RegEx arbeiten standardmäßig **zeilenweise** – `.*` erfasst nicht Zeilenumbrüche.
+- **Zeilenorientierung**: Reguläre Ausdrücke arbeiten standardmäßig **zeilenweise** – `.*` erfasst nicht Zeilenumbrüche, da der Punkt nicht auf den Zeilentrenner (`\n`) passt.
 - **Anker**: `^` und `$` sind **unsichtbare Anker** für Zeilenanfang/-ende.
 - **Gierige Operatoren**: `*`, `+` und `?` sind standardmäßig **gierig** – sie erfassen so viel Text wie möglich.
 
@@ -163,7 +163,6 @@ Moderne Tools (z. B. **Perl, Python, GNU grep**) unterstützen zusätzliche Fu
 | egrep | Sucht in Dateien nach Zeilen mit bestimmtem Inhalt, erweiterte reguläre Ausdrücke erlaubt | grep(1) |
 | fgrep | Sucht in Dateien nach Zeilen bestimmten Inhalts, keine regulären Ausdrücke erlaubt | fgrep(1) |
 | grep | Sucht in Dateien nach Zeilen mit bestimmtem Inhalt | grep (1) |
-
 
 ---
 
