@@ -84,14 +84,14 @@ sudo systemctl start codeserver.service
 1. Öffne die Konfigurationsdatei:
 
    ```bash
-   sudo nano /home/pi/.config/code-server/config.yaml
+   sudo nano ~/.config/code-server/config.yaml
    ```
 
 2. Ändere das Passwort im Feld `password:` und speichere die Datei.
 3. Starte den Dienst neu:
 
    ```bash
-   sudo systemctl restart codeserver.service
+   sudo systemctl restart code-server@<DeinName>.service
    ```
 
 ### **3. Im Browser öffnen**
